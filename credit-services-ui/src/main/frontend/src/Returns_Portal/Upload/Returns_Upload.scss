@@ -1,0 +1,38 @@
+h6.returns-upload-section {
+	display: inline-block;
+    position: relative;
+    z-index: 10;
+    top: -20px;
+    background-color: whitesmoke;
+    padding: 0px 10px;
+    margin: 0 auto;
+}
+
+.attachments.returns.returns-automation {
+	border-color: #5ac2ff;
+}
+.attachments.returns.forte-success {
+	border-color: #5fe532;
+}
+.attachments.returns.forte-failure {
+	border-color: #ff9292;
+}
+
+.attachments.returns {
+	border: 3px solid #a3a3a3;
+    border-radius: 15px;
+	text-align: center;
+	overflow: visible;
+	margin-bottom: 20px;
+	padding: 10px;
+}
+
+.attachments .returns-automation-upload-buttons hr,
+.attachments .forte-success-upload-buttons hr,
+.attachments .forte-failure-upload-buttons hr
+{
+	width: 10px;
+    display: inline-block;
+	vertical-align: middle;
+	border-top-color: rgba(0,0,0,0.5);
+}

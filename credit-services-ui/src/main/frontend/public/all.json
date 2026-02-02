@@ -1,0 +1,669 @@
+{
+	"archived": {
+		"enabled": true
+	},
+	"incompleteFailed": {
+		"enabled": true
+	},
+	"misapplied": {
+		"approvalThreshold": 10000,
+		"maxCommentLength": 1000,
+		"enabled": true
+	},
+	"restrictions": {
+		"restrictionExpiryUpdateReasons": [
+			"Restriction Removed - Long Standing Customer/ Customer has prior good payment history",
+			"Restriction Removed - No history of Restrictions / No Restriction on account in 6 months",
+			"Restriction Removed - Spectrum Payment Processing Error",
+			"Restriction Removed on mm/dd/yy",
+			"Restriction Removal Date Extended to mm/dd/yy",
+			"Restriction Removal Date Reduced to mm/dd/yy"
+		],
+		"maxNoteSize": 255,
+		"enabled": true
+	},
+	"refunds": {
+		"approvalThreshold": 1000,
+		"enabled": true
+	},
+	"chargebacks": {
+		"chargebackAllowSubsequentStatusChangeThresholdSeconds": 300,
+		"enabled": true
+	},
+	"returns": {
+		"returnReasons": {
+			"R21": {
+				"name": "R21",
+				"detail": "The company ID information not valid (normally CIE entries)",
+				"value": "Invalid company ID number",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R20": {
+				"name": "R20",
+				"detail": "Entry destined for non-payment bank account defined by reg.",
+				"value": "Non-payment bank account",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R23": {
+				"name": "R23",
+				"detail": "Receiver returned entry because minimum or exact amount not remitted, bank account is subject to litigation, or payment represents an overpayment, originator is not known to receiver or receiver has not authorized this credit entry to this bank account",
+				"value": "Credit entry refused by receiver",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R22": {
+				"name": "R22",
+				"detail": "Individual id used by receiver is incorrect (CIE entries)",
+				"value": "Invalid individual ID number",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R25": {
+				"name": "R25",
+				"detail": "Improper formatting of the addenda record information",
+				"value": "Addenda error",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R24": {
+				"name": "R24",
+				"detail": "RDFI has received a duplicate entry",
+				"value": "Duplicate entry",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R27": {
+				"name": "R27",
+				"detail": "Original entry trace number is not valid for return entry; or addenda trace numbers do not correspond with entry detail record",
+				"value": "Trace number error",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R26": {
+				"name": "R26",
+				"detail": "Improper information in one of the mandatory fields",
+				"value": "Mandatory field error",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R29": {
+				"name": "R29",
+				"detail": "RDFI has bee notified by corporate receiver that debit entry of originator is not authorized",
+				"value": "Corporate customer advises not authorized",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R28": {
+				"name": "R28",
+				"detail": "Check digit for the transit routing number is incorrect",
+				"value": "Transit routing number check digit error",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R30": {
+				"name": "R30",
+				"detail": "Financial institution not participating in automated check safekeeping application",
+				"value": "RDFI not participant in check truncation program",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R32": {
+				"name": "R32",
+				"detail": "RDFI is not able to settle the entry",
+				"value": "RDFI non-settlement",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R31": {
+				"name": "R31",
+				"detail": "RDFI has been notified by the ODFI that it agrees to accept a CCD or CTX return entry",
+				"value": "Permissible return entry (CCD and CTX only)",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R34": {
+				"name": "R34",
+				"detail": "RDFI participation has been limited by a federal or state supervisor",
+				"value": "Limited participation RDFI",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R33": {
+				"name": "R33",
+				"detail": "RDFI determines at its sole discretion to return an XCK entry; an XCK return entry may be initiated by midnight of the sixtieth day following the settlement date if the XCK entry",
+				"value": "Return of XCK entry",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R36": {
+				"name": "R36",
+				"detail": "Post/stale date (Canadian-specific)",
+				"value": "Return of Improper Credit Entry",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R35": {
+				"name": "R35",
+				"detail": "ACH debit not permitted for use with the CIE standard entry class code (except for reversals)",
+				"value": "Return of improper debit entry",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R38": {
+				"name": "R38",
+				"detail": "No chequeing privileges (Canadian-specific)",
+				"value": "Stop Payment on Source Document",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R37": {
+				"name": "R37",
+				"detail": "Account transferred (Canadian-specific)",
+				"value": "Source Document Presented for Payment",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R39": {
+				"name": "R39",
+				"detail": "RDFI determined that the source document (share draft or check) used for an ARC, BOC or POP entry is not eligible for conversion. Or the share draft has already been paid as a normal check posting (Canadian-specific)",
+				"value": "Incorrect Payer/Payee",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R41": {
+				"name": "R41",
+				"detail": "Invalid transaction code (ENR)",
+				"value": "Invalid Transaction Code",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R40": {
+				"name": "R40",
+				"detail": "Return of ENR entry by Federal Government",
+				"value": "Non Participant in ENR Program",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R43": {
+				"name": "R43",
+				"detail": "The consumerâ€™s or companyâ€™s account number included in Field 3 of the Addenda Record must include at least one alphanumeric character (ENR)",
+				"value": "Invalid DFI Account Number",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R42": {
+				"name": "R42",
+				"detail": "Routing Number/Check Digit Error (ENR)",
+				"value": "Routing Number/Check Digit Error",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R45": {
+				"name": "R45",
+				"detail": "The name of the consumer or company provided in Field 3 of the Addenda Record either does not match a corresponding name in the Federal Government Agencyâ€™s records or fails to include at least one alphanumeric character (ENR)",
+				"value": "Invalid Individual Name",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R44": {
+				"name": "R44",
+				"detail": "The Individual ID Number/Identification Number provided in Field 3 of the Addenda Record does not match a corresponding ID number in the Federal Government Agencyâ€™s records (ENR)",
+				"value": "Invalid Individual ID Number",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R47": {
+				"name": "R47",
+				"detail": "The entry is a duplicate of an automated enrollment entry previously initiated by a participant in the ENR automated enrollment program (ENR)",
+				"value": "Duplicate Enrollment",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R46": {
+				"name": "R46",
+				"detail": "The Representative Payee Indicator Code included in Field 3 of the Addenda Record has been omitted or it is not consistent with the Federal Government Agencyâ€™s records (ENR)",
+				"value": "Invalid Representative Payee Indicator",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R49": {
+				"name": "R49",
+				"detail": "TEST QA NSF",
+				"value": "TEST QA NSF",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R48": {
+				"name": "R48",
+				"detail": "TESTQA",
+				"value": "TEST IN QA ADMIN",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R50": {
+				"name": "R50",
+				"detail": "The RDFI is located within a state that requires all canceled checks to a specific type of account to be returned to the Receiver within the periodic statement",
+				"value": "State law Affecting RCK Acceptance",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R52": {
+				"name": "R52",
+				"detail": "The RDFI determined that a stop payment order has been placed on the item to which the RCK entry relates",
+				"value": "Stop Payment on Item",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R51": {
+				"name": "R51",
+				"detail": "Notice not Provided/Signature not Authentic/Item Altered/Ineligible for Conversion",
+				"value": "Item is Ineligible",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R53": {
+				"name": "R53",
+				"detail": "Item and A.C.H. Entry Presented for Payment",
+				"value": "Item and A.C.H. Entry Presented for Payment",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R61": {
+				"name": "R61",
+				"detail": "Return entry was sent by RDFI to an incorrect ODFI routing or transit number",
+				"value": "Misrouted Return",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R67": {
+				"name": "R67",
+				"detail": "ODFI has received more than one return entry for the same original entry",
+				"value": "Duplicate Return",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R69": {
+				"name": "R69",
+				"detail": "One or more of the following fields â€” Original Entry Trace Number, Amount, Individual Identification Number/Identification Number, Company Identification, and/or Transaction Code â€” are incorrect",
+				"value": "Field Errors",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R68": {
+				"name": "R68",
+				"detail": "Return entry did not meet the return deadline",
+				"value": "Untimely Return",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R70": {
+				"name": "R70",
+				"detail": "The ODFI has received a CCD or CTX return entry identified by the RDFI as being returned with the permission of the ODFI, but the ODFI has not agreed to accept the entry",
+				"value": "Permissible Return Entry Not Accepted",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R72": {
+				"name": "R72",
+				"detail": "ODFI did not submit the Dishonored Return entry within the five-day deadline",
+				"value": "Untimely Dishonored Return",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R71": {
+				"name": "R71",
+				"detail": "ODFI misrouted the Dishonored Return entry to the wrong RDFI using an incorrect routing/transit number",
+				"value": "Misrouted Dishonored Return",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R74": {
+				"name": "R74",
+				"detail": "RDFI is correcting a previous return entry that was dishonored using return code R69 because it contained incomplete or incorrect information",
+				"value": "Corrected return",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R73": {
+				"name": "R73",
+				"detail": "RDFI certifies that the original return entry was submitted by the applicable deadline",
+				"value": "Timely Original Return",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R76": {
+				"name": "R76",
+				"detail": "The original return entry did not contain the errors indicated by the ODFI in the dishonored return entry bearing return code R69",
+				"value": "No Error Found (dishonored return)",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R75": {
+				"name": "R75",
+				"detail": "he original return entry was not a duplicate of an entry previously returned by the ODFI. This code may be used by the RDFI to contest an entry dishonored by the ODFI using return code R67",
+				"value": "Original return not a duplicate",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R85": {
+				"name": "R85",
+				"detail": "The RDFI/Gateway has identified the Entry as an Outbound international payment and is returning the Entry because it bears an SEC Code that lacks information required by the Gateway for OFAC compliance.",
+				"value": "Incorrectly Coded Outbound International Payment",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R01": {
+				"name": "R01",
+				"detail": "Available balance is not sufficient to cover the amount of the debit entry",
+				"value": "Insufficient funds",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R03": {
+				"name": "R03",
+				"detail": "Account number does not correspond to the individual identified in the entry, or the account number designated is not an open account",
+				"value": "No bank account/unable to locate account",
+				"shouldInvalidate": true,
+				"shouldBlacklist": true,
+				"shouldWaiveFee": false
+			},
+			"R02": {
+				"name": "R02",
+				"detail": "Previously active amount has been closed by the customer of RDFI",
+				"value": "Bank account closed",
+				"shouldInvalidate": true,
+				"shouldBlacklist": true,
+				"shouldWaiveFee": false
+			},
+			"R05": {
+				"name": "R05",
+				"detail": "The account number structure is not valid",
+				"value": "Unauthorized Debit Entry",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R04": {
+				"name": "R04",
+				"detail": "Account number structure is not valid",
+				"value": "Invalid bank account number",
+				"shouldInvalidate": true,
+				"shouldBlacklist": true,
+				"shouldWaiveFee": false
+			},
+			"R07": {
+				"name": "R07",
+				"detail": "Receiver has revoked authorization",
+				"value": "Authorization revoked by customer",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R06": {
+				"name": "R06",
+				"detail": "ODFI requested the RDFI to return the entry",
+				"value": "Returned per ODFI request",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R09": {
+				"name": "R09",
+				"detail": "Collected funds are not sufficient for payment of the debit entry",
+				"value": "Uncollected funds",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R08": {
+				"name": "R08",
+				"detail": "Receiver of a recurring debit has stopped payment of an entry",
+				"value": "Payment stopped",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R90": {
+				"name": "R90",
+				"detail": "Customer Initiated Credit",
+				"value": "Customer Initiated Credit",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R10": {
+				"name": "R10",
+				"detail": "Receiver has advised RDFI that originator is not authorized to debit his bank account",
+				"value": "Customer advises not authorized",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R12": {
+				"name": "R12",
+				"detail": "RDFI unable to post entry destined for a bank account maintained at a branch sold to another financial institution",
+				"value": "Branch sold to another RDFI",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R11": {
+				"name": "R11",
+				"detail": "To be used when returning a check truncation entry",
+				"value": "Check truncation entry return",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R99": {
+				"name": "R99",
+				"detail": "UNKNOWN",
+				"value": "Miscellaneous/Unknown",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R14": {
+				"name": "R14",
+				"detail": "The representative payee authorized to accept entries on behalf of a beneficiary is either deceased or unable to continue in that capacity",
+				"value": "Representative payee deceased or unable to continue in that capacity",
+				"shouldInvalidate": true,
+				"shouldBlacklist": true,
+				"shouldWaiveFee": true
+			},
+			"R13": {
+				"name": "R13",
+				"detail": "Financial institution does not receive commercial ACH entries",
+				"value": "RDFI not qualified to participate",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R16": {
+				"name": "R16",
+				"detail": "Funds in bank account are unavailable due to action by RDFI or legal order",
+				"value": "Bank account frozen",
+				"shouldInvalidate": true,
+				"shouldBlacklist": true,
+				"shouldWaiveFee": false
+			},
+			"R15": {
+				"name": "R15",
+				"detail": "(Other than representative payee) deceased* - (1) the beneficiary entitled to payments is deceased or (2) the bank account holder other than a representative payee is deceased",
+				"value": "Beneficiary or bank account holder",
+				"shouldInvalidate": true,
+				"shouldBlacklist": true,
+				"shouldWaiveFee": true
+			},
+			"R18": {
+				"name": "R18",
+				"detail": "Entries have been presented prior to the first available processing window for the effective date.",
+				"value": "Improper effective entry date",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			},
+			"R17": {
+				"name": "R17",
+				"detail": "Fields rejected by RDFI processing (identified in return addenda)",
+				"value": "File record edit criteria",
+				"shouldInvalidate": true,
+				"shouldBlacklist": true,
+				"shouldWaiveFee": false
+			},
+			"R19": {
+				"name": "R19",
+				"detail": "Improper formatting of the amount field",
+				"value": "Amount field error",
+				"shouldInvalidate": false,
+				"shouldBlacklist": false,
+				"shouldWaiveFee": false
+			}
+		},
+		"enabled": true,
+		"maxCommentLength": 255
+	},
+	"general": {
+		"restrictedDivisionIds": [
+			"NEW.004",
+			"KYA.003",
+			"MKC.001",
+			"NSE.202",
+			"CMH.002",
+			"MKE.004",
+			"CAK.001",
+			"BHN.003",
+			"BHN.005",
+			"NMW.003",
+			"ENGINT.202",
+			"CVG.003",
+			"INS.002",
+			"NER.202",
+			"CAR.202"
+		],
+		"activeDivisionIds": [
+			"BER.8150",
+			"BHC.8302",
+			"BHC.8304",
+			"BHC.8338",
+			"BHC.8368",
+			"BHR.8301",
+			"BHR.8303",
+			"BHR.8337",
+			"BHR.8367",
+			"CHTR.8141",
+			"CHTR.8142",
+			"CHTR.8143",
+			"CHTR.8203",
+			"CHTR.8245",
+			"CHTR.8246",
+			"CHTR.8284",
+			"CHTR.8311",
+			"CHTR.8313",
+			"CHTR.8314",
+			"CHTR.8336",
+			"CHTR.8345",
+			"CHTR.8350",
+			"CHTR.8351",
+			"CHTR.8352",
+			"CHTR.8353",
+			"CHTR.8354",
+			"CHTR.8356",
+			"CHTR.8357",
+			"CHTR.8381",
+			"CHTR.8411",
+			"CHTR.8412",
+			"CHTR.8413",
+			"CHTR.8414",
+			"CHTR.8522",
+			"CHTR.8750",
+			"CHTR.8751",
+			"CHTR.8752",
+			"CHTR.8753",
+			"CHTR.8781",
+			"CHTR.8783",
+			"CHTR.8787",
+			"CHTR.8805",
+			"CHTR.8845",
+			"CTX.8260",
+			"DTC.001",
+			"HWI.8109",
+			"KAC.8347",
+			"LBT.8150",
+			"LNK.8347",
+			"LXM.8448",
+			"MSP.001",
+			"NAT.8448",
+			"NBC.001",
+			"NBCRA.001",
+			"NTX.8260",
+			"NYC.8150",
+			"PLM.8448",
+			"RCH.001",
+			"SAN.8448",
+			"STI.8150",
+			"STX.8260",
+			"TCC.8349",
+			"TCN.8349",
+			"TCN.8364",
+			"TMD.8363",
+			"TNE.8358",
+			"TNM.8363",
+			"TNO.8361",
+			"TSO.8362",
+			"TWS.8348"
+		],
+		"transactionResearchMonthsLimit": 7,
+		"environment": "local",
+		"page_size": 50
+	}
+}

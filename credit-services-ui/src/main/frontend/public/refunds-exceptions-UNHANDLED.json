@@ -1,0 +1,182 @@
+{
+	"body": [
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O594138",
+					"providerRefTransId": "O594138",
+					"timestamp": "2024-08-19T15:50:00.395861Z",
+					"amount": 850.98,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "QA AuM TEST"
+					},
+					"payment": {
+						"spmId": null,
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "QA AuM TEST",
+							"routingNumber": "122199983",
+							"maskedAccountNumber": "5901",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "EnterpriseIVR"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "LNK.8347",
+							"ban": "8347100213844486",
+							"amount": 850.98,
+							"billerInstanceId": "4486",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 754,
+				"refundRequestId": "PE60841",
+				"transactionId": "O594138",
+				"createdBy": {
+					"name": {
+						"forename": "Bindhu",
+						"surname": "Yesodha Subramanian",
+						"combined_name": "Yesodha Subramanian, Bindhu"
+					},
+					"ID": "P2234913",
+					"email_address": "Bindhu.YesodhaSubramanian@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Bindhu",
+						"surname": "Yesodha Subramanian",
+						"combined_name": "Yesodha Subramanian, Bindhu"
+					},
+					"ID": "P2234913",
+					"email_address": "Bindhu.YesodhaSubramanian@charter.com"
+				},
+				"exceptions": [
+					{
+						"refundAttemptSubmissionTimestamp": "2024-08-19T16:50:00.216353Z",
+						"source": "PAYMENT",
+						"refundExceptionFileId": "NA",
+						"refundExceptionId": "R60843",
+						"refundExceptionCode": "EFT_ACCOUNT_CLOSED",
+						"refundExceptionMessage": "Account Closed",
+						"refundExceptionTimestamp": "2024-08-19T16:52:03.133026Z",
+						"refundExceptionHandled": false
+					}
+				],
+				"refundAttempts": [
+					{
+						"submittedTimestamp": "2024-08-19T16:50:00.216353Z",
+						"refundMethod": "ORIGINAL",
+						"initiatedBy": {
+							"name": {
+								"forename": "Bindhu",
+								"surname": "Yesodha Subramanian",
+								"combined_name": "Yesodha Subramanian, Bindhu"
+							},
+							"ID": "P2234913",
+							"email_address": "Bindhu.YesodhaSubramanian@charter.com"
+						},
+						"refundTransactionId": "R60843",
+						"preAuthTransactionId": null,
+						"refundRequestId": "PE60841",
+						"status": "COMPLETE_ERROR",
+						"failureReasonMessage": "Account Closed",
+						"failureReasonCode": "754",
+						"failureSource": "PAYMENT",
+						"refundFailure": {
+							"failureSource": "PAYMENT",
+							"timestamp": "2024-08-19T16:52:03.133026Z",
+							"reasonCode": "754",
+							"reasonMessage": "Account Closed",
+							"sequenceNumber": null,
+							"fileId": null,
+							"failureDate": "2024-08-19"
+						},
+						"completedTimestamp": "2024-08-19T16:52:03.133026Z"
+					}
+				],
+				"exceptionId": null,
+				"originalTransId": "O594138",
+				"allocations": [
+					{
+						"originalAmount": 754,
+						"scDivId": "LNK.8347",
+						"ban": "8347100213844486",
+						"amount": 754,
+						"billerInstanceId": "4486",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [
+							{
+								"notificationType": "FAILED_REFUND_ADJ",
+								"billerNotificationStatus": "FAILED",
+								"createdTimestamp": "2024-08-19T16:52:06.211393Z",
+								"sentTimestamp": "2024-08-19T16:52:07.329442Z",
+								"acknowledgedTimestamp": null,
+								"correlationId": null
+							},
+							{
+								"notificationType": "REFUND_ADJ",
+								"billerNotificationStatus": "NOTIFIED",
+								"createdTimestamp": "2024-08-19T16:40:48.804796Z",
+								"sentTimestamp": "2024-08-19T16:40:49.411775Z",
+								"acknowledgedTimestamp": "2024-08-19T16:40:49.995010Z",
+								"correlationId": "cb1f69c2-cb3c-4536-a093-9ffcef32f8b9"
+							}
+						],
+						"reversals": []
+					}
+				],
+				"timestamp": "2024-08-19T16:40:48.697278Z",
+				"refundPayment": null,
+				"requestType": "UNKNOWN",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "DUPLICATE_PAYMENT",
+				"status": "EXCEPTION",
+				"submittedBy": null,
+				"notes": "**Payment Services- Electronic refund initiated to customers bank account - please allow 3-5 business days for processing.**",
+				"rejections": null,
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null
+			}
+		}
+	],
+	"page": 1,
+	"pageSize": 50,
+	"totalResults": 1,
+	"hasPrevPage": false,
+	"hasNextPage": false,
+	"maxPage": 1
+}

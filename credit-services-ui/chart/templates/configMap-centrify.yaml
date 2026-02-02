@@ -1,0 +1,13 @@
+{{- if .Values.centrify -}}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "chart.fullname" . }}-centrify
+data:
+  applicationName: {{ include "chart.fullname" . }}
+  teamName: {{ .Values.team }}
+  applicationEnvironment: {{ .Values.env | upper}}
+  secretsfileName: application-db.properties
+  secretsfilePath: /secrets/
+  refreshFrequencyInMs: "0"
+{{- end -}} 

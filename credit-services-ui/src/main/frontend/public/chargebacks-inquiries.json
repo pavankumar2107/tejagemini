@@ -1,0 +1,394 @@
+{
+	"body": [
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O553955",
+					"providerRefTransId": "T2377283",
+					"timestamp": "2024-03-05T19:50:00.505057Z",
+					"amount": 167.02,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "priyank"
+					},
+					"payment": {
+						"spmId": null,
+						"result": null,
+						"paymentMethodIdentifier": "CC",
+						"paymentMethodInfo": {
+							"cardName": "priyank",
+							"cardType": "MC",
+							"cardLastFour": "5557",
+							"cardExpDate": {
+								"month": 12,
+								"year": 2027
+							},
+							"cardAuth": {
+								"providerIndicatedPrepaid": false,
+								"reloadableCard": false,
+								"authTransId": "T2377283",
+								"authToken": "555555OJPXJP5557",
+								"authCode": "tst670",
+								"responseCode": "PASS",
+								"AVSResponseCode": "PASS",
+								"CVVResponseCode": "PASS"
+							},
+							"cardAuthReversal": null,
+							"cardChargebacks": [
+								{
+									"amount": 100,
+									"chargebackFilename": "08-19-2024-ui-uploaded-1724070761130.csv",
+									"manualAllocationRequired": false,
+									"exceptionId": null,
+									"originalTransId": "O553955",
+									"allocations": [
+										{
+											"originalAmount": 100,
+											"scDivId": "KAC.8347",
+											"ban": "8347400183625141",
+											"amount": 100,
+											"billerInstanceId": "5141",
+											"subAccountNumber": null,
+											"soloAccountNumber": null,
+											"adjustmentType": "CHARGEBACK",
+											"billerNotifications": [],
+											"reversals": []
+										}
+									],
+									"chargebackId": "PE60804",
+									"initialSequenceNumber": null,
+									"source": "DISCOVER",
+									"originalTransDate": "2024-03-05T00:00:00Z",
+									"originalTransAmount": 167.02,
+									"cardType": "MC",
+									"cardToken": null,
+									"vendorReasonCode": "01",
+									"isInquiry": true,
+									"sequenceNumber": "123",
+									"chargebackStatus": "FINALIZED",
+									"chargebackResult": "LOST",
+									"chargebackInitiatedDate": "2024-08-19",
+									"chargebackAmount": 100,
+									"chargebackRepresentment": "AUTO_ACCEPTED",
+									"chargebackDate": "2024-08-19",
+									"responseDueDate": "2024-09-01",
+									"reasonCode": "OTHER",
+									"events": [
+										{
+											"chargebackEventId": "C61170",
+											"chargebackFileId": null,
+											"chargebackEventType": "ACCEPTED",
+											"chargebackEventTimestamp": "2024-09-02T08:25:01.253884Z",
+											"amount": null,
+											"updatedBy": null
+										}
+									],
+									"TDNumber": "123",
+									"agentName": null,
+									"providerSpecificAttributes": {}
+								},
+								{
+									"amount": 167.02,
+									"chargebackFilename": "03072024_cts_INT_2.csv",
+									"manualAllocationRequired": false,
+									"exceptionId": null,
+									"originalTransId": "O553955",
+									"allocations": [
+										{
+											"originalAmount": 167.02,
+											"scDivId": "KAC.8347",
+											"ban": "8347400183625141",
+											"amount": 167.02,
+											"billerInstanceId": "5141",
+											"subAccountNumber": null,
+											"soloAccountNumber": null,
+											"adjustmentType": "CHARGEBACK",
+											"billerNotifications": [
+												{
+													"notificationType": "CHARGEBACK_INITIAL_ADJ",
+													"billerNotificationStatus": "NOTIFIED",
+													"createdTimestamp": "2024-03-07T19:04:17.668580Z",
+													"sentTimestamp": "2024-03-07T19:04:19.415891Z",
+													"acknowledgedTimestamp": "2024-03-07T19:04:19.315455Z",
+													"correlationId": "89837d90-88bd-4f59-b3e9-b37cb69ac33f"
+												},
+												{
+													"notificationType": "CHARGEBACK_WIN_ADJ",
+													"billerNotificationStatus": "NOTIFIED",
+													"createdTimestamp": "2024-03-07T19:06:12.548966Z",
+													"sentTimestamp": "2024-03-07T19:06:12.621730Z",
+													"acknowledgedTimestamp": "2024-03-07T19:06:12.920050Z",
+													"correlationId": "d36bd8c9-8b1d-4e26-ad6f-99356b767b2c"
+												}
+											],
+											"reversals": []
+										}
+									],
+									"chargebackId": "PE58088",
+									"initialSequenceNumber": null,
+									"source": "CHASE",
+									"originalTransDate": "2024-03-05T00:00:00Z",
+									"originalTransAmount": 167.02,
+									"cardType": "MC",
+									"cardToken": null,
+									"vendorReasonCode": "37",
+									"isInquiry": false,
+									"sequenceNumber": "111110366",
+									"chargebackStatus": "FINALIZED",
+									"chargebackResult": "WON",
+									"chargebackInitiatedDate": "2024-03-06",
+									"chargebackAmount": 167.02,
+									"chargebackRepresentment": "CHALLENGED",
+									"chargebackDate": "2024-03-06T00:00:00Z",
+									"responseDueDate": "2024-03-06T00:00:00Z",
+									"reasonCode": "FRAUD",
+									"events": [
+										{
+											"chargebackEventId": "C58090",
+											"chargebackFileId": "CF5924",
+											"chargebackEventType": "RECEIVED",
+											"chargebackEventTimestamp": "2024-03-07T19:04:17.642228Z",
+											"amount": 167.02,
+											"updatedBy": null
+										},
+										{
+											"chargebackEventId": "C58092",
+											"chargebackFileId": "CF5926",
+											"chargebackEventType": "CHALLENGED_WON",
+											"chargebackEventTimestamp": "2024-03-07T19:06:12.551030Z",
+											"amount": -167.02,
+											"updatedBy": null
+										}
+									],
+									"TDNumber": "360017",
+									"agentName": null,
+									"providerSpecificAttributes": {}
+								}
+							]
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "Gateway"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": false,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "KAC.8347",
+							"ban": "8347400183625141",
+							"amount": 167.02,
+							"billerInstanceId": "5141",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": [],
+					"chargebacks": [
+						{
+							"amount": 100,
+							"chargebackFilename": "08-19-2024-ui-uploaded-1724070761130.csv",
+							"manualAllocationRequired": false,
+							"exceptionId": null,
+							"originalTransId": "O553955",
+							"allocations": [
+								{
+									"originalAmount": 100,
+									"scDivId": "KAC.8347",
+									"ban": "8347400183625141",
+									"amount": 100,
+									"billerInstanceId": "5141",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "CHARGEBACK",
+									"billerNotifications": [],
+									"reversals": []
+								}
+							],
+							"chargebackId": "PE60804",
+							"initialSequenceNumber": null,
+							"source": "DISCOVER",
+							"originalTransDate": "2024-03-05T00:00:00Z",
+							"originalTransAmount": 167.02,
+							"cardType": "MC",
+							"cardToken": null,
+							"vendorReasonCode": "01",
+							"isInquiry": true,
+							"sequenceNumber": "123",
+							"chargebackStatus": "FINALIZED",
+							"chargebackResult": "LOST",
+							"chargebackInitiatedDate": "2024-08-19",
+							"chargebackAmount": 100,
+							"chargebackRepresentment": "AUTO_ACCEPTED",
+							"chargebackDate": "2024-08-19T00:00:00Z",
+							"responseDueDate": "2024-09-01T00:00:00Z",
+							"reasonCode": "OTHER",
+							"events": [
+								{
+									"chargebackEventId": "C61170",
+									"chargebackFileId": null,
+									"chargebackEventType": "ACCEPTED",
+									"chargebackEventTimestamp": "2024-09-02T08:25:01.253884Z",
+									"amount": null,
+									"updatedBy": null
+								}
+							],
+							"TDNumber": "123",
+							"agentName": null,
+							"providerSpecificAttributes": {}
+						},
+						{
+							"amount": 167.02,
+							"chargebackFilename": "03072024_cts_INT_2.csv",
+							"manualAllocationRequired": false,
+							"exceptionId": null,
+							"originalTransId": "O553955",
+							"allocations": [
+								{
+									"originalAmount": 167.02,
+									"scDivId": "KAC.8347",
+									"ban": "8347400183625141",
+									"amount": 167.02,
+									"billerInstanceId": "5141",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "CHARGEBACK",
+									"billerNotifications": [
+										{
+											"notificationType": "CHARGEBACK_INITIAL_ADJ",
+											"billerNotificationStatus": "NOTIFIED",
+											"createdTimestamp": "2024-03-07T19:04:17.668580Z",
+											"sentTimestamp": "2024-03-07T19:04:19.415891Z",
+											"acknowledgedTimestamp": "2024-03-07T19:04:19.315455Z",
+											"correlationId": "89837d90-88bd-4f59-b3e9-b37cb69ac33f"
+										},
+										{
+											"notificationType": "CHARGEBACK_WIN_ADJ",
+											"billerNotificationStatus": "NOTIFIED",
+											"createdTimestamp": "2024-03-07T19:06:12.548966Z",
+											"sentTimestamp": "2024-03-07T19:06:12.621730Z",
+											"acknowledgedTimestamp": "2024-03-07T19:06:12.920050Z",
+											"correlationId": "d36bd8c9-8b1d-4e26-ad6f-99356b767b2c"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"chargebackId": "PE58088",
+							"initialSequenceNumber": null,
+							"source": "CHASE",
+							"originalTransDate": "2024-03-05T00:00:00Z",
+							"originalTransAmount": 167.02,
+							"cardType": "MC",
+							"cardToken": null,
+							"vendorReasonCode": "37",
+							"isInquiry": false,
+							"sequenceNumber": "111110366",
+							"chargebackStatus": "FINALIZED",
+							"chargebackResult": "WON",
+							"chargebackInitiatedDate": "2024-03-06",
+							"chargebackAmount": 167.02,
+							"chargebackRepresentment": "CHALLENGED",
+							"chargebackDate": "2024-03-06T00:00:00Z",
+							"responseDueDate": "2024-03-06T00:00:00Z",
+							"reasonCode": "FRAUD",
+							"events": [
+								{
+									"chargebackEventId": "C58090",
+									"chargebackFileId": "CF5924",
+									"chargebackEventType": "RECEIVED",
+									"chargebackEventTimestamp": "2024-03-07T19:04:17.642228Z",
+									"amount": 167.02,
+									"updatedBy": null
+								},
+								{
+									"chargebackEventId": "C58092",
+									"chargebackFileId": "CF5926",
+									"chargebackEventType": "CHALLENGED_WON",
+									"chargebackEventTimestamp": "2024-03-07T19:06:12.551030Z",
+									"amount": -167.02,
+									"updatedBy": null
+								}
+							],
+							"TDNumber": "360017",
+							"agentName": null,
+							"providerSpecificAttributes": {}
+						}
+					],
+					"returns": [],
+					"misappliedPayments": [],
+					"totalPaymentExceptions": 2,
+					"totalNonMisappliedPaymentExceptions": 2
+				}
+			},
+			"chargeback": {
+				"amount": 100,
+				"chargebackFilename": "08-19-2024-ui-uploaded-1724070761130.csv",
+				"manualAllocationRequired": false,
+				"exceptionId": null,
+				"originalTransId": "O553955",
+				"allocations": [
+					{
+						"originalAmount": 100,
+						"scDivId": "KAC.8347",
+						"ban": "8347400183625141",
+						"amount": 100,
+						"billerInstanceId": "5141",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "CHARGEBACK",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"chargebackId": "PE60804",
+				"initialSequenceNumber": null,
+				"source": "DISCOVER",
+				"originalTransDate": "2024-03-05T00:00:00Z",
+				"originalTransAmount": 167.02,
+				"cardType": "MC",
+				"cardToken": null,
+				"vendorReasonCode": "01",
+				"isInquiry": true,
+				"sequenceNumber": "123",
+				"chargebackStatus": "FINALIZED",
+				"chargebackResult": "LOST",
+				"chargebackInitiatedDate": "2024-08-19",
+				"chargebackAmount": 100,
+				"chargebackRepresentment": "AUTO_ACCEPTED",
+				"chargebackDate": "2024-08-19T00:00:00Z",
+				"responseDueDate": "2024-09-01T00:00:00Z",
+				"reasonCode": "OTHER",
+				"events": [
+					{
+						"chargebackEventId": "C61170",
+						"chargebackFileId": null,
+						"chargebackEventType": "ACCEPTED",
+						"chargebackEventTimestamp": "2024-09-02T08:25:01.253884Z",
+						"amount": null,
+						"updatedBy": null
+					}
+				],
+				"TDNumber": "123",
+				"agentName": null,
+				"providerSpecificAttributes": {}
+			}
+		}
+	],
+	"page": 1,
+	"pageSize": 50,
+	"totalResults": 1,
+	"hasPrevPage": false,
+	"hasNextPage": false,
+	"maxPage": 1
+}

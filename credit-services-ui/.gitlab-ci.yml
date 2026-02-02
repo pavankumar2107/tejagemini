@@ -1,0 +1,97 @@
+stages:
+  - Install
+#  - Build
+  - publish
+  - build
+  - deploy
+
+variables:
+  HARNESS_INFRASTRUCTURE: "" 
+  HARNESS_ENVIRONMENT: ""
+  ENVIRONMENT:
+    value: ""
+    description: "Override environment (leave empty for branch-based auto-selection.. feature/* | develop -> dev,  release/* | bugfix/* | hotfix/* -> sit)"
+    options:
+      - ""
+      - "dev"
+      - "sit"
+  SKIP_TESTS: "true"    
+
+include:
+  - component: ${SPECFLOW_PATH_SPS}/ci-cd-components/node/install@main
+    inputs:
+      runner-tag: ${SPS_GITLAB_RUNNER_TAG_MAVEN}
+      package-manager: "npm"
+      build-image: docker-artifactory.spectrumflow.net/docker/node
+      node-version: 16.15.1
+      project-path: $CI_PROJECT_DIR/src/main/frontend
+      job-prefix : "csui"
+      stage: "Install"
+  
+#  - component: ${SPECFLOW_PATH_SPS}/ci-cd-components/node/build@main
+#    inputs:
+#      runner-tag: ${SPS_GITLAB_RUNNER_TAG_MAVEN}
+#      package-manager: "npm"
+#      build-image: docker-artifactory.spectrumflow.net/docker/node
+#      node-version: 16.15.1
+#      project-path: $CI_PROJECT_DIR/src/main/frontend
+#      job-prefix : "csui"
+#      needs: [{job: "csui Install", artifacts: true}]
+#      stage: "Build"
+  
+  - component: ${SPECFLOW_PATH_SPS}/ci-cd-components/maven/${MVN_BUILD_COMPONENT_VERSION}
+    inputs:
+      project-name: $CI_PROJECT_NAME
+      runner-tag: ${SPS_GITLAB_RUNNER_TAG_MAVEN}
+      publish-image: ${MVN3_OPENJDK17_IMAGE}
+      publish-stage: publish
+      publish-command: |
+        echo "${SPS_MAVEN_PUBLISH_SETUP_B64}" | base64 -d > ./mvn-publish-setup.sh
+        chmod +x ./mvn-publish-setup.sh
+        ./mvn-publish-setup.sh
+      when: "manual"
+    stage: Publish  
+
+  # Kaniko Build Component
+  - component: ${SPECFLOW_PATH_SPS}/ci-cd-components/kaniko-build/${KANIKO_BUILD_COMPONENT_VERSION}
+    inputs:
+      project-name: $CI_PROJECT_NAME
+      stage: build
+      runner-tag: ${SPS_GITLAB_RUNNER_TAG_KANIKO}
+      artifactory-url: ${DOCKER_REGISTRY}
+      artifactory-email: "$INST_ARTIFACTORYCORP_USER"
+      artifactory-api-key: "$INST_ARTIFACTORYCORP_PASS"
+      destination: "${DOCKER_REGISTRY}/${SPS_DOCKER_REGISTRY_CI_PROJECT_PATH_CORE}/$CI_PROJECT_NAME:${BUILD_VERSION}-build.${CI_PIPELINE_ID}"
+      additional-flags: >-
+        --single-snapshot
+      before-script:
+        - echo "${SPS_KANIKO_BUILD_SETUP_B64}" | base64 -d > ./kaniko-build-setup.sh
+        - chmod +x ./kaniko-build-setup.sh
+        - ./kaniko-build-setup.sh
+
+  # Harness Webhook Component
+  - component: ${SPECFLOW_PATH_SPS}/ci-cd-components/harness/${HARNESS_WEBHOOK_COMPONENT_VERSION}
+    inputs:
+      project-name: ${CI_PROJECT_NAME}
+      project-id: ${SPS_HARNESS_PROJECT_ID}
+      org-id: ${SPS_HARNESS_ORG_ID}
+      pipeline-id: ${SPS_HARNESS_PIPELINE_ID}
+      trigger-id: ${SPS_HARNESS_WEBOOK_TRIGGER_ID}
+      api-key: ${SPS_HARNESS_API_KEY}
+      runner-tag: ${SPS_GITLAB_RUNNER_TAG_HARNESS}
+      stage: deploy
+      account-id: ${SPS_HARNESS_ACCOUNT_ID}
+      before-script:
+        - export SERVICE_ID=$(echo "$CI_PROJECT_NAME" | tr -d '-' | tr -d ' ')
+        - export BUILD_VERSION="${BUILD_VERSION}-build.${CI_PIPELINE_ID}"
+        - echo "📌 DEV Build Version == ${CI_PROJECT_NAME}-${BUILD_VERSION}"
+      rules:
+        - when: on_success
+      payload:
+        - '"serviceId": "${SERVICE_ID}"'
+        - '"chartVersion": "${BUILD_VERSION}"'
+        - '"chartName": "${CI_PROJECT_NAME}"'
+        - '"tag": "${SERVICE_ID}"'
+        - '"environment": "${HARNESS_ENVIRONMENT}"'
+        - '"infrastructureName": "${HARNESS_INFRASTRUCTURE}"'
+        - '"configbranch": "$CI_COMMIT_BRANCH"'

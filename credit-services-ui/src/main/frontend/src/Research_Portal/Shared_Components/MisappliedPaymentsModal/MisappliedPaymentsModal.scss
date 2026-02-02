@@ -1,0 +1,64 @@
+table.misapplied-payments-reallocation-table {
+    width: 100%;
+
+    th, td {
+        padding: 5px;
+    }
+
+    tr:not(:first-of-type) {
+        border-top: 1px solid #cecece;
+    }
+    tr + tr.misapplied-payment-reallocation-extra {
+        border-top: none;
+    }
+
+    .misapplied-payment-action-button svg {
+        font-size: 110%;
+    }
+
+    .misapplied-reallocation-input {
+        &.ban {
+            width: 170px;
+        }
+        &.division-id {
+            width: 110px;
+        }
+        &.amount {
+            width: 90px;
+        }
+        &.subAccountNumber {
+            width: 36px;
+        }
+    }
+
+    .misapplied-reallocation-extra-zero {
+        color: #e34343;
+    }
+    .misapplied-reallocation-extra-one {
+        color: #00b337;
+    }
+    .misapplied-reallocation-extra-multi {
+        color: #107be9;
+    }
+
+    .customer-list-entry {
+        height: 38px;
+        padding-top: 9px;
+    }
+}
+
+.dynamic-input {
+    position: relative;
+    margin-bottom: 0px;
+
+    .appender {
+        position: absolute;
+        top: -4px;
+        right: -7px;
+
+        svg {
+            font-size: 16pt;
+            margin-top: 12px;
+        }
+    }
+}

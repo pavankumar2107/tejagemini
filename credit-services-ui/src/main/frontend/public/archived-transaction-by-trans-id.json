@@ -1,0 +1,417 @@
+{
+  "body": {
+    "paymentTransaction": {
+      "cpsTransId": "O454859945",
+      "providerRefTransId": "T542895649",
+      "timestamp": "2025-05-18T09:45:26.798749Z",
+      "amount": 758.34,
+      "accountHolderName": {
+        "forename": "",
+        "surname": "",
+        "combined_name": "Jonna Schultz"
+      },
+      "payment": {
+        "spmId": "249125214",
+        "result": {
+          "transactionId": "T542895649",
+          "paymentResultType": null,
+          "responseCode": null,
+          "providerResponseCode": null,
+          "providerMessage": null,
+          "reasonText": null,
+          "timestamp": null
+        },
+        "paymentMethodIdentifier": "CC",
+        "paymentMethodInfo": {
+          "cardName": "Jonna Schultz",
+          "cardType": "MC",
+          "cardLastFour": "1805",
+          "cardExpDate": {
+            "month": 2,
+            "year": 2026
+          },
+          "cardAuth": {
+            "providerIndicatedPrepaid": false,
+            "reloadableCard": false,
+            "authTransId": "T542895649",
+            "authToken": "512985YIMITP1805",
+            "authCode": null,
+            "responseCode": null,
+            "AVSResponseCode": "PASS",
+            "CVVResponseCode": "NOT_PERFORMED"
+          },
+          "cardAuthReversal": null,
+          "cardChargebacks": []
+        },
+        "paymentDepositType": "DEPOSIT",
+        "channel": "SpectrumMobile"
+      },
+      "status": "PARTIALLY_REFUNDED",
+      "originalStatus": "COMPLETE",
+      "refundable": true,
+      "priorReturn": false,
+      "allocations": [
+        {
+          "originalAmount": null,
+          "scDivId": "MSP.001",
+          "ban": "1005360386",
+          "amount": 758.34,
+          "billerInstanceId": null,
+          "subAccountNumber": null,
+          "soloAccountNumber": null,
+          "adjustmentType": null,
+          "billerNotifications": [],
+          "reversals": null
+        }
+      ]
+    },
+    "refunds": {
+      "PE3940": {
+        "amount": 429.26,
+        "refundRequestId": null,
+        "transactionId": "O454859945",
+        "createdBy": {
+          "name": null,
+          "ID": null,
+          "email_address": null
+        },
+        "approver": null,
+        "assignedTo": null,
+        "exceptions": null,
+        "refundAttempts": [
+          {
+            "submittedTimestamp": null,
+            "refundMethod": null,
+            "initiatedBy": null,
+            "refundTransactionId": "O455029789",
+            "preAuthTransactionId": null,
+            "refundRequestId": null,
+            "status": null,
+            "failureReasonMessage": null,
+            "failureReasonCode": null,
+            "failureSource": null,
+            "refundFailure": null,
+            "completedTimestamp": null
+          }
+        ],
+        "exceptionId": null,
+        "originalTransId": "O454859945",
+        "allocations": [
+          {
+            "originalAmount": 758.34,
+            "scDivId": "MSP.001",
+            "ban": "1005360386",
+            "amount": 429.26,
+            "billerInstanceId": null,
+            "subAccountNumber": null,
+            "soloAccountNumber": null,
+            "adjustmentType": "REFUND",
+            "billerNotifications": [],
+            "reversals": null
+          }
+        ],
+        "timestamp": "2025-05-18T13:22:05.133459Z",
+        "refundPayment": null,
+        "requestType": null,
+        "refundMethod": null,
+        "reasonCode": null,
+        "status": "COMPLETE",
+        "submittedBy": null,
+        "notes": null,
+        "rejections": null,
+        "originalLine": null,
+        "lineNumber": null,
+        "paymentType": null,
+        "targetBillingAccountNumber": null,
+        "targetDivisionId": null
+      }
+    },
+    "misappliedPayments": [],
+    "chargebacks": [
+      {
+        "amount": 329.08,
+        "chargebackFilename": null,
+        "manualAllocationRequired": null,
+        "exceptionId": null,
+        "originalTransId": "O454859945",
+        "allocations": [
+          {
+            "originalAmount": 329.08,
+            "scDivId": "MSP.001",
+            "ban": "1005360386",
+            "amount": -329.08,
+            "billerInstanceId": null,
+            "subAccountNumber": null,
+            "soloAccountNumber": null,
+            "adjustmentType": "CHARGEBACK",
+            "billerNotifications": [],
+            "reversals": null
+          }
+        ],
+        "chargebackId": null,
+        "initialSequenceNumber": "773787386",
+        "source": "CHASE",
+        "originalTransDate": null,
+        "originalTransAmount": null,
+        "cardType": null,
+        "cardToken": "512985YIMITP1805",
+        "vendorReasonCode": null,
+        "isInquiry": false,
+        "sequenceNumber": "773787386",
+        "chargebackStatus": "FINALIZED",
+        "chargebackResult": "WON",
+        "chargebackInitiatedTimestamp": "2025-06-27T00:00:00Z",
+        "chargebackAmount": 329.08,
+        "chargebackRepresentment": null,
+        "chargebackDate": "2025-06-27T00:00:00Z",
+        "responseDueDate": "2025-08-05T00:00:00Z",
+        "reasonCode": "OTHER",
+        "events": [
+          {
+            "chargebackEventId": null,
+            "chargebackFileId": null,
+            "chargebackEventType": "CHALLENGED_WON",
+            "chargebackEventTimestamp": "2025-08-07T11:23:09.104153Z",
+            "amount": null,
+            "updatedBy": null
+          }
+        ],
+        "TDNumber": "360020",
+        "agentName": null,
+        "providerSpecificAttributes": {}
+      },
+      {
+        "amount": 329.08,
+        "chargebackFilename": null,
+        "manualAllocationRequired": null,
+        "exceptionId": null,
+        "originalTransId": "O454859945",
+        "allocations": [
+          {
+            "originalAmount": 329.08,
+            "scDivId": "MSP.001",
+            "ban": "1005360386",
+            "amount": 329.08,
+            "billerInstanceId": null,
+            "subAccountNumber": null,
+            "soloAccountNumber": null,
+            "adjustmentType": "CHARGEBACK",
+            "billerNotifications": [],
+            "reversals": null
+          }
+        ],
+        "chargebackId": null,
+        "initialSequenceNumber": "773787386",
+        "source": "CHASE",
+        "originalTransDate": null,
+        "originalTransAmount": null,
+        "cardType": null,
+        "cardToken": "512985YIMITP1805",
+        "vendorReasonCode": null,
+        "isInquiry": false,
+        "sequenceNumber": "773787386",
+        "chargebackStatus": "FINALIZED",
+        "chargebackResult": "WON",
+        "chargebackInitiatedTimestamp": "2025-06-27T00:00:00Z",
+        "chargebackAmount": 329.08,
+        "chargebackRepresentment": null,
+        "chargebackDate": "2025-06-27T00:00:00Z",
+        "responseDueDate": "2025-08-05T00:00:00Z",
+        "reasonCode": "OTHER",
+        "events": [
+          {
+            "chargebackEventId": null,
+            "chargebackFileId": null,
+            "chargebackEventType": "RECEIVED",
+            "chargebackEventTimestamp": "2025-06-28T11:47:15.456096Z",
+            "amount": null,
+            "updatedBy": null
+          }
+        ],
+        "TDNumber": "360020",
+        "agentName": null,
+        "providerSpecificAttributes": {}
+      }
+    ],
+    "returns": null,
+    "hasArchivedPaymentExceptions": {
+      "hasChargebacks": true,
+      "hasRefunds": true,
+      "hasReturn": false,
+      "hasMisapplied": false
+    },
+    "paymentExceptions": {
+      "refunds": [
+        {
+          "amount": 429.26,
+          "refundRequestId": null,
+          "transactionId": "O454859945",
+          "createdBy": {
+            "name": null,
+            "ID": null,
+            "email_address": null
+          },
+          "approver": null,
+          "assignedTo": null,
+          "exceptions": null,
+          "refundAttempts": [
+            {
+              "submittedTimestamp": null,
+              "refundMethod": null,
+              "initiatedBy": null,
+              "refundTransactionId": "O455029789",
+              "preAuthTransactionId": null,
+              "refundRequestId": null,
+              "status": null,
+              "failureReasonMessage": null,
+              "failureReasonCode": null,
+              "failureSource": null,
+              "refundFailure": null,
+              "completedTimestamp": null
+            }
+          ],
+          "exceptionId": null,
+          "originalTransId": "O454859945",
+          "allocations": [
+            {
+              "originalAmount": 758.34,
+              "scDivId": "MSP.001",
+              "ban": "1005360386",
+              "amount": 429.26,
+              "billerInstanceId": null,
+              "subAccountNumber": null,
+              "soloAccountNumber": null,
+              "adjustmentType": "REFUND",
+              "billerNotifications": [],
+              "reversals": null
+            }
+          ],
+          "timestamp": "2025-05-18T13:22:05.133459Z",
+          "refundPayment": null,
+          "requestType": null,
+          "refundMethod": null,
+          "reasonCode": null,
+          "status": "COMPLETE",
+          "submittedBy": null,
+          "notes": null,
+          "rejections": null,
+          "originalLine": null,
+          "lineNumber": null,
+          "paymentType": null,
+          "targetBillingAccountNumber": null,
+          "targetDivisionId": null
+        }
+      ],
+      "chargebacks": [
+        {
+          "amount": 329.08,
+          "chargebackFilename": null,
+          "manualAllocationRequired": null,
+          "exceptionId": null,
+          "originalTransId": "O454859945",
+          "allocations": [
+            {
+              "originalAmount": 329.08,
+              "scDivId": "MSP.001",
+              "ban": "1005360386",
+              "amount": -329.08,
+              "billerInstanceId": null,
+              "subAccountNumber": null,
+              "soloAccountNumber": null,
+              "adjustmentType": "CHARGEBACK",
+              "billerNotifications": [],
+              "reversals": null
+            }
+          ],
+          "chargebackId": null,
+          "initialSequenceNumber": "773787386",
+          "source": "CHASE",
+          "originalTransDate": null,
+          "originalTransAmount": null,
+          "cardType": null,
+          "cardToken": "512985YIMITP1805",
+          "vendorReasonCode": null,
+          "isInquiry": false,
+          "sequenceNumber": "773787386",
+          "chargebackStatus": "FINALIZED",
+          "chargebackResult": "WON",
+          "chargebackInitiatedTimestamp": "2025-06-27T00:00:00Z",
+          "chargebackAmount": 329.08,
+          "chargebackRepresentment": null,
+          "chargebackDate": "2025-06-27T00:00:00Z",
+          "responseDueDate": "2025-08-05T00:00:00Z",
+          "reasonCode": "OTHER",
+          "events": [
+            {
+              "chargebackEventId": null,
+              "chargebackFileId": null,
+              "chargebackEventType": "CHALLENGED_WON",
+              "chargebackEventTimestamp": "2025-08-07T11:23:09.104153Z",
+              "amount": null,
+              "updatedBy": null
+            }
+          ],
+          "TDNumber": "360020",
+          "agentName": null,
+          "providerSpecificAttributes": {}
+        },
+        {
+          "amount": 329.08,
+          "chargebackFilename": null,
+          "manualAllocationRequired": null,
+          "exceptionId": null,
+          "originalTransId": "O454859945",
+          "allocations": [
+            {
+              "originalAmount": 329.08,
+              "scDivId": "MSP.001",
+              "ban": "1005360386",
+              "amount": 329.08,
+              "billerInstanceId": null,
+              "subAccountNumber": null,
+              "soloAccountNumber": null,
+              "adjustmentType": "CHARGEBACK",
+              "billerNotifications": [],
+              "reversals": null
+            }
+          ],
+          "chargebackId": null,
+          "initialSequenceNumber": "773787386",
+          "source": "CHASE",
+          "originalTransDate": null,
+          "originalTransAmount": null,
+          "cardType": null,
+          "cardToken": "512985YIMITP1805",
+          "vendorReasonCode": null,
+          "isInquiry": false,
+          "sequenceNumber": "773787386",
+          "chargebackStatus": "FINALIZED",
+          "chargebackResult": "WON",
+          "chargebackInitiatedTimestamp": "2025-06-27T00:00:00Z",
+          "chargebackAmount": 329.08,
+          "chargebackRepresentment": null,
+          "chargebackDate": "2025-06-27T00:00:00Z",
+          "responseDueDate": "2025-08-05T00:00:00Z",
+          "reasonCode": "OTHER",
+          "events": [
+            {
+              "chargebackEventId": null,
+              "chargebackFileId": null,
+              "chargebackEventType": "RECEIVED",
+              "chargebackEventTimestamp": "2025-06-28T11:47:15.456096Z",
+              "amount": null,
+              "updatedBy": null
+            }
+          ],
+          "TDNumber": "360020",
+          "agentName": null,
+          "providerSpecificAttributes": {}
+        }
+      ],
+      "returns": [],
+      "misappliedPayments": [],
+      "totalPaymentExceptions": 3,
+      "totalNonMisappliedPaymentExceptions": 3
+    }
+  }
+}

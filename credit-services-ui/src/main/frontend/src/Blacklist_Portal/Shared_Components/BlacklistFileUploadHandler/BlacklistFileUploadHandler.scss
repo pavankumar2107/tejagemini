@@ -1,0 +1,25 @@
+.blacklist-upload-buttons hr {
+    width: 24px;
+}
+
+/*
+.blacklist.upload-in-progress {
+    min-height: 300px;
+}
+*/
+
+.processing-progress .progress-bar {
+    background-color: lightslategray;
+}
+
+.upload-file-progress-description {
+    display: flex;
+    justify-content: space-between;
+
+    > div {
+        margin-bottom: 2px;
+    }
+    button.btn-sm {
+        line-height: 1;
+    }
+}

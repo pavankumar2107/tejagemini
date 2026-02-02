@@ -1,0 +1,19 @@
+package com.charter.payment.creditservices.ui.backend.api.model.constants;
+
+public enum BillerNotificationType {
+    REFUND_ADJ,
+    FAILED_REFUND_ADJ,
+    REFUND_REVERSAL_ADJ,
+
+    CHARGEBACK_INITIAL_ADJ,
+    FAILED_CHARGEBACK_INITIAL_ADJ,
+    CHARGEBACK_WIN_ADJ,
+    FAILED_CHARGEBACK_WON_ADJ,
+    CHARGEBACK_LOSS_ADJ,
+    FAILED_CHARGEBACK_LOSS_ADJ,
+
+    RETURN_ADJ,
+    FAILED_RETURN_ADJ,
+    RETURN_ADJ_FEE,
+    RETURN_FEE_REVERSAL_ADJ
+}

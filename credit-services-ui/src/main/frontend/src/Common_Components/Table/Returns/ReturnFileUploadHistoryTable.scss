@@ -1,0 +1,65 @@
+.return-file-success-failure-record {
+    .badge {
+        &.record-success {
+            background-color: #59d64a;
+
+            svg {
+                fill: green;
+            }
+        }
+        &.record-fail {
+            background-color: red;
+
+            svg {
+                fill: red;
+            }
+        }
+        &.record-processing {
+            background-color: #4ebeff;
+
+            svg {
+                fill: #4ebeff;
+            }
+        }
+        
+        span.icon {
+            background-color: white;
+            border-radius: 5px;
+        }
+        > span {
+            vertical-align: middle;
+        }
+    }
+}
+
+.return-file-record-error-details {
+    padding: 5px;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    margin-top: 5px;
+    width: 100%;
+    font-size: 70%;
+}
+
+.return-records-uploader .badge:last-child {
+    margin-top: 5px;
+}
+
+.return-upload-history-errors-table {
+    width: 100%;
+
+    th:nth-child(1),
+    th:nth-child(2) {
+        width: 200px;
+    }
+
+    th {
+        background-color: #727272;
+    }
+
+    tr {
+        background-color: #ffdcdc;
+        border-bottom: 2px solid whitesmoke;
+    }
+}

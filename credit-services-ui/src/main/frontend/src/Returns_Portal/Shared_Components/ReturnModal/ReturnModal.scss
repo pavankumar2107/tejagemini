@@ -1,0 +1,76 @@
+.return-exception-tables-container {
+    display: flex;
+    flex-direction: row;
+
+    > div {
+        display: block;
+    }
+    > div:not(:first-of-type) {
+        margin-left: 1px;
+    }
+
+    .badge {
+        white-space: normal;
+    }
+}
+
+.return-exception-table {
+    display: inline-block;
+    color: white;
+
+    > div:first-of-type {
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+    }
+    > div:first-of-type > span:last-of-type {
+        border-top-right-radius: 5px;
+    }
+
+    > div:last-of-type {
+        border-bottom-left-radius: 5px;
+        border-bottom-right-radius: 5px;
+    }
+    > div:last-of-type > span:last-of-type {
+        border-bottom-right-radius: 5px;
+    }
+
+    > div {
+        border-top: 1px solid #f5fab2;
+        background-color: #0a0a0a;
+        display: flex;
+        flex-direction: row;
+    }
+    > div > span {
+        padding: 5px;
+        display: inline-block;
+        width: 125px;
+    }
+    > div > span:last-of-type {
+        background-color: darkslategrey;
+    }
+}
+
+.return-exception-events-table {
+    background-color: darkslategray;
+    border-radius: 5px;
+    overflow: hidden;
+
+    .expanded-table {
+        color: white;
+        height: 100%;
+
+        thead th {
+            padding: 0px 2px;
+            background-color: #0a0a0a;
+        }
+
+        tbody tr {
+            border-bottom: 1px dotted #b3b3b3;
+        }
+
+        th:not(:last-child),
+        td:not(:last-child) {
+            border-right: 1px solid white;
+        }
+    }
+}

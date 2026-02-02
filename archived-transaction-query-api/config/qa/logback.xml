@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+	<property value="/apps/logs" name="LOG_PATH"/>
+	<property value="archived-transaction-query-api" name="APP_NAME"/>
+	<property value="qa" name="APP_ENV"/>
+	<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+		<layout class="ch.qos.logback.classic.PatternLayout">
+			<Pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} hostname=${HOSTNAME} app_env=${APP_ENV} app_name=${APP_NAME} thread_id=%thread requestId=%X{requestId} logType=%-5level %logger{36} - %msg%n</Pattern>
+		</layout>
+	</appender>
+	<!-- Put application-specific log levels here -->
+	<logger name="com.charter.payment" level="DEBUG"/>
+	<logger name="com.zaxxer.hikari.HikariConfig" level="DEBUG"/>
+	<!--<logger name="com.zaxxer.hikari" level="TRACE"/>-->
+	<!--<logger name="org.hibernate.SQL" level="DEBUG"/>-->
+
+	<root level="info">
+		<appender-ref ref="STDOUT"/>
+	</root>
+</configuration>

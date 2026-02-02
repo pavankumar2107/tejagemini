@@ -1,0 +1,87 @@
+{
+	"body": {
+		"transactions": [
+			{
+				"paymentTransaction": {
+					"cpsTransId": 2123478,
+					"timestamp": "2020-02-13T14:12:15Z",
+					"amount": 3000.00,
+					"accountHolderName": {
+						"forename": "Will",
+						"surname": "Hurst",
+						"combined_name": "Will Hurst"
+					},
+					
+					"payment": {
+						"paymentMethodIdentifier": "EFT",
+						"paymentDepositType": "CONDITIONAL_DEPOSIT",
+						"paymentMethodInfo": {
+							"accountName": "William Hurst",
+							"routingNumber": 111000614,
+							"maskedAccountNumber": "XXXXXX8881",
+							"responseCode": "PASS",
+							"returns": [
+	
+							]
+						}
+					},
+	
+					"status": "REFUND_IN_PROGRESS",
+					"refundable": true,
+					"allocations": [
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 123456789012,
+							"amount": 1000.00,
+							"billerInstanceId": "TWC-CSG1"
+						},
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 234567890123,
+							"amount": 2000.00,
+							"billerInstanceId": "TWC-CSG1"
+						}
+					]
+				},
+				"refunds": {
+					"976789": {
+						"cpsTransId": 976789,
+						"timestamp": "2020-02-21T18:10:05Z",
+						"amount": 1001.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 123456789012,
+								"amount": 501.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 234567890123,
+								"amount": 500.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "CUSTOMER_SATISFACTION",
+						"reasonCode": "DISCRETIONARY",
+						"status": "REJECTED",
+						"notes": "These are some more test notes.",
+						"approver": null,
+						"rejections": [
+							{
+								"refundRejectionId": 1,
+								"refundRejectionCode": "DISCRETIONARY",
+								"refundRejectionMessage": "Cannot approve because request was created after the deadline.",
+								"refundRejectionTimestamp": "2020-01-30T16:14:12Z"
+							}
+						]
+					}
+				}
+			}
+		],
+		"refundIds": [
+			976789
+		]
+	}
+}

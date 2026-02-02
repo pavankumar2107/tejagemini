@@ -1,0 +1,19 @@
+.popovers {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+    width: max-content;
+    max-width: calc(100vw - 20px);
+    background-color: white;
+    border: 1px solid #ddd;
+    font-size: 90%;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-align: left;
+}
+
+:popover-open {
+    position: absolute;
+    inset: unset;
+}

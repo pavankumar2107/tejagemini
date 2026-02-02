@@ -1,0 +1,347 @@
+{
+	"body":	[
+		{
+			"chargeback": {
+				"source": "AMEX",
+				"chargebackId": 4123422,
+				"sequenceNumber": 180719410,
+				"allocations": [
+					{
+						"scDivId": "CHTR.8345",
+						"ban": 123456789012,
+						"amount": 250.00,
+						"billerInstanceId": "TWC-CSG1"
+					},
+					{
+						"scDivId": "CHTR.8345",
+						"ban": 234567890123,
+						"amount": 250.00,
+						"billerInstanceId": "TWC-CSG1"
+					}
+				],
+				"chargebackStatus": "RESPONSE_NEEDED",
+				"chargebackInitiatedDate": "2020-03-16",
+				"chargebackAmount": 500,
+				"chargebackRepresentment": "CHALLENGED",
+				"responseDueDate": "2020-06-26T16:14:12Z",
+				"reasonCode": "FRAUD",
+				"events": [
+					{
+						"chargebackEventTimestamp": "2020-03-26T16:14:12Z",
+						"chargebackEventType": "Chargeback opened"
+					}
+				],
+				"providerSpecificAttributes": {
+					"disputeType": "SPECIAL",
+					"reasonText": "SOME REASON",
+					"inquiryInitials": "OPEN"
+				}
+			},
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": 2123456,
+					"timestamp": "2020-01-19T12:50:57Z",
+					"amount": 500.00,
+					
+					"payment": {
+						"paymentMethodIdentifier": "CC",
+						"paymentDepositType": "DEPOSIT",
+						"paymentMethodInfo": {
+							"cardType": "VISA",
+							"cardLastFour": 8912,
+							"cardExpDate": "01/22",
+	
+							"cardAuth": {
+								"authToken": "123ABC456DEF",
+								"authCode": "a1z9",
+								"responseCode": "PASS",
+								"AVSResponseCode": "PASS",
+								"CVVResponseCode": "PASS"
+							},
+	
+							"cardChargebacks": []
+						}
+					},
+	
+					"status": "COMPLETE_ERROR",
+					"allocations": [
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 123456789012,
+							"amount": 250.00,
+							"billerInstanceId": "TWC-CSG1"
+						},
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 234567890123,
+							"amount": 250.00,
+							"billerInstanceId": "TWC-CSG1"
+						}
+					]
+				},
+				"refunds": {
+					"956719": {
+						"cpsTransId": 956719,
+						"timestamp": "2020-01-15T23:12:33Z",
+						"amount": 5.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 123456789012,
+								"amount": 450.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 234567890123,
+								"amount": 350.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "SERVICE_DISRUPTION",
+						"reasonCode": "SLA",
+						"status": "EXCEPTION",
+						"notes": "Refund issued via original payment method.",
+						"assignee": 1234567,
+						"approver": null,
+						"exceptions": []
+					}
+				}
+			}
+		},
+		{
+			
+			"chargeback": {
+				"source": "DISCOVER",
+				"chargebackId": 4123457,
+				"sequenceNumber": 180719411,
+				"allocations": [
+					{
+						"scDivId": "CHTR.8345",
+						"ban": 123456789012,
+						"amount": 550.00,
+						"billerInstanceId": "TWC-CSG1"
+					},
+					{
+						"scDivId": "CHTR.8345",
+						"ban": 234567890123,
+						"amount": 450.00,
+						"billerInstanceId": "TWC-CSG1"
+					}
+				],
+				"chargebackStatus": "RESPONSE_NEEDED",
+				"chargebackInitiatedDate": "2020-03-19",
+				"chargebackAmount": 1000,
+				"chargebackRepresentment": "UNHANDLED",
+				"responseDueDate": "2020-06-21T16:14:12Z",
+				"reasonCode": "FRAUD",
+				"events": [
+					{
+						"chargebackEventTimestamp": "2020-03-26T16:14:12Z",
+						"chargebackEventType": "Chargeback opened"
+					}
+				],
+				"providerSpecificAttributes": {
+					"recordType": "INQUIRY",
+					"caseStatus": "OPEN"
+				}
+			},
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": 2123456,
+					"timestamp": "2020-01-19T12:50:57Z",
+					"amount": 1000.00,
+					
+					"payment": {
+						"paymentMethodIdentifier": "CC",
+						"paymentDepositType": "DEPOSIT",
+						"paymentMethodInfo": {
+							"cardType": "VISA",
+							"cardLastFour": 8912,
+							"cardExpDate": "01/22",
+	
+							"cardAuth": {
+								"authToken": "123ABC456DEF",
+								"authCode": "a1z9",
+								"responseCode": "PASS",
+								"AVSResponseCode": "PASS",
+								"CVVResponseCode": "PASS"
+							},
+	
+							"cardChargebacks": []
+						}
+					},
+	
+					"status": "COMPLETE_ERROR",
+					"allocations": [
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 123456789012,
+							"amount": 550.00,
+							"billerInstanceId": "TWC-CSG1"
+						},
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 234567890123,
+							"amount": 450.00,
+							"billerInstanceId": "TWC-CSG1"
+						}
+					]
+				},
+				"refunds": {
+					"956719": {
+						"cpsTransId": 956719,
+						"timestamp": "2020-01-15T23:12:33Z",
+						"amount": 5.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 123456789012,
+								"amount": 450.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 234567890123,
+								"amount": 350.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "SERVICE_DISRUPTION",
+						"reasonCode": "SLA",
+						"status": "EXCEPTION",
+						"notes": "Refund issued via original payment method.",
+						"assignee": 1234567,
+						"approver": null,
+						"exceptions": []
+					}
+				}
+			}
+		},
+		{
+			"chargeback": {
+				"source": "CHASE",
+				"chargebackId": 4123451,
+				"sequenceNumber": 180719412,
+				"allocations": null,
+				"chargebackStatus": "RESPONSE_NEEDED",
+				"chargebackInitiatedDate": "2020-03-16",
+				"chargebackAmount": 550,
+				"chargebackRepresentment": "UNALLOCATED",
+				"responseDueDate": "2020-06-25T16:14:12Z",
+				"reasonCode": "FRAUD",
+				"events": [
+					{
+						"chargebackEventTimestamp": "2020-03-26T16:14:12Z",
+						"chargebackEventType": "Chargeback opened"
+					}
+				],
+				"providerSpecificAttributes": {
+					"bundle": "SOME BUNDLE",
+					"ticketNumber": "1234",
+					"tokenMethod": "ENCTYPE3",
+					"authorizationDate": "2020-01-15T23:12:33Z",
+					"category": "SOME CAT",
+					"statusFlag": "INITIATED"
+				}
+			},
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": 4123450,
+					"timestamp": "2020-01-14T22:22:30Z",
+					"amount": 1100.00,
+					
+					"payment": {
+						"paymentMethodIdentifier": "CC",
+						"paymentDepositType": "DEPOSIT",
+						"paymentMethodInfo": {
+							"cardType": "VISA",
+							"cardLastFour": 8912,
+							"cardExpDate": "01/22",
+	
+							"cardAuth": {
+								"authToken": "123ABC456DEF",
+								"authCode": "a1z9",
+								"responseCode": "PASS",
+								"avsResponseCode": "PASS",
+								"cvvResponseCode": "PASS"
+							},
+	
+							"cardChargebacks": []
+						}
+					},
+	
+					"status": "REFUND_IN_PROGRESS",
+					"allocations": [
+						{
+							"scDivId": "CHTR.9456",
+							"ban": 123456789012,
+							"amount": 600.00,
+							"billerInstanceId": "TWC-CSG1"
+						},
+						{
+							"scDivId": "CHTR.9456",
+							"ban": 234567890123,
+							"amount": 500.00,
+							"billerInstanceId": "TWC-CSG1"
+						}
+					]
+				},
+				"refunds": {
+					"956729": {
+						"cpsTransId": 956729,
+						"timestamp": "2020-01-15T23:12:33Z",
+						"amount": 5.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.9456",
+								"ban": 123456789012,
+								"amount": 3.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.9456",
+								"ban": 234567890123,
+								"amount": 2.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "SERVICE_DISRUPTION",
+						"reasonCode": "SLA",
+						"status": "PENDING_APPROVAL",
+						"notes": "Refund issued via original payment method.",
+						"approver": null
+					},
+					"956730": {
+						"cpsTransId": 956730,
+						"timestamp": "2020-01-15T23:12:33Z",
+						"amount": 15.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.9456",
+								"ban": 123456789012,
+								"amount": 3.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.9456",
+								"ban": 234567890123,
+								"amount": 12.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "SERVICE_DISRUPTION",
+						"reasonCode": "SLA",
+						"status": "PENDING_APPROVAL",
+						"notes": "Refund issued via original payment method.",
+						"approver": null
+					}
+				}
+			}
+		}
+	]
+}

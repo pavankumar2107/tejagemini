@@ -1,0 +1,145 @@
+# Default values for chart.
+# This is a YAML-formatted file.
+# Declare variables to be passed into your templates.
+
+#replicaCount: 3
+replicaCount:
+  _default: 3
+  local: 1
+  dev: 3
+  qa: 3
+  sit: 3
+  nce-uat: 10
+  ncw-uat: 10
+  nce-prod: 10
+  ncw-prod: 10
+image:
+  registry: "docker.corp.chartercom.com"
+  imagePath: "com/charter/payment"
+  centrifyInitContainer: docker.corp.chartercom.com/com/charter/ea/centrify-client:0.0.10.RELEASE
+  pullPolicy: Always
+
+# Update with application id
+appId: "APP2271"
+# Update with email address of application owner
+owner: "matthew.nelson@charter.com"
+# Update with name of application team
+team: "IT Data Management"
+# Update with support email address.
+supportEmail: "DL-IT-SPS-Support@charter.com"
+
+# Default value is local, helm install should override this; --set env=qa
+env: dev
+imagePullSecrets: regsecret
+nameOverride: ""
+fullnameOverride: ""
+centrify: false
+
+serviceAccount:
+  create: false
+  #create: true
+  # If not set and create is true, a name is generated using the fullname template
+  #name: cps-deploy
+
+podSecurityContext: {}
+  # fsGroup: 2000
+
+securityContext:
+  runAsNonRoot: true
+  runAsUser: 1001
+container:
+  port: 9099
+service:
+  type: ClusterIP
+  port: 80
+  targetPort: 9099
+
+readinessProbe:
+  initialDelaySeconds: 120
+  periodSeconds: 15
+  failureThreshold: 50
+  path: /actuator/health
+  scheme: http
+
+#livenessProbe:
+#  initialDelaySeconds: 60
+#  periodSeconds: 5
+#  failureThreshold: 50
+#  path: /
+
+ingress:
+  enabled: 
+    local: true
+    dev: true
+    qa: true
+    sit: true
+    nce-uat: true
+    ncw-uat: true
+    nce-prod: true
+    ncw-prod: true
+  path: /archived-transaction-query-api/(.*)
+  pathType: "ImplementationSpecific"
+  hostname: 
+  annotations:
+    kubernetes.io/ingress.class: "nsx"
+    ncp/use-regex: "true"
+    ingress.kubernetes.io/rewrite-target: "/$1"
+  secretname: sps-app
+  host:
+    domain: 
+    paths: []
+  tls: []
+
+resources: {}
+#resources:
+#  requests:
+#    cpu: 1m
+#    memory: 512Mi
+#  limits:
+#    cpu: 80m
+#    memory: 2048Mi
+#    memory: 4096Mi
+#    memory: 2048Mi
+#    memory: 1536Mi
+#    memory: 1024Mi
+#    memory: 768Mi
+#    memory: 512Mi
+hpa:
+  enabled: false
+  minReplicas: 3
+  maxReplicas: 3
+  metrics:
+    cpu:
+      targetAverageUtilization: 50
+    memory:
+      targetAverageUtilization: 50
+
+nodeSelector: {}
+
+tolerations: []
+
+affinity: {}
+
+########################################################appdynamics######################################################################################
+appdynamics:
+  # Default appdynamics hostname to uat value unless prod environment(s) is defined
+  hostname:
+    _default: "appdynamics-agent-uat.charter.com"
+    nce-prod: "appdynamics-agent.charter.com"
+    ncw-prod: "appdynamics-agent.charter.com"
+
+  # Default appdynamics accesskey to uat value unless prod environment(s) is defined
+  accesskey:
+    _default: "4f46f681-f9d9-40e8-9255-6ff13e10b699"
+    nce-prod: "19d4b048-3387-479e-80cb-dff9dcb231c1"
+    ncw-prod: "19d4b048-3387-479e-80cb-dff9dcb231c1"
+
+  #If involved with enterprise-payment-api, use 'payment-' as the prefix for tiername values in the values.yaml of the repo.
+  tiername:
+    _default: "payment-dev"
+    dev: "payment-dev"
+    qa: "payment-qa"
+    nce-uat: "payment-nce-uat"
+    ncw-uat: "payment-ncw-uat"
+    nce-prod: "payment-nce-prod"
+    ncw-prod: "payment-ncw-prod"

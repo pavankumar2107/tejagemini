@@ -1,0 +1,102 @@
+{
+	"body": [
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116973",
+				"providerRefTransId": "T472151",
+				"timestamp": "2023-12-06T03:50:02.513995Z",
+				"amount": 575,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "Bindhu Y Subramanian"
+				},
+				"payment": {
+					"spmId": "1878878",
+					"result": null,
+					"paymentMethodIdentifier": "CC",
+					"paymentMethodInfo": {
+						"cardName": "Bindhu Y Subramanian",
+						"cardType": "MC",
+						"cardLastFour": "1119",
+						"cardExpDate": {
+							"month": 11,
+							"year": 2028
+						},
+						"cardAuth": {
+							"providerIndicatedPrepaid": true,
+							"authTransId": "T472151",
+							"authToken": "511656BFBXZD1119",
+							"authCode": "tst555",
+							"responseCode": "PASS",
+							"AVSResponseCode": "PASS",
+							"CVVResponseCode": "FAIL"
+						},
+						"cardAuthReversal": null,
+						"cardChargebacks": []
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "CHTR.8313",
+						"ban": "8313200350097516",
+						"amount": 200,
+						"billerInstanceId": "7516",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					},
+					{
+						"originalAmount": null,
+						"scDivId": "CHTR.8313",
+						"ban": "8313100011610097",
+						"amount": 100,
+						"billerInstanceId": "0097",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					},
+					{
+						"originalAmount": null,
+						"scDivId": "CHTR.8245",
+						"ban": "8245100408828255",
+						"amount": 275,
+						"billerInstanceId": null,
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": 0,
+				"totalNonMisappliedPaymentExceptions": 0
+			}
+		}
+	],
+	"page": 1,
+	"pageSize": 50,
+	"totalResults": 1,
+	"hasPrevPage": false,
+	"hasNextPage": false,
+	"maxPage": 1
+}

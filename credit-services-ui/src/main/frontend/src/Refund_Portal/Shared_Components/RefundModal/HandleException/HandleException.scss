@@ -1,0 +1,186 @@
+/* info areas start */
+.handle-exception,
+.handle-approval,
+.handle-rejection {
+	margin-top: 20px;
+}
+.refund-exception-info,
+.refund-approval-info,
+.refund-rejection-info {
+	background-color: #f5f5f5;
+	border-radius: 5px;
+	border: 1px solid #a7a7a7;
+}
+.refund-exception-info > div > span,
+.refund-rejection-info > div > span {
+	padding: 10px;
+	display: inline-block;
+}
+.refund-exception-info .refund-exception-header,
+.refund-approval-info .refund-approval-header,
+.refund-rejection-info .refund-rejection-header {
+	display: flex;
+	background-color: #525252;
+	color: white;
+	
+	border-top-left-radius: 5px;
+	border-top-right-radius: 5px;
+}
+.refund-exception-info .refund-exception-header .refund-exception-header-title,
+.refund-approval-info .refund-approval-header .refund-approval-header-title,
+.refund-rejection-info .refund-rejection-header .refund-rejection-header-title {
+	font-weight: 600;
+	background-color: #e01d1d;
+	padding: 0px 20px !important;
+    font-size: 20pt;
+    padding: 0px;
+}
+.refund-exception-info .refund-exception-header span:nth-child(2),
+.refund-approval-info .refund-approval-header span:nth-child(2),
+.refund-rejection-info .refund-rejection-header span:nth-child(2) {
+	margin-left: auto;
+}
+
+.refund-exception-handler {
+	padding: 10px;
+	border-radius: 5px;
+	border: 1px solid #a7a7a7;
+}
+/* info areas end */
+
+/* handler areas start */
+.refund-rejection .refund-handler {
+	display: flex;
+}
+
+.refund-rejection .refund-handler .options-container,
+.refund-approval .refund-handler .options-container {
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.refund-rejection .refund-handler .option > *,
+.refund-approval .refund-handler .option > * {
+	display: inline-block;
+	vertical-align: middle;
+	padding: 5px;
+	cursor: pointer;
+}
+
+
+.refund-approval .refund-handler .option,
+.refund-rejection .refund-handler .option:not(.selected) {
+	background-color: #f5f5f5;
+}
+
+.refund-rejection .refund-handler .option.selected .icon svg {
+	fill: white;
+}
+
+.refund-rejection .refund-handler .option,
+.refund-approval .refund-handler .option {
+	display: flex;
+	align-items: center;
+	width: 300px;
+    margin-top: 5px;
+    border-radius: 5px;
+	border: 1px solid #e2e2e2;
+	
+	input {
+		width: 10%;
+		position: absolute;
+		visibility: hidden;
+	}
+	.icon svg {
+		fill: inherit;
+	}
+	label > div:first-child {
+		background-color: #d0d0d0;
+		border-radius: 15px;
+		margin-left: 5px;
+
+		float: left;
+    	padding: 5px;
+    	vertical-align: middle;
+    	margin-right: 5px;
+	}
+	input:not(:checked) + label > div:first-child {
+		.icon svg {
+			visibility: hidden;
+		}
+	}
+	input:checked + label > div:first-child {
+		.icon svg {
+			visibility: visible;
+		}
+	}
+	label {
+		width: 90%;
+		font-weight: 600;
+	}
+}
+
+/* handler areas end */
+
+
+.refund-exception-handler .better-checkbox-with-label {
+	cursor: pointer;
+	display: inline-block;
+	background-color: #f0f0f0;
+	border-radius: 5px;
+	//padding: 5px 8px;
+	border: 1px solid #d1d1d1;
+
+	-webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+     -khtml-user-select: none; /* Konqueror HTML */
+       -moz-user-select: none; /* Old versions of Firefox */
+        -ms-user-select: none; /* Internet Explorer/Edge */
+            user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome, Opera and Firefox */
+}
+.refund-exception-handler .better-checkbox-with-label * {
+	cursor: pointer;
+}
+
+.refund-exception-handler .better-checkbox-with-label > label {
+	display: flex;
+}
+
+.refund-exception-handler .better-checkbox-with-label .muxed-check {
+	display: flex;
+	align-items: center;
+	background-color: #c5c5c5;
+	font-size: 150%;
+	padding: 5px;
+}
+
+.refund-exception-handler .better-checkbox-with-label .muxed-check + span {
+	padding: 5px;
+	font-weight: 600;
+}
+
+.refund-exception-handler .better-checkbox-with-label input[type='checkbox']:checked + label span.muxed-check {
+	background-color: #5cb85c;
+}
+
+.refund-exception-handler .better-checkbox-with-label input[type='checkbox']:checked + label span.icon svg {
+	visibility: visible;
+}
+
+.refund-exception-handler .better-checkbox-with-label input[type='checkbox'] + label span.icon svg {
+	visibility: hidden;
+}
+
+.refund-exception-handler .better-checkbox-with-label input[type='checkbox'] {
+	visibility: hidden;
+	position: absolute;
+}
+
+.refund-exception-handler .better-checkbox-with-label > label > span {
+	flex: 0 1 auto;
+	display: inline-block;
+	vertical-align: middle;
+}

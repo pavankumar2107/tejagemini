@@ -1,0 +1,11 @@
+{
+	"body": [
+		{
+			"id": 11234561,
+			"action_user_id": 0,
+			"action_user_combined_name": "Sebastian King",
+			"notes": "Refund request created with ID #956789 for $1025 on payment transaction #4123456.\n$550 refunded on acct #CHTR.9456-123456789012-TWC-CSG1\n$475 refunded on acct #CHTR.9456-234567890123-TWC-CSG1.\nApproval required.",
+			"timestamp": "2020-01-20T12:15:05Z"
+		}
+	]
+}

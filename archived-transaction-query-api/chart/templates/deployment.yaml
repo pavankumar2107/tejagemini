@@ -1,0 +1,254 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "chart.fullname" . }}
+  labels:
+    {{- include "chart.labels" . | nindent 4 }}
+  annotations: 
+    {{- include "chart.annotations"  . | nindent 4 }}  
+spec:
+#  replicas: {{ .Values.replicaCount }}
+  replicas: {{ pluck .Values.env .Values.replicaCount | first | default .Values.replicaCount._default }}
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 25%
+      maxSurge: 75%
+  selector:
+    matchLabels:
+      {{- include "chart.selectorLabels" . | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "chart.selectorLabels" . | nindent 8 }}
+      annotations: 
+        {{- include "chart.annotations"  . | nindent 8 }}          
+    spec:
+      {{- if .Values.imagePullSecrets }}
+      imagePullSecrets:
+        - name: {{ .Values.imagePullSecrets }}
+      {{- end }}
+      serviceAccountName: {{ .Values.serviceAccount.name }}
+      securityContext:
+        {{- toYaml .Values.podSecurityContext | nindent 8 }}
+#      initContainers:
+#        - name: centrify-client-init
+#          image:  "{{ .Values.image.centrifyInitContainer }}"
+#          imagePullPolicy:  {{ .Values.image.pullPolicy }}
+#          envFrom:
+#            - configMapRef:
+#                name: {{ include "chart.fullname" . }}-centrify
+#          volumeMounts:
+#            - name: centrify-secrets
+#              mountPath: /secrets
+#            - name: centrify-svc-password
+#              mountPath: "/deployments/centrify/centrify-svc-password"
+#              readOnly: true
+#            - name: centrify-svc-username
+#              mountPath: "/deployments/centrify/centrify-svc-username"
+#              readOnly: true
+      containers:
+        - name: {{ .Chart.Name }}
+          securityContext:
+            {{- toYaml .Values.securityContext | nindent 12 }}
+          image: "{{ .Values.image.registry }}/{{ .Values.image.imagePath }}/{{ .Chart.Name }}:{{ .Chart.AppVersion }}"       
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          volumeMounts:
+            - name: svci-sps-sftp-id
+              mountPath: /apps/svci-sps-sftp-id
+              subPath: svci-sps-sftp-id
+            - name: cert-jks
+              mountPath: /apps/sps.charter.com.jks
+              subPath: sps.charter.com.jks
+#            - name: centrify-secrets
+#              mountPath: "/app/secret"
+#            - name: centrify-secrets
+            - name: application-properties
+              mountPath: "/deployments/config"
+              readOnly: true
+            - name: logback-xml
+              mountPath: "/deployments/log-config"
+            - name: container-logs-source
+              mountPath: "/app/logs"
+          ports:
+            - name: http
+              containerPort: {{ .Values.service.targetPort }}
+              protocol: TCP
+          env:
+            - name: MY_POD_NAMESPACE
+              valueFrom:
+               fieldRef:
+                 fieldPath: metadata.namespace
+            - name: spring.config.location
+              value: "/deployments/config/application.properties"
+#              value: "/app/secret/application-db.properties,/deployments/config/application.properties"
+            - name: logging.config
+              value: "/deployments/log-config/logback.xml"
+#            - name: EXTRA_BOOT_DELEGATION_PKGS
+#              value: "com.singularity.*"
+            - name: db.spectrumpayotp.username
+              valueFrom:
+                secretKeyRef:
+                  name: db.spectrumpayotp.username
+                  key: db.spectrumpayotp.username
+            - name: db.spectrumpayotp.password
+              valueFrom:
+                secretKeyRef:
+                  name: db.spectrumpayotp.password
+                  key: db.spectrumpayotp.password
+            - name: db.spsspm.username
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsspm.username
+                  key: db.spsspm.username
+            - name: db.spsspm.password
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsspm.password
+                  key: db.spsspm.password
+            - name: db.spectrumpay.username
+              valueFrom:
+                secretKeyRef:
+                  name: db.spectrumpay.username
+                  key: db.spectrumpay.username
+            - name: db.spectrumpay.password
+              valueFrom:
+                secretKeyRef:
+                  name: db.spectrumpay.password
+                  key: db.spectrumpay.password
+            - name: db.spsaccount.username
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsaccount.username
+                  key: db.spsaccount.username
+            - name: db.spsaccount.password
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsaccount.password
+                  key: db.spsaccount.password
+            - name: db.spsrefunds.username
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsrefunds.username
+                  key: db.spsrefunds.username
+            - name: db.spsrefunds.password
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsrefunds.password
+                  key: db.spsrefunds.password
+            - name: db.spsreporting.username
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsreporting.username
+                  key: db.spsreporting.username
+            - name: db.spsreporting.password
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsreporting.password
+                  key: db.spsreporting.password
+            - name: db.enterprisepayment.username
+              valueFrom:
+                secretKeyRef:
+                  name: db.enterprisepayment.username
+                  key: db.enterprisepayment.username
+            - name: db.enterprisepayment.password
+              valueFrom:
+                secretKeyRef:
+                  name: db.enterprisepayment.password
+                  key: db.enterprisepayment.password
+            - name: db.extpymt.username
+              valueFrom:
+                secretKeyRef:
+                  name: db.extpymt.username
+                  key: db.extpymt.username
+            - name: db.extpymt.password
+              valueFrom:
+                secretKeyRef:
+                  name: db.extpymt.password
+                  key: db.extpymt.password
+            - name: db.spsrecon.username
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsrecon.username
+                  key: db.spsrecon.username
+            - name: db.spsrecon.password
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsrecon.password
+                  key: db.spsrecon.password
+            - name: db.spsconnection.string
+              valueFrom:
+                secretKeyRef:
+                  name: db.spsconnection.string
+                  key: db.spsconnection.string
+          envFrom:           
+            - configMapRef:
+                name: {{ include "chart.fullname" . }}
+          resources:
+            {{- toYaml .Values.resources | nindent 12 }}
+          {{- if .Values.readinessProbe }}            
+          readinessProbe:
+            {{- if .Values.readinessProbe.path }}
+            httpGet:
+              path: {{ .Values.readinessProbe.path }}
+              port: {{ .Values.service.targetPort }}
+            initialDelaySeconds: {{ .Values.readinessProbe.initialDelay | default 10 }}
+            periodSeconds: {{ .Values.readinessProbe.periodSeconds | default 5 }}
+            failureThreshold: {{ .Values.readinessProbe.failureThreshold | default 50 }}
+            {{- end }}
+          {{- end }}
+          {{- if .Values.livenessProbe }}
+          livenessProbe:
+            {{- if .Values.livenessProbe.path }}
+            httpGet:
+              path: {{ .Values.livenessProbe.path }}
+              port: {{ .Values.service.targetPort }}
+            initialDelaySeconds: {{ .Values.livenessProbe.initialDelay | default 10 }}
+            periodSeconds: {{ .Values.livenessProbe.periodSeconds | default 5 }}
+            failureThreshold: {{ .Values.livenessProbe.failureThreshold | default 50 }}
+            {{- end }}
+          {{- end }}          
+      volumes:
+        - name: svci-sps-sftp-id
+          secret:
+            secretName: svci-sps-sftp-id
+        - name: cert-jks
+          secret:
+            secretName: sps.charter.com.jks
+        - name: logback-xml
+          configMap:
+            name: {{ include "chart.fullname" . }}-log
+            items:
+                - key: logback.xml
+                  path: logback.xml       
+#        - name: centrify-secrets
+#          emptyDir:
+#            medium: Memory
+#        - name: centrify-svc-password
+#          secret:
+#            secretName: centrify-svc-password
+#        - name: centrify-svc-username
+#          secret:
+#            secretName: centrify-svc-username
+        - name: application-properties
+          configMap:
+            name: {{ include "chart.fullname" . }}
+            items:
+              - key: application.properties
+                path: application.properties            
+        - hostPath:
+            path: /var/vcap/store/docker/docker/containers
+            type: ""
+          name: container-logs-source
+      {{- with .Values.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+    {{- with .Values.affinity }}
+    affinity:
+      {{- toYaml . | nindent 8 }}
+    {{- end }}
+    {{- with .Values.tolerations }}
+    tolerations:
+      {{- toYaml . | nindent 8 }}
+    {{- end }}

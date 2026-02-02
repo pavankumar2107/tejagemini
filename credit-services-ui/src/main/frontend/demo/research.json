@@ -1,0 +1,556 @@
+{
+    "body": [
+		{
+            "paymentTransaction": {
+                "cpsTransId": 2123478,
+                "timestamp": "2020-02-13T14:12:15Z",
+				"amount": 3000.00,
+				"accountHolderName": {
+					"forename": "Will",
+					"surname": "Hurst",
+					"combined_name": "Will Hurst"
+				},
+				
+				"payment": {
+					"paymentMethodIdentifier": "EFT",
+					"paymentDepositType": "CONDITIONAL_DEPOSIT",
+					"paymentMethodInfo": {
+						"accountName": "William Hurst",
+						"routingNumber": 111000614,
+						"maskedAccountNumber": "XXXXXX8881",
+						"responseCode": "PASS",
+						"returns": [
+
+						]
+					}
+				},
+
+                "status": "REFUND_IN_PROGRESS",
+				"refundable": true,
+                "allocations": [
+                    {
+						"scDivId": "CHTR.8345",
+                        "ban": 123456789012,
+                        "amount": 1000.00,
+						"billerInstanceId": "TWC-CSG1"
+                    },
+                    {
+						"scDivId": "CHTR.8345",
+                        "ban": 234567890123,
+                        "amount": 2000.00,
+						"billerInstanceId": "TWC-CSG1"
+                    }
+                ]
+            },
+            "refunds": {
+                "976789": {
+                    "cpsTransId": 976789,
+                    "timestamp": "2020-02-21T18:10:05Z",
+                    "amount": 1001.00,
+                    "allocations" : [
+                        {
+							"scDivId": "CHTR.8345",
+                            "ban": 123456789012,
+                            "amount": 501.00,
+							"billerInstanceId": "TWC-CSG1"
+                        },
+                        {
+							"scDivId": "CHTR.8345",
+                            "ban": 234567890123,
+                            "amount": 500.00,
+							"billerInstanceId": "TWC-CSG1"
+                        }
+                    ],
+                    "paymentType": "CC",
+                    "requestType": "CUSTOMER_SATISFACTION",
+                    "reasonCode": "DISCRETIONARY",
+                    "status": "PENDING_APPROVAL",
+                    "notes": "These are some more test notes.",
+                    "approver": null
+                }
+			}
+        },
+        {
+            "paymentTransaction": {
+                "cpsTransId": 2123477,
+                "timestamp": "2020-02-12T16:10:57Z",
+				"amount": 30.00,
+				"accountHolderName": {
+					"forename": "David",
+					"surname": "Kernahan",
+					"combined_name": "David Kernahan"
+				},
+				
+				"payment": {
+					"paymentMethodIdentifier": "EFT",
+					"paymentDepositType": "DEPOSIT",
+					"paymentMethodInfo": {
+						"accountName": "David Kernahan",
+						"routingNumber": 111000614,
+						"maskedAccountNumber": "XXXXXX2390",
+						"responseCode": "PASS",
+						"returns": []
+					}
+				},
+
+                "status": "PARTIALLY_REFUNDED",
+				"refundable": true,
+                "allocations": [
+                    {
+						"scDivId": "CHTR.9999",
+                        "ban": 123456789999,
+                        "amount": 15.00,
+						"billerInstanceId": "TWC-CSG1"
+                    },
+                    {
+						"scDivId": "CHTR.9999",
+                        "ban": 234567891111,
+                        "amount": 15.00,
+						"billerInstanceId": "TWC-CSG1"
+                    }
+                ]
+            },
+            "refunds": {
+                "976790": {
+                    "cpsTransId": 976790,
+                    "timestamp": "2020-02-21T18:12:05Z",
+                    "amount": 5.00,
+                    "allocations" : [
+                        {
+							"scDivId": "CHTR.9999",
+                            "ban": 123456789999,
+                            "amount": 5.00,
+							"billerInstanceId": "TWC-CSG1"
+                        },
+                        {
+							"scDivId": "CHTR.9999",
+                            "ban": 234567891111,
+                            "amount": 0.00,
+							"billerInstanceId": "TWC-CSG1"
+                        }
+                    ],
+                    "paymentType": "CC",
+                    "requestType": "CUSTOMER_SATISFACTION",
+                    "reasonCode": "DISCRETIONARY",
+                    "status": "COMPLETE",
+                    "notes": "These are some test notes.",
+                    "approver": null
+                }
+			}
+        },
+        {
+            "paymentTransaction": {
+                "cpsTransId": 1123456,
+                "timestamp": "2020-01-19T16:10:05Z",
+				"amount": 35.00,
+				"accountHolderName": {
+					"forename": "Sebastian",
+					"surname": "King",
+					"combined_name": "Sebastian King"
+				},
+				
+				"payment": {
+					"paymentMethodIdentifier": "CC",
+					"paymentDepositType": "DEPOSIT",
+					"paymentMethodInfo": {
+						"cardName": "Sebastian King",
+						"cardType": "VISA",
+						"cardLastFour": 4999,
+						"cardExpDate": "01/22",
+
+						"cardAuth": {
+							"authToken": "123ABC456DEF",
+							"authCode": "a1z9",
+							"responseCode": "PASS",
+							"avsResponseCode": "PASS",
+							"cvvResponseCode": "PASS"
+						},
+
+						"cardChargebacks": []
+					}
+				},
+				
+				"status": "PARTIALLY_REFUNDED",
+				"refundable": true,
+                "allocations": [
+                    {
+						"scDivId": "CHTR.8345",
+                        "ban": 123456789012,
+                        "amount": 15.00,
+						"billerInstanceId": "TWC-CSG1"
+                    },
+                    {
+						"scDivId": "CHTR.9456",
+                        "ban": 234567890123,
+                        "amount": 20.00,
+						"billerInstanceId": "TWC-CSG1"
+                    }
+                ]
+            },
+            "refunds": {
+                "456789": {
+                    "cpsTransId": 456789,
+                    "timestamp": "2020-01-21T18:10:05Z",
+                    "amount": 5.00,
+                    "allocations" : [
+                        {
+							"scDivId": "CHTR.8345",
+                            "ban": 123456789012,
+                            "amount": 2.00,
+							"billerInstanceId": "TWC-CSG1"
+                        },
+                        {
+							"scDivId": "CHTR.9456",
+                            "ban": 234567890123,
+                            "amount": 3.00,
+							"billerInstanceId": "TWC-CSG1"
+                        }
+                    ],
+                    "paymentType": "CC",
+                    "requestType": "CUSTOMER_SATISFACTION",
+                    "reasonCode": "DISCRETIONARY",
+                    "status": "COMPLETE",
+                    "notes": "Refund sent via check, issued due to price complaint",
+                    "approver": null
+                },
+                "345678": {
+                    "cpsTransId": 345678,
+                    "timestamp": "2020-01-21T17:08:05Z",
+                    "amount": 5.00,
+                    "allocations": [
+                        {
+							"scDivId": "CHTR.8345",
+                            "ban": 123456789012,
+                            "amount": 2.00,
+							"billerInstanceId": "TWC-CSG1"
+                        },
+                        {
+							"scDivId": "CHTR.9456",
+                            "ban": 234567890123,
+                            "amount": 3.00,
+							"billerInstanceId": "TWC-CSG1"
+                        }
+                    ],
+                    "paymentType": "CC",
+                    "requestType": "CUSTOMER_SATISFACTION",
+                    "reasonCode": "DISCRETIONARY",
+                    "status": "COMPLETE",
+                    "notes": "Refund sent via check, issued due to price complaint",
+                    "approver": null
+                },
+                "234567": {
+                    "cpsTransId": 234567,
+                    "timestamp": "2020-01-20T12:15:05Z",
+                    "amount": 5.00,
+                    "allocations": [
+                        {
+							"scDivId": "CHTR.8345",
+                            "ban": 123456789012,
+                            "amount": 2.00,
+							"billerInstanceId": "TWC-CSG1"
+                        },
+                        {
+							"scDivId": "CHTR.9456",
+                            "ban": 234567890123,
+                            "amount": 3.00,
+							"billerInstanceId": "TWC-CSG1"
+                        }
+					],
+					
+                    "paymentType": "CC",
+					"requestType": "CUSTOMER_SATISFACTION",
+                    "reasonCode": "DISCRETIONARY",
+                    "status": "COMPLETE",
+                    "notes": "Refund sent via check, issued due to price complaint",
+                    "approver": null
+                }
+            }
+        },
+        {
+            "paymentTransaction": {
+                "cpsTransId": 2123456,
+                "timestamp": "2020-01-19T12:50:57Z",
+				"amount": 30.00,
+				"accountHolderName": {
+					"forename": "Clint",
+					"surname": "Myers",
+					"combined_name": "Clint Myers"
+				},
+				
+				"payment": {
+					"paymentMethodIdentifier": "EFT",
+					"paymentDepositType": "DEPOSIT",
+					"paymentMethodInfo": {
+						"accountName": "Clint Myers",
+						"routingNumber": 111000614,
+						"maskedAccountNumber": "XXXXXX2390",
+						"responseCode": "PASS",
+						"returns": []
+					}
+				},
+
+                "status": "COMPLETE",
+				"refundable": true,
+                "allocations": [
+                    {
+						"scDivId": "CHTR.8345",
+                        "ban": 123456789012,
+                        "amount": 10.00,
+						"billerInstanceId": "TWC-CSG1"
+                    },
+                    {
+						"scDivId": "CHTR.8345",
+                        "ban": 234567890123,
+                        "amount": 20.00,
+						"billerInstanceId": "TWC-CSG1"
+                    }
+                ]
+            },
+            "refunds": {}
+        },
+        {
+            "paymentTransaction": {
+                "cpsTransId": 9123459,
+                "timestamp": "2020-01-18T20:37:50Z",
+				"amount": 45.00,
+				"accountHolderName": {
+					"forename": "Edwin",
+					"surname": "Baldwin",
+					"combined_name": "Edwin Baldwin"
+				},
+				
+				"payment": {
+					"paymentMethodIdentifier": "EFT",
+					"paymentDepositType": "CONDITIONAL_DEPOSIT",
+					"paymentMethodInfo": {
+						"accountName": "Irwin Baldwin",
+						"routingNumber": null,
+						"maskedAccountNumber": "XXXXXX1111",
+						"responseCode": null,
+						"returns": []
+					}
+				},
+
+                "status": "COMPLETE",
+				"refundable": true,
+                "allocations": [
+                    {
+						"scDivId": "CHTR.8345",
+                        "ban": 123456789012,
+                        "amount": 25.00,
+						"billerInstanceId": "TWC-CSG1"
+                    },
+                    {
+						"scDivId": "CHTR.8345",
+                        "ban": 234567890123,
+                        "amount": 20.00,
+						"billerInstanceId": "TWC-CSG1"
+                    }
+                ]
+            },
+            "refunds": {}
+        },
+        {
+            "paymentTransaction": {
+                "cpsTransId": 7123456,
+                "timestamp": "2020-01-17T16:10:05Z",
+				"amount": 150.00,
+				"accountHolderName": {
+					"forename": "Felicity",
+					"surname": "Carmichael",
+					"combined_name": "Felicity Carmichael"
+				},
+				
+				"payment": {
+					"paymentMethodIdentifier": "EFT",
+					"paymentDepositType": "DEPOSIT",
+					"paymentMethodInfo": {
+						"accountName": "Felicity Carmichael",
+						"routingNumber": 111000614,
+						"maskedAccountNumber": "XXXXXX9999",
+						"responseCode": "PASS",
+
+						"returns": [
+							{
+								"returnTimestamp": "2020-01-19T17:10:05Z",
+								"returnAmount": 150.00,
+								"returnReasonCode": "INSUFFICIENT_FUNDS",
+								"returnFee": 30
+							}
+						]
+					}
+				},
+
+                "status": "RETURNED",
+				"refundable": true,
+                "allocations": [
+                    {
+						"scDivId": "CHTR.8345",
+                        "ban": 123456789012,
+                        "amount": 70.00,
+						"billerInstanceId": "TWC-CSG1"
+                    },
+                    {
+						"scDivId": "CHTR.8345",
+                        "ban": 234567890123,
+                        "amount": 80.00,
+						"billerInstanceId": "TWC-CSG1"
+                    }
+                ]
+            },
+            "refunds": {}
+        },
+        {
+            "paymentTransaction": {
+                "cpsTransId": 3123456,
+                "timestamp": "2020-01-16T13:23:10Z",
+				"amount": 1100.00,
+				"accountHolderName": {
+					"forename": "James",
+					"surname": "Johnson",
+					"combined_name": "James Johnson"
+				},
+				
+				"payment": {
+					"paymentMethodIdentifier": "CC",
+					"paymentDepositType": "DEPOSIT",
+					"paymentMethodInfo": {
+						"cardName": "Tony Johnson",
+						"cardType": "VISA",
+						"cardLastFour": 7812,
+						"cardExpDate": "01/22",
+
+						"cardAuth": {
+							"authToken": "123ABC456DEF",
+							"authCode": "a1z9",
+							"responseCode": "PASS",
+							"avsResponseCode": "PASS",
+							"cvvResponseCode": "PASS"
+						},
+
+						"cardChargebacks": [
+							{
+								"chargebackStatus": "INITIATED",
+								"chargebackInitiatedDate": "2020-01-16",
+								
+								"chargebackAmount": 500,
+								"responseDueDate": "2020-01-26T16:02:01Z",
+								"reasonCode": "FRAUD",
+
+								"events": [
+									{
+										"chargebackEventType": "INITIATED",
+										"chargebackEventTimestamp": "2020-01-16T16:02:01Z"
+									},
+									{
+										"chargebackEventType": "CHALLENGED",
+										"chargebackEventTimestamp": "2020-01-17T13:01:01Z"
+									},
+									{
+										"chargebackEventType": "IN_MEDIATION",
+										"chargebackEventTimestamp": "2020-01-17T13:15:01Z"
+									}
+								]
+							}
+						]
+					}
+				},
+
+                "status": "COMPLETE",
+				"refundable": false,
+                "allocations": [
+                    {
+						"scDivId": "CHTR.9456",
+                        "ban": 123456789012,
+                        "amount": 600.00,
+						"billerInstanceId": "TWC-CSG1"
+                    },
+                    {
+						"scDivId": "CHTR.9456",
+                        "ban": 234567890123,
+                        "amount": 500.00,
+						"billerInstanceId": "TWC-CSG1"
+                    }
+                ]
+            },
+            "refunds": {}
+        },
+        {
+            "paymentTransaction": {
+                "cpsTransId": 4123456,
+                "timestamp": "2020-01-14T22:22:30Z",
+				"amount": 1100.00,
+				"accountHolderName": {
+					"forename": "Hank",
+					"surname": "Marvin",
+					"combined_name": "Hank Marvin"
+				},
+				
+				"payment": {
+					"paymentMethodIdentifier": "CC",
+					"paymentDepositType": "DEPOSIT",
+					"paymentMethodInfo": {
+						"cardName": "Hank Marvin",
+						"cardType": "VISA",
+						"cardLastFour": 8912,
+						"cardExpDate": "01/22",
+
+						"cardAuth": {
+							"authToken": "123ABC456DEF",
+							"authCode": "a1z9",
+							"responseCode": "PASS",
+							"avsResponseCode": "PASS",
+							"cvvResponseCode": "PASS"
+						},
+
+						"cardChargebacks": []
+					}
+				},
+
+                "status": "REFUND_IN_PROGRESS",
+				"refundable": true,
+                "allocations": [
+                    {
+						"scDivId": "CHTR.9456",
+                        "ban": 123456789012,
+                        "amount": 600.00,
+						"billerInstanceId": "TWC-CSG1"
+                    },
+                    {
+						"scDivId": "CHTR.9456",
+                        "ban": 234567890123,
+                        "amount": 500.00,
+						"billerInstanceId": "TWC-CSG1"
+                    }
+                ]
+            },
+            "refunds": {
+                "456789": {
+                    "cpsTransId": 956789,
+                    "timestamp": "2020-01-15T23:12:33Z",
+                    "amount": 5.00,
+                    "allocations" : [
+                        {
+							"scDivId": "CHTR.9456",
+                            "ban": 123456789012,
+                            "amount": 550.00,
+							"billerInstanceId": "TWC-CSG1"
+                        },
+                        {
+							"scDivId": "CHTR.9456",
+                            "ban": 234567890123,
+                            "amount": 475.00,
+							"billerInstanceId": "TWC-CSG1"
+                        }
+                    ],
+                    "paymentType": "CC",
+                    "requestType": "SERVICE_DISRUPTION",
+                    "reasonCode": "SLA",
+                    "status": "PENDING_APPROVAL",
+                    "notes": "Refund issued via original payment method, due to multiple days of downtime.",
+                    "approver": null
+                }
+            }
+        }
+    ]
+}

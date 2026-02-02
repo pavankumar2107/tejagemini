@@ -1,0 +1,51 @@
+package com.charter.payment.creditservices.ui.backend.bl.service.client.transquery.resource;
+
+import org.springframework.validation.annotation.Validated;
+
+import java.util.HashMap;
+import com.charter.payment.creditservices.ui.backend.bl.logging.ObjectFormatter;
+import java.util.Objects;
+
+/**
+ * ProviderAttributes
+ */
+@Validated
+public class ProviderAttributesResource extends HashMap<String, String>  {
+
+  /**
+   *
+   */
+  private static final long serialVersionUID = 1L;
+
+  @Override
+  public boolean equals(Object o) {
+    if (this == o) {
+      return true;
+    }
+    if (o == null || getClass() != o.getClass()) {
+      return false;
+    }
+    return true;
+  }
+
+  @Override
+  public int hashCode() {
+    return Objects.hash(super.hashCode());
+  }
+
+  @Override
+  public String toString() {
+    return ObjectFormatter.formatToJson(this);
+  }
+
+  /**
+   * Convert the given object to string with each line indented by 4 spaces
+   * (except the first line).
+   */
+  private String toIndentedString(Object o) {
+    if (o == null) {
+      return "null";
+    }
+    return o.toString().replace("\n", "\n    ");
+  }
+}

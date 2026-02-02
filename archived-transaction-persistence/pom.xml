@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<parent>
+		<groupId>com.charter.payment</groupId>
+		<artifactId>payment-parent</artifactId>
+		<version>2.5.0</version>
+		<relativePath /> <!-- lookup parent from repository -->
+	</parent>
+
+	<artifactId>archived-transaction-persistence</artifactId>
+	<version>2.3.0-SNAPSHOT</version>
+	<packaging>jar</packaging>
+
+	<name>Archived Transaction Persistence</name>
+	<description>Persistence library for the CPS Archived Transaction data store</description>
+
+	<properties>
+		<!-- Skip integration tests during build by default. Set this to true or 
+			use 'mvn install -DskipITs=false' to run integration tests as part of the 
+			build. - -->
+		<skipITs>true</skipITs>
+		<java.version>17</java.version>
+		<payment-domain.version>2.3.0</payment-domain.version>
+		<tomcat.version>10.1.43</tomcat.version>
+	</properties>
+
+	<dependencies>
+		<dependency>
+			<groupId>com.charter.payment</groupId>
+			<artifactId>payment-common</artifactId>
+			<version>2.3.1</version>
+		</dependency>
+
+		<dependency>
+			<groupId>com.charter.payment</groupId>
+			<artifactId>payment-domain</artifactId>
+			<version>${payment-domain.version}</version>
+		</dependency>
+
+		<dependency>
+			<groupId>org.hibernate.validator</groupId>
+			<artifactId>hibernate-validator</artifactId>
+		</dependency>
+
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-data-jpa</artifactId>
+		</dependency>
+		<!-- This is a non-public dependency reference -->
+		<!-- For how to reference jdbc driver within Oracles public Maven repo, 
+			see https://blogs.oracle.com/dev2dev/get-oracle-jdbc-drivers-and-ucp-from-oracle-maven-repository-without-ides 
+			and https://docs.oracle.com/middleware/1213/core/MAVEN/config_maven_repo.htm#MAVEN9015 -->
+		<dependency>
+			<groupId>com.oracle</groupId>
+			<artifactId>ojdbc8</artifactId>
+		</dependency>
+
+		<!-- Used for Iterables package -->
+		<dependency>
+			<groupId>com.google.guava</groupId>
+			<artifactId>guava</artifactId>
+		</dependency>
+
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-test</artifactId>
+			<scope>test</scope>
+		</dependency>
+		<!-- Added to support use of H2 web console for manual debugging within Spring Boot test web environment (webEnvironment = SpringBootTest.WebEnvironment) -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-web</artifactId>
+			<scope>test</scope>
+		</dependency>
+		<dependency>
+			<groupId>com.h2database</groupId>
+			<artifactId>h2</artifactId>
+			<scope>test</scope>
+		</dependency>
+		<dependency>
+			<groupId>org.assertj</groupId>
+			<artifactId>assertj-core</artifactId>
+			<scope>test</scope>
+		</dependency>
+		<dependency>
+			<groupId>org.apache.commons</groupId>
+			<artifactId>commons-lang3</artifactId>
+			<scope>test</scope>
+		</dependency>
+		<dependency>
+			<groupId>com.charter.payment</groupId>
+			<artifactId>payment-test-objects</artifactId>
+			<version>2.2.0</version>
+			<scope>test</scope>
+		</dependency>
+	</dependencies>
+
+	<build>
+		<plugins>
+			<!-- Configuration for running Integration tests (*IT.java, IT*.java) -->
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-failsafe-plugin</artifactId>
+				<configuration>
+					<!-- Skip integration tests during build by default. Use 'mvn install 
+						-DskipITs=false' to run integration tests. - -->
+					<skipTests>${skipITs}</skipTests>
+					<!-- Integration tests usually needs more memory -->
+					<argLine>-Xmx512m</argLine>
+				</configuration>
+			</plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+					<compilerArgs>
+						<arg>-parameters</arg>
+					</compilerArgs>
+					<annotationProcessorPaths>
+						<path>
+							<groupId>org.projectlombok</groupId>
+							<artifactId>lombok</artifactId>
+							<version>${lombok.version}</version>
+						</path>
+						<path>
+							<groupId>org.mapstruct</groupId>
+							<artifactId>mapstruct-processor</artifactId>
+							<version>${org.mapstruct.version}</version>
+						</path>
+					</annotationProcessorPaths>
+                </configuration>
+            </plugin>
+		</plugins>
+	</build>
+
+</project>

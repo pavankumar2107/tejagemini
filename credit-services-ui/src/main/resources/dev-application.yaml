@@ -1,0 +1,56 @@
+credit-services-backend:
+  auth-encryption-key: pC=}0B(='8e52Y>PPWP]KrXYL)SG""
+  non-secure-port: 80
+  portals: refunds, returns, chargebacks, research, restrictions, blacklist, related-payments, misapplied-payments
+  oauth2-ssl-ciphers: TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384, TLS_DHE_RSA_WITH_AES_256_GCM_SHA384, TLS_RSA_WITH_AES_256_GCM_SHA384
+
+  oauth2-authorization-redirect-uri: /oauth2/authorization/charter
+  credit-services-backend-base-uri: /
+  credit-services-backend-base-redirect-uri: /
+
+  enable-test-user: true
+  allow-auth-overrides: true
+  p-number-auth-overrides: P2843958
+
+  trans-query-api-url: http://cdp-az05-spsd1-s-dev1-clstr.corp.chartercom.com/transaction-query-api/transaction-query/v1
+  credit-services-ingest-api-url: http://cdp-az05-spsd1-s-dev1-clstr.corp.chartercom.com/payment-exceptions-ingest-api/credit-services/ingest/v1
+  credit-services-query-api-url: http://cdp-az05-spsd1-s-dev1-clstr.corp.chartercom.com/payment-exceptions-query-api/credit-services/query/v1
+  blacklist-client.blacklist-api-url: http://cdp-az05-spsd1-s-dev1-clstr.corp.chartercom.com/payment-methods-blacklist-api/v1
+  stored-payment-methods-api-url: http://cdp-az05-spsd1-s-dev1-clstr.corp.chartercom.com/stored-payment-methods/v1
+
+  pagination:
+    default-page-size: 10
+
+credit-services-frontend:
+  credit-services-frontend-base-uri: /
+
+server:
+  port: 443
+  tomcat:
+    use-relative-redirects: true
+  ssl:
+    key-store: classpath:keys/keystore.p12
+    key-store-password: AwZGYQUpucxE36R8wNenh2EX
+    key-store-type: pkcs12
+    key-alias: tomcat
+    key-password: AwZGYQUpucxE36R8wNenh2EX
+    protocol: TLS
+    enabled-protocols: TLSv1.2
+
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          charter:
+            scope: profile,email,CompanyWidePaymentServices
+            clientId: ec96dd82-fe90-44ef-9e57-b352198f39d2
+            clientSecret: BiOe__vgsJi07gAyYvV4IB6wJe84Kq8fmMdhHtcHrEYnNEHmjg-TU1OowZYATl2yjfKqcvKbcO1BpQ97Qdkv1g
+            authorizationGrantType: authorization_code
+            redirectUri: https://dev-credit-services.charter.com/api/auth/oauth2/callback
+        provider:
+          charter:
+            userInfoUri: https://login.esso-uat.charter.com:8443/nidp/oauth/nam/userinfo
+            authorizationUri: https://login.esso-uat.charter.com:8443/nidp/oauth/nam/authz
+            tokenUri: https://login.esso-uat.charter.com:8443/nidp/oauth/nam/token
+            preferTokenInfo: false

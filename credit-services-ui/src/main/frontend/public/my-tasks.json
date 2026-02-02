@@ -1,0 +1,370 @@
+{
+	"body":	[
+		{
+			"refund": {
+				"cpsTransId": 956719,
+				"timestamp": "2020-01-15T23:12:33Z",
+				"amount": 5.00,
+				"allocations" : [
+					{
+						"scDivId": "CHTR.8345",
+						"ban": 123456789012,
+						"amount": 450.00,
+						"billerInstanceId": "TWC-CSG1"
+					},
+					{
+						"scDivId": "CHTR.8345",
+						"ban": 234567890123,
+						"amount": 350.00,
+						"billerInstanceId": "TWC-CSG1"
+					}
+				],
+				"paymentType": "CC",
+				"requestType": "SERVICE_DISRUPTION",
+				"reasonCode": "SLA",
+				"status": "EXCEPTION",
+				"notes": "Refund issued via original payment method.",
+				"assignee": 1234567,
+				"approver": null,
+				"exceptions": [
+					{
+						"refundExceptionId": 1,
+						"refundExceptionCode": "EFT_ACCOUNT_CLOSED",
+						"refundExceptionMessage": "The funds could not be returned because the bank account was not in a depositable state.",
+						"refundExceptionTimestamp": "2020-01-30T16:14:12Z"
+					}
+				]
+			},
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": 2123456,
+					"timestamp": "2020-01-19T12:50:57Z",
+					"amount": 1000.00,
+					
+					"payment": {
+						"paymentMethodIdentifier": "EFT",
+						"paymentDepositType": "DEPOSIT",
+						"paymentMethodInfo": {
+							"routingNumber": 111000614,
+							"maskedAccountNumber": "XXXXXX2390",
+							"responseCode": "PASS",
+							"returns": []
+						}
+					},
+	
+					"status": "COMPLETE_ERROR",
+					"allocations": [
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 123456789012,
+							"amount": 550.00,
+							"billerInstanceId": "TWC-CSG1"
+						},
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 234567890123,
+							"amount": 450.00,
+							"billerInstanceId": "TWC-CSG1"
+						}
+					]
+				},
+				"refunds": {
+					"956719": {
+						"cpsTransId": 956719,
+						"timestamp": "2020-01-15T23:12:33Z",
+						"amount": 5.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 123456789012,
+								"amount": 450.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 234567890123,
+								"amount": 350.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "SERVICE_DISRUPTION",
+						"reasonCode": "SLA",
+						"status": "EXCEPTION",
+						"notes": "Refund issued via original payment method.",
+						"assignee": 1234567,
+						"approver": null,
+						"exceptions": [
+							{
+								"refundExceptionId": 1,
+								"refundExceptionCode": "EFT_ACCOUNT_CLOSED",
+								"refundExceptionMessage": "The funds could not be returned because the bank account was not in a depositable state.",
+								"refundExceptionTimestamp": "2020-01-30T16:14:12Z"
+							}
+						]
+					}
+				}
+			}
+		},
+		{
+			"refund": {
+				"cpsTransId": 956729,
+				"timestamp": "2020-01-15T23:12:33Z",
+				"amount": 5.00,
+				"allocations" : [
+					{
+						"scDivId": "CHTR.9456",
+						"ban": 123456789012,
+						"amount": 3.00,
+						"billerInstanceId": "TWC-CSG1"
+					},
+					{
+						"scDivId": "CHTR.9456",
+						"ban": 234567890123,
+						"amount": 2.00,
+						"billerInstanceId": "TWC-CSG1"
+					}
+				],
+				"paymentType": "CC",
+				"requestType": "SERVICE_DISRUPTION",
+				"reasonCode": "SLA",
+				"status": "PENDING_APPROVAL",
+				"notes": "Refund issued via original payment method.",
+				"approver": null
+			},
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": 4123456,
+					"timestamp": "2020-01-14T22:22:30Z",
+					"amount": 1100.00,
+					
+					"payment": {
+						"paymentMethodIdentifier": "CC",
+						"paymentDepositType": "DEPOSIT",
+						"paymentMethodInfo": {
+							"cardType": "VISA",
+							"cardLastFour": 8912,
+							"cardExpDate": "01/22",
+	
+							"cardAuth": {
+								"authToken": "123ABC456DEF",
+								"authCode": "a1z9",
+								"responseCode": "PASS",
+								"avsResponseCode": "PASS",
+								"cvvResponseCode": "PASS"
+							},
+	
+							"cardChargebacks": []
+						}
+					},
+	
+					"status": "REFUND_IN_PROGRESS",
+					"allocations": [
+						{
+							"scDivId": "CHTR.9456",
+							"ban": 123456789012,
+							"amount": 600.00,
+							"billerInstanceId": "TWC-CSG1"
+						},
+						{
+							"scDivId": "CHTR.9456",
+							"ban": 234567890123,
+							"amount": 500.00,
+							"billerInstanceId": "TWC-CSG1"
+						}
+					]
+				},
+				"refunds": {
+					"956729": {
+						"cpsTransId": 956729,
+						"timestamp": "2020-01-15T23:12:33Z",
+						"amount": 5.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.9456",
+								"ban": 123456789012,
+								"amount": 3.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.9456",
+								"ban": 234567890123,
+								"amount": 2.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "SERVICE_DISRUPTION",
+						"reasonCode": "SLA",
+						"status": "PENDING_APPROVAL",
+						"notes": "Refund issued via original payment method.",
+						"approver": null
+					},
+					"956730": {
+						"cpsTransId": 956730,
+						"timestamp": "2020-01-15T23:12:33Z",
+						"amount": 15.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.9456",
+								"ban": 123456789012,
+								"amount": 3.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.9456",
+								"ban": 234567890123,
+								"amount": 12.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "SERVICE_DISRUPTION",
+						"reasonCode": "SLA",
+						"status": "PENDING_APPROVAL",
+						"notes": "Refund issued via original payment method.",
+						"approver": null
+					}
+				}
+			}
+		},
+		{
+			"refund": {
+				"cpsTransId": 956739,
+				"timestamp": "2020-01-15T23:12:33Z",
+				"amount": 200.00,
+				"allocations" : [
+					{
+						"scDivId": "CHTR.9411",
+						"ban": 123456789012,
+						"amount": 100.00,
+						"billerInstanceId": "TWC-CSG1"
+					},
+					{
+						"scDivId": "CHTR.9411",
+						"ban": 234567890123,
+						"amount": 100.00,
+						"billerInstanceId": "TWC-CSG1"
+					}
+				],
+				"paymentType": "CC",
+				"requestType": "SERVICE_DISRUPTION",
+				"reasonCode": "SLA",
+				"status": "REJECTED",
+				"notes": "Refund issued via original payment method.",
+				"approver": null,
+				"rejections": [
+					{
+						"refundRejectionId": 1,
+						"refundRejectionCode": "DISCRETIONARY",
+						"refundRejectionMessage": "Cannot approve because request was created after the deadline.",
+						"refundRejectionTimestamp": "2020-01-30T16:14:12Z"
+					}
+				]
+			},
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": 5123456,
+					"timestamp": "2020-01-11T23:11:30Z",
+					"amount": 1100.00,
+					
+					"payment": {
+						"paymentMethodIdentifier": "CC",
+						"paymentDepositType": "DEPOSIT",
+						"paymentMethodInfo": {
+							"cardType": "VISA",
+							"cardLastFour": 4624,
+							"cardExpDate": "01/22",
+	
+							"cardAuth": {
+								"authToken": "123ABC456DEF",
+								"authCode": "a1z9",
+								"responseCode": "PASS",
+								"avsResponseCode": "PASS",
+								"cvvResponseCode": "PASS"
+							},
+	
+							"cardChargebacks": []
+						}
+					},
+	
+					"status": "REFUND_REJECTED",
+					"allocations": [
+						{
+							"scDivId": "CHTR.9411",
+							"ban": 123456789012,
+							"amount": 600.00,
+							"billerInstanceId": "TWC-CSG1"
+						},
+						{
+							"scDivId": "CHTR.9411",
+							"ban": 234567890123,
+							"amount": 500.00,
+							"billerInstanceId": "TWC-CSG1"
+						}
+					]
+				},
+				"refunds": {
+					"956739": {
+						"cpsTransId": 956739,
+						"timestamp": "2020-01-15T23:12:33Z",
+						"amount": 200.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.9411",
+								"ban": 123456789012,
+								"amount": 100.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.9411",
+								"ban": 234567890123,
+								"amount": 100.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "SERVICE_DISRUPTION",
+						"reasonCode": "SLA",
+						"status": "REJECTED",
+						"notes": "Refund issued via original payment method.",
+						"approver": null,
+						"rejections": [
+							{
+								"refundRejectionId": 1,
+								"refundRejectionCode": "DISCRETIONARY",
+								"refundRejectionMessage": "Cannot approve because request was created after the deadline.",
+								"refundRejectionTimestamp": "2020-01-30T16:14:12Z"
+							}
+						]
+					},
+					"956740": {
+						"cpsTransId": 956740,
+						"timestamp": "2020-01-15T23:12:33Z",
+						"amount": 100.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.9411",
+								"ban": 123456789012,
+								"amount": 10.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.9411",
+								"ban": 234567890123,
+								"amount": 90.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "SERVICE_DISRUPTION",
+						"reasonCode": "SLA",
+						"status": "REJECTED",
+						"notes": "Refund issued via original payment method.",
+						"approver": null
+					}
+				}
+			}
+		}
+	]
+}

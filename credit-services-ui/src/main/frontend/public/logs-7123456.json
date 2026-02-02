@@ -1,0 +1,11 @@
+{
+	"body": [
+		{
+			"id": 11234561,
+			"action_user_id": 0,
+			"action_user_combined_name": "Chase Bank",
+			"notes": "EFT Payment Returned, reason given: 'INSUFFICIENT FUNDS'.\nForte fee of $30 applied.",
+			"timestamp": "2020-01-19T17:10:05Z"
+		}
+	]
+}

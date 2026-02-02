@@ -1,0 +1,68 @@
+[
+    {
+      "amount": 964.84,
+      "createdAt": "2023-01-07T05:04:13.872851Z",
+      "createdBy": {
+        "name": {
+          "forename": "Elezabeth",
+          "surname": "Mathew",
+          "combined_name": "Mathew, Elezabeth"
+        },
+        "ID": "P3026467",
+        "email_address": "Elezabeth.Mathew@charter.com"
+      },
+      "approvedBy": {
+        "name": {
+          "forename": null,
+          "surname": null,
+          "combined_name": null
+        },
+        "ID": null,
+        "email_address": null
+      },
+      "approvedAt": null,
+      "notes": null,
+      "status": "SUBMITTED",
+      "tmsTicketNumber": "37059",
+      "exceptionId": "PE37058",
+      "originalTransId": "O440859",
+      "allocations": [
+        {
+          "originalAmount": 964.84,
+          "scDivId": "NBC.001",
+          "ban": "64251001",
+          "amount": 0.84,
+          "billerInstanceId": "1001",
+          "subAccountNumber": null,
+          "soloAccountNumber": null,
+          "adjustmentType": "MISAPPLIED_PAYMENT",
+          "billerNotifications": [],
+          "reversals": []
+        },
+        {
+          "originalAmount": 960,
+          "scDivId": "NBCRA.001",
+          "ban": "64251001",
+          "amount": 960,
+          "billerInstanceId": null,
+          "subAccountNumber": null,
+          "soloAccountNumber": null,
+          "adjustmentType": "MISAPPLIED_PAYMENT",
+          "billerNotifications": [],
+          "reversals": []
+        },
+        {
+          "originalAmount": 0,
+          "scDivId": "CHTR.8345",
+          "ban": "8345780111162800",
+          "amount": 4,
+          "billerInstanceId": null,
+          "subAccountNumber": null,
+          "soloAccountNumber": null,
+          "adjustmentType": "MISAPPLIED_PAYMENT",
+          "billerNotifications": [],
+          "reversals": []
+        }
+      ]
+    }
+]

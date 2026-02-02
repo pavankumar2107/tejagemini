@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.charter.payment</groupId>
+        <artifactId>archived-transaction-query-api</artifactId>
+        <version>2.4.0-SNAPSHOT</version>
+        <relativePath>../</relativePath>
+    </parent>
+
+    <artifactId>archived-transaction-query-api-bl</artifactId>
+    <name>Archived Transaction Query API (Business Logic)</name>
+    <description>
+        Used to search for archived transactions by specific parameters.
+        <!-- Acts as a passthrough to transaction-persistence. -->
+        <!-- This needs to be updated -->
+    </description>
+
+    <properties>
+        <payment-bl-rest-starter.version>2.4.0</payment-bl-rest-starter.version>
+        <archived-transaction-persistence.version>2.3.0-RC1</archived-transaction-persistence.version>
+        <service-config-scanner-client.version>1.10.0</service-config-scanner-client.version>
+        <tomcat.version>10.1.45</tomcat.version>
+    </properties>
+
+    <dependencies>
+        <!-- Dependency list needs to be updated -->
+        <dependency>
+            <groupId>com.charter.payment</groupId>
+            <artifactId>archived-transaction-persistence</artifactId>
+            <version>${archived-transaction-persistence.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.charter.payment</groupId>
+            <artifactId>payment-bl-rest-starter</artifactId>
+            <version>${payment-bl-rest-starter.version}</version>
+           <!-- <exclusions>
+                <exclusion>
+                    <artifactId>spring-integration-mail</artifactId>
+                    <groupId>org.springframework.integration</groupId>
+                </exclusion>
+                <exclusion>
+                    <artifactId>jakarta.mail</artifactId>
+                    <groupId>org.eclipse.angus</groupId>
+                </exclusion>
+            </exclusions> -->
+        </dependency>
+        <dependency>
+            <groupId>com.charter.payment</groupId>
+            <artifactId>service-config-scanner-client</artifactId>
+            <version>${service-config-scanner-client.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.charter.payment</groupId>
+            <artifactId>payment-bl-rest-starter</artifactId>
+            <version>${payment-bl-rest-starter.version}</version>
+            <type>test-jar</type>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.charter.payment</groupId>
+            <artifactId>payment-test-objects</artifactId>
+            <version>2.2.0</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+            <scope>test</scope>
+            <version>2.2.220</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <annotationProcessorPaths>
+                        <!--IMPORTANT: LOMBOK MUST come before MAPSTRUCT -->
+                        <path>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                            <version>${lombok.version}</version>
+                        </path>
+                        <path>
+                            <groupId>org.mapstruct</groupId>
+                            <artifactId>mapstruct-processor</artifactId>
+                            <version>${org.mapstruct.version}</version>
+                        </path>
+                    </annotationProcessorPaths>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

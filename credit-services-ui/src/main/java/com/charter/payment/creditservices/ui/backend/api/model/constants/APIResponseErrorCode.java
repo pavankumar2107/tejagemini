@@ -1,0 +1,15 @@
+package com.charter.payment.creditservices.ui.backend.api.model.constants;
+
+public enum APIResponseErrorCode {
+    UNHANDLED_ERROR,
+
+    UPLOAD_DUPLICATE_FILE_ERROR,
+
+    CHARGEBACK_REPRESENTMENT_STATUS_REJECTED,
+    CHARGEBACK_REPRESENTMENT_ALREADY_HANDLED,
+    CHARGEBACK_INQUIRY_RESPONDED_FALSE,
+
+    BLACKLIST_FILE_INVALID,
+    UPLOAD_EMPTY_DATASET,
+    KEYS_MISSING,
+}

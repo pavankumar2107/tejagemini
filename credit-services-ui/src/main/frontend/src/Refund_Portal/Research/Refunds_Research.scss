@@ -1,0 +1,1191 @@
+.react-bootstrap-table th.sortable {
+	outline: none;
+}
+.temporary-one-time-icon {
+	width: 10px;
+    height: 11px;
+    overflow: hidden;
+}
+.temporary-one-time-icon svg {
+	position: relative;
+    top: -3px;
+	left: -3px;
+	font-size: 17px;
+}
+
+#cc_type_dropdown {
+	font-size: 80%;
+}
+
+#payment_type_dropdown, #cc_type_dropdown, #transaction_comparison_dropdown {
+	background-color: #e9ecef;
+    border-color: #ced4da;
+}
+
+.show > .btn-outline-secondary.dropdown-toggle#payment_type_dropdown,
+.show > .btn-outline-secondary.dropdown-toggle#cc_type_dropdown,
+.show > .btn-outline-secondary.dropdown-toggle#transaction_comparison_dropdown {
+	color: #495057;
+}
+
+#payment_type_dropdown:hover,
+#cc_type_dropdown:hover,
+#transaction_comparison_dropdown:hover {
+	color: #161617;
+}
+
+#payment_type_dropdown + div .dropdown-item > span,
+#cc_type_dropdown + div .dropdown-item > span,
+#transaction_comparison_dropdown + div .dropdown-item > span {
+	display: inline-block;
+	vertical-align: middle;
+	line-height: 20px;
+}
+
+#payment_type_dropdown + div .dropdown-item.active,
+#cc_type_dropdown + div .dropdown-item.active,
+#transaction_comparison_dropdown + div .dropdown-item.active {
+	fill: black;
+	color: black;
+	background-color: #d2e8ff;
+}
+
+#research-queries {
+	text-align: center;
+}
+
+pre {
+	display: inline-block;
+	vertical-align: top;
+    font-size: 1.1rem;
+}
+
+small.date-field {
+	white-space: nowrap;
+}
+
+.InputFromTo-from,
+.InputFromTo-to {
+	width: 47%;
+}
+
+.InputFromTo-from .DayPickerInput,
+.InputFromTo-to .DayPickerInput {
+	width: 100%;
+}
+.DayPickerInput input {
+	width: 100%;
+	border: 1px solid #ced4da;
+	border-radius: .25rem;
+	font-family: Cascade-Icons, "Spectrum Regular", Verdana, sans-serif;
+}
+/*
+.DayPickerInput {
+    width: 100%;
+}
+.DateRangePicker-divider {
+	width: 5%;
+}
+*/
+.InputFromTo {
+	display: flex;
+	flex-direction: row;
+}
+.InputFromTo > .DateRangePicker-divider {
+	text-align: center;
+	flex: 1;
+	line-height: 37px;
+    margin: 0px 7px;
+}
+
+.transaction-amount > select {
+	border-top-right-radius: 0;
+	border-bottom-right-radius: 0;
+}
+
+.transaction-amount.input-group-append > input {
+	border-top-left-radius: 0;
+	border-bottom-left-radius: 0;
+	padding-right: 1px;
+}
+
+.transaction-amount.comparison {
+	width: 18%;
+}
+.transaction-amount.comparison .dropdown-toggle {
+	width: 100%;
+}
+.transaction-amount.currency {
+	width: 15%;
+}
+.transaction-amount.value {
+	width: 100%;
+}
+
+.value-range-divider, .transaction-amount.value, .transaction-amount.value-to {
+	-webkit-transition: width 0.5s; /* For Safari 3.1 to 6.0 */
+	transition: width 0.5s, padding 0.5s;
+}
+.value-range-divider, .transaction-amount.value-to {
+	width: 0%;
+}
+.transaction-amount:last-child:not(.value-range) > input {
+	padding: 0.375rem 0rem;
+}
+.value-range.transaction-amount:last-child > input {
+	//padding: 0.375rem 0.75rem;
+	padding: .375rem 1px .375rem .75rem;
+}
+.value-range-divider.value-range, .transaction-amount.value-to.value-range {
+	display: inline-block;
+}
+.value-range-divider, .transaction-amount.value-to:not(.value-range) {
+	overflow: hidden;
+}
+/*
+.transaction-amount.value-to.value-range, .transaction-amount.value.value-range {
+	width: 39%;
+}
+*/
+.transaction-amount.value-to.value-range {
+	width: 58.5%;
+}
+.transaction-amount.value.value-range {
+	width: 36.5%;
+}
+.value-range-divider {
+	margin-top: 5px;
+	vertical-align: middle;
+}
+.value-range-divider.value-range {
+	text-align: center;
+	width: 5%;
+}
+
+.transaction-status-td > span:last-child  > span {
+	display: inline;
+	vertical-align: middle;
+}
+
+.transaction-status-td > span.stacked-status {
+	border-bottom-left-radius: 0px;
+	border-bottom-right-radius: 0px;
+	width: 100%;
+}
+
+.transaction-status-td > span.stacked-status + span {
+	border-top-left-radius: 0px;
+	border-top-right-radius: 0px;
+	width: 100%;
+}
+
+.transaction-status-td + .dropdown {
+	margin-top: 5px;
+}
+
+.payment-method-td span {
+	display: inline-block;
+	vertical-align: middle;
+	line-height: 20px;
+}
+
+// cc auth start
+.cc-auth-flex-container {
+	display: flex;
+}
+
+.cc-auth-payername {
+	overflow-wrap: anywhere;
+	background-color: #0a0a0a;
+	margin-bottom: 0;
+	color: white;
+}
+
+.cc-auth-flex-container > div {
+	display: flex;
+	flex-direction: column;
+}
+
+.cc-auth.payee-name {
+	background-color: darkslategray;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+.modal-payment-method-info-cc-auth > span {
+	background-color: darkslategray;
+    color: white;
+    padding: 2px 5px;
+	border-radius: 3px;
+	border-bottom-left-radius: 0px;
+	border-bottom-right-radius: 0px;
+	width: 100%;
+    display: inline-block;
+}
+.modal-payment-method-info-cc-auth pre {
+	background-color: #161617;
+    color: white;
+    width: 100%;
+    padding: 2px 5px;
+}
+.modal-payment-method-info-cc-auth > .cc-auth {
+	border-top-left-radius: 0px !important;
+	border-top-right-radius: 0px !important;
+}
+
+.payment-method-info.cc-auth {
+	background-color: darkslategray;
+	color: white;
+	padding: 2px 5px;
+	border-radius: 3px;
+	display: inline-block;
+	width: 100%;
+}
+
+.cc-auth-info {
+	background-color: darkslategrey;
+	border-radius: 5px;
+	display: inline-block;
+}
+
+.cc-auth-info > div {
+	border-top: 1px solid #d3ddff;
+}
+
+.cc-auth-info pre {
+	color: white;
+	padding: 5px;
+	white-space: pre-wrap;
+}
+
+.cc-auth-info span:first-child {
+	display: inline-block;
+	background-color: #0a0a0a;
+	color: white;
+	padding: 5px;
+}
+
+.cc-auth-info span:first-child :not(.cc-auth-info-auto-width) {
+	width: 100px;
+}
+
+.cc-auth-info div:first-child span {
+	border-top-left-radius: 5px;
+}
+
+.cc-auth-info div:last-child span {
+	border-bottom-left-radius: 5px;
+}
+// cc auth end
+
+// eft validate end
+.eft-validate-flex-container {
+	display: flex;
+}
+
+.eft-validate-flex-container > div {
+	display: flex;
+	flex-direction: column;
+}
+
+.eft-validate-info {
+	background-color: darkslategrey;
+	border-radius: 5px;
+	display: inline-block;
+}
+
+.eft-validate-info > div {
+	border-top: 1px solid #d3ddff;
+}
+
+.eft-validate-info pre {
+	color: white;
+	padding: 5px;
+}
+
+.eft-validate-info span:first-child {
+	display: inline-block;
+	width: 150px;
+	background-color: #0a0a0a;
+	color: white;
+	padding: 5px;
+}
+
+.eft-validate-info div:first-child span {
+	border-top-left-radius: 5px;
+}
+
+.eft-validate-info div:last-child span {
+	border-bottom-left-radius: 5px;
+}
+// eft validate end
+
+// chargeback start
+.chargeback-flex-container {
+	display: flex;
+	flex-direction: column;
+}
+.chargeback-flex-container > div.chargeback-event pre {
+	color: white;
+}
+.chargeback-flex-container > div.chargeback-event {
+	display: flex;
+	flex-direction: row;
+	background-color: #2f4f4f;
+	padding: 5px 0px;
+	border-radius: 5px;
+	margin-top: 4px;
+	color: white;
+}
+.chargeback-flex-container span {
+	padding: 5px;
+}
+.chargeback-flex-container div:first-child {
+	flex: 1;
+}
+.chargeback-flex-container div:first-child span:first-child {
+	background-color: #0a0a0a;
+	border-top-left-radius: 5px;
+	border-bottom-left-radius: 5px;
+}
+.chargeback-flex-container div.chargeback-event > div:last-child span {
+	background-color: #0a0a0a;
+	border-top-right-radius: 5px;
+	border-bottom-right-radius: 5px;
+}
+// initial
+.chargeback-flex-container div.chargeback-event.initial {
+	margin-top: 0px;
+	padding: 0px;
+}
+.chargeback-flex-container div.chargeback-event.initial > div:not(:last-child) {
+	box-sizing: border-box;
+	border-right: 1px solid #ffb4b4;
+}
+.chargeback-flex-container div.chargeback-event.initial div span:first-child {
+	width: 100%;
+	display: inline-block;
+	background-color: #0a0a0a;
+	border-radius: 0px;
+}
+.chargeback-flex-container div.chargeback-event.initial div:first-child span:first-child {
+	border-top-left-radius: 5px;
+}
+.chargeback-flex-container div.chargeback-event.initial div:last-child span:first-child {
+	border-top-right-radius: 5px;
+}
+.chargeback-flex-container div.chargeback-event.initial > div:last-child span:last-child {
+	background: none;
+	border-radius: 0px;
+}
+.chargeback-flex-container .chargeback-event.initial span:last-child {
+	display: inline-block
+}
+// chargeback end
+
+// eft return start
+.eft-return-flex-container {
+	display: flex;
+}
+
+.eft-return-flex-container > div {
+	display: flex;
+	flex-direction: column;
+}
+
+.eft-return-info {
+	background-color: darkslategrey;
+	border-radius: 5px;
+	display: inline-block;
+}
+
+.eft-return-info > div {
+	border-top: 1px solid #d3ddff;
+}
+
+.eft-return-info pre {
+	color: white;
+	padding: 5px;
+}
+
+.eft-return-info span:first-child {
+	display: inline-block;
+	width: 150px;
+	background-color: #0a0a0a;
+	color: white;
+	padding: 5px;
+}
+
+.eft-return-info div:first-child span {
+	border-top-left-radius: 5px;
+}
+
+.eft-return-info div:last-child span {
+	border-bottom-left-radius: 5px;
+}
+// eft return end
+
+// refund info end
+.refund-info-flex-container {
+	display: flex;
+}
+
+.refund-info-flex-container > div {
+	display: flex;
+	flex-direction: column;
+}
+
+.refund-info{
+	background-color: darkslategrey;
+	display: inline-block;
+	
+	border-right: 1px solid #f5fab2;
+	max-width: 65%;
+}
+
+.refund-info:first-child {
+	border-top-left-radius: 5px;
+	border-bottom-left-radius: 5px;
+}
+
+.refund-info:last-child {
+	border-top-right-radius: 5px;
+	border-bottom-right-radius: 5px;
+
+	border-right: none;
+}
+
+.refund-info > div {
+	border-top: 1px solid #f5fab2;
+}
+
+.refund-info > div.append-to-prev {
+	border-top: none;
+}
+
+.refund-info pre {
+	color: white;
+	padding: 5px;
+	white-space: pre-wrap;       /* css-3 */
+	white-space: -moz-pre-wrap;  /* Mozilla, since 1999 */
+	white-space: -pre-wrap;      /* Opera 4-6 */
+	white-space: -o-pre-wrap;    /* Opera 7 */
+	word-wrap: break-word;       /* Internet Explorer 5.5+ */
+}
+
+.refund-info > div > span:first-child {
+	display: inline-block;
+	width: 150px;
+	background-color: #0a0a0a;
+	color: white;
+	padding: 5px;
+}
+
+.refund-info div:first-child span {
+	border-top-left-radius: 5px;
+}
+
+.refund-info div:last-child span {
+	border-bottom-left-radius: 5px;
+}
+
+.refund-info.notes span:first-of-type {
+	text-align: center;
+	display: block; /* a block span? really? */
+	border-top-right-radius: 5px;
+	border-bottom-left-radius: 0px;
+    width: auto;
+}
+// refund info end
+
+/*.payment-method-td span:first-child {
+	font-size: 1.1rem;
+}*/
+
+// search table start
+.react-bootstrap-table thead th {
+	background-color: #353131;
+	color: #ffffff;
+}
+.react-bootstrap-table > table > tbody > tr.transaction-row:hover {
+	background-color: #dedede;
+}
+.react-bootstrap-table > table > tbody > tr > td:not(:last-child) {
+	cursor: pointer;
+}
+#search-results-area {
+	display: none;
+}
+#search-results-area.show {
+	display: block;
+}
+// search table end
+
+// expanded table start
+.expanded-table {
+	width: 100%;
+	position: relative;
+}
+
+.expanded-table tr.cc-auth-reversal-row {
+	background-color: #ffb4b4;
+}
+
+.expanded-table tr.eft-return-row {
+	background-color: #ffb4b4;
+}
+
+.expanded-table tr.chargeback-row {
+	background-color: #ffb4b4;
+}
+.expanded-table tr.chargeback-row.highlight {
+	background-color: #ffdada;
+}
+.expanded-table tr.chargeback-row.representment {
+	background-color: #b4e7bf;
+}
+
+.expanded-table tr.cc-auth-row {
+	background-color: #d3ddff;
+}
+
+.expanded-table tr.eft-validate-row {
+	background-color: #d3ddff;
+}
+
+.expanded-table tr.original-row {
+	background-color: #b4e7bf;
+	border-top: 5px solid black;
+	border-bottom: 5px solid black;
+}
+
+.expanded-table tr.refund-row {
+	border-top: 2px solid #656565;
+	background-color: rgba(246, 255, 112, 0.5);
+}
+
+.expanded-table tr.misapplied-row {
+	border-top: 2px solid #656565;
+	background-color: rgba(238, 112, 255, 0.5);
+}
+
+.expanded-table tr.reversal-row {
+	border-top: 2px solid #656565;
+	background-color: rgba(255, 96, 0, 0.3);
+}
+
+.expanded-table tr.summary-row {
+	background-color: rgba(170, 236, 236, 0.5);
+}
+
+.expanded-table tr.empty-row {
+	height: 20px;
+}
+
+.expanded-table thead tr {
+	background-color: darkslategray;
+	color: white;
+	font-weight: 600;
+}
+
+/*
+
+.refund-info > table {
+	width: 100%;
+}
+
+.refund-info > table > tbody >  tr > td {
+	padding: 5px;
+}
+.refund-info > table > tbody >  tr > td:first-child {
+	font-weight: 600;
+}
+
+.refund-info > table > tbody >  tr:nth-child(2n) {
+	background-color: #e7e7e8;
+}
+
+.refund-info > table > tbody >  tr:nth-child(2n+1) {
+	background-color: #f5f5f5;
+}
+.refund-info > table > tbody > tr.refund-row {
+	border-top: 2px solid #8a8585;
+}
+
+.refund-row .info-field {
+	padding: 0px;
+}
+
+.refund-info > table > tbody > tr > td.notes > span.title {
+	border-bottom: 1px solid #585555;
+	color: #585555;
+    width: 80px;
+    display: block;
+    text-align: center;
+	margin: 0 auto;
+	font-weight: 600;
+}
+*/
+// expanded table end
+
+// refund modal start
+.refund-modal-body .modal-payment-method-info-cc-auth + .cc-auth-info div:last-child pre {
+	margin: 0;
+	width: 125px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+    white-space: -moz-pre-wrap;
+    white-space: -pre-wrap;
+    white-space: -o-pre-wrap;
+    word-wrap: break-word;
+}
+.refund-modal-body strong {
+	font-weight: normal;
+    font-family: "Spectrum Bold", Verdana, sans-serif;
+}
+.refund-modal-body ol, .refund-modal-body ul {
+	margin-bottom: 0px;
+}
+
+.refund-modal-body .refund-modal-tab {
+	padding: 10px;
+}
+.refund-modal-body input.refund-amount {
+	width: 80px;
+    vertical-align: top;
+	height: 25px;
+	margin-right: 10px;
+	float: left;
+}
+.refund-modal-body .input-refund-amount-area.has_error input.refund-amount {
+	box-shadow: 0 0 0 0.2rem rgba(255, 0, 0, 0.35);
+}
+
+.refund-modal-body .input-refund-amount-area .error-messages {
+	color: #bf1515;
+	overflow: hidden;
+	display: block;
+	margin-top: 10px;
+}
+
+.refund-modal-body .input-refund-amount-area .error-messages > small {
+	transition: font-size 0.5s linear;
+	font-size: 0em;
+}
+
+.refund-modal-body .input-refund-amount-area.no-full-reversal-perms-error small.no-full-reversal-perms-error {
+	font-size: 0.8em;
+}
+
+.refund-modal-body .input-refund-amount-area.no-partial-reversal-perms-error:not(.no-full-reversal-perms-error) small.no-partial-reversal-perms-error {
+	font-size: 0.8em;
+}
+
+.refund-modal-body .input-refund-amount-area.invalid-format-error:not(.no-full-reversal-perms-error):not(.no-partial-reversal-perms-error) small.invalid-format-error {
+	font-size: 0.8em;
+}
+.refund-modal-body .input-refund-amount-area.refund-amount-limit-error:not(.no-full-reversal-perms-error):not(.no-partial-reversal-perms-error):not(.invalid-format-error) small.refund-amount-limit-error {
+	font-size: 0.8em;
+}
+.refund-modal-body .input-refund-amount-area.negative-refund-amount-error:not(.no-full-reversal-perms-error):not(.no-partial-reversal-perms-error):not(.invalid-format-error):not(.refund-amount-limit-error) small.negative-refund-amount-error {
+	font-size: 0.8em;
+}
+.refund-modal-body .input-refund-amount-area pre {
+	line-height: 20px;
+}
+.refund-modal-body .total-refund-selected-amount .approval-alert {
+	max-height: 0px;
+	overflow: hidden;
+	transition: max-height 0.5s ease-in-out;
+}
+.refund-modal-body .total-refund-selected-amount.approval-required .approval-alert {
+	max-height: 100px;
+}
+
+.refund-modal-body .total-refund-selected-amount {
+	position: relative;
+	top: 10px;
+}
+.refund-modal-body .reason-code-area .split {
+	display: inline-block;
+}
+.refund-modal-body .reason-code-area .split.split-right {
+	margin-left: 20px;
+}
+.refund-modal-body .well.side-by-side-with-bg {
+	height: 100%;
+}
+
+.refund-modal-body .cc-auth-flex-container > div:first-child .cc-auth-info span:first-child {
+	width: 95px;
+}
+
+.refund-modal-body .cc-auth-flex-container > div:last-child.cc-auth-info span:first-child {
+	width: 45px;
+}
+
+.refund-modal-body .cc-auth-flex-container > div:last-child {
+	min-width: 100px;
+    height: 100%;
+}
+// refund modal end
+
+// submission fixes start
+//.refund-modal-body-container + .modal-footer button[class^="Submit-Refund"] > svg {
+.modal-body + .modal-footer button > svg {
+	height: 31px;
+    width: 60px;
+    stroke: white;
+    position: relative;
+}
+//.refund-modal-body-container + .modal-footer button[class^="Submit-Refund"].submitting {
+.modal-body + .modal-footer button.submitting {
+	padding: 0;
+}
+// submission fixes end
+
+// draft checkmark start
+.modal-title > span {
+	vertical-align: middle;
+}
+.modal-title {
+	width: 100%;
+}
+.modal-title > span {
+	display: inline-flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.modal-title > span > span {
+    vertical-align: middle;
+}
+.modal-title span.draft-status.hide {
+	display: none;
+}
+.modal-title span.draft-status {
+    overflow: hidden;
+    position: relative;
+    display: inline-block;
+}
+.modal-title span.draft-status > span {
+	vertical-align: top;
+}
+.modal-title span.draft-status > span:first-child {
+	margin-right: 5px;
+    font-size: 75%;
+    color: gray;
+}
+.modal-title span.draft-status svg {
+	width: 23px;
+}
+
+.draft-status-checkmark {
+	width: 300px;
+	margin: 0 auto;
+	padding-top: 40px;
+}
+  
+  .path {
+	stroke-dasharray: 300;
+	stroke-dashoffset: 0;
+	-webkit-animation-name: load, spin;
+	-webkit-animation-duration: 3s, 3s;
+	-webkit-animation-timing-function: linear;
+	-webkit-animation-iteration-count: infinite;
+	animation-name: load, spin;
+	animation-duration: 3s, 3s;
+	animation-timing-function: linear;
+	animation-iteration-count: infinite;
+	-webkit-transform-origin: 50% 50%;
+	-moz-transform-origin: 50px 50px;
+  }
+  
+  .path-complete {
+	  -webkit-animation-play-state: paused;
+	  animation-play-state: paused;
+  }
+  
+  .check {
+	  stroke-dasharray: 110;
+	  stroke-dashoffset: -110;
+	  stroke-width: 0;
+  }
+  
+  .cross {
+	  stroke-dasharray: 110;
+	  stroke-dashoffset: -110;
+	  stroke-width: 0;
+  }
+  
+  .check-complete {   
+	  -webkit-animation: check 1s ease-in forwards;
+	  animation: check 1s ease-in forwards;
+	  stroke-width: 15;
+	  stroke-dashoffset: 0;
+  }
+  
+  .cross-complete {   
+	  -webkit-animation: check 1s ease-in forwards;
+	  animation: check 1s ease-in forwards;
+	  stroke-width: 15;
+	  stroke-dashoffset: 0;
+  }
+  
+  .fill {
+	  stroke-dasharray: 285;
+	  stroke-dashoffset: -257;
+	  -webkit-animation: spin-fill 3s cubic-bezier(0.700, 0.435, 0.120, 0.600) infinite forwards;
+	  animation: spin-fill 3s cubic-bezier(0.700, 0.465, 0.120, 0.600) infinite forwards;
+	  -webkit-transform-origin: 50% 50%;
+	  -moz-transform-origin: 50px 50px;
+  }
+  
+  .fill-complete {
+	  -webkit-animation: fill 1s ease-out forwards;
+	  animation: fill 1s ease-out forwards;
+  }
+  
+  @-webkit-keyframes load {
+   0% {
+	 stroke-dashoffset: 300;
+	 -webkit-animation-timing-function: cubic-bezier(0.550, 0.055, 0.675, 0.190);
+   }
+   50% {
+	   stroke-dashoffset: 0;
+	   -webkit-animation-timing-function: cubic-bezier(0.215, 0.610, 0.355, 1.000);
+   }
+   100% {
+	 stroke-dashoffset: -300;
+   }
+  }
+  @keyframes load {
+   0% {
+	 stroke-dashoffset: 285;
+	 animation-timing-function: cubic-bezier(0.550, 0.055, 0.675, 0.190);
+   }
+   50% {
+	   stroke-dashoffset: 0;
+	   animation-timing-function: cubic-bezier(0.215, 0.610, 0.355, 1.000);
+   }
+   100% {
+	 stroke-dashoffset: -285;
+   }
+  }
+  
+  @-webkit-keyframes check {
+   0% {
+	 stroke-dashoffset: -110;
+  }
+   100% {
+	 stroke-dashoffset: 0;
+   }
+  }
+  @keyframes cross {
+   0% {
+	 stroke-dashoffset: -110;
+  }
+   100% {
+	 stroke-dashoffset: 0;
+   }
+  }
+  
+  @-webkit-keyframes check {
+   0% {
+	 stroke-dashoffset: -110;
+  }
+   100% {
+	 stroke-dashoffset: 0;
+   }
+  }
+  @keyframes cross {
+   0% {
+	 stroke-dashoffset: -110;
+  }
+   100% {
+	 stroke-dashoffset: 0;
+   }
+  }
+  
+  @-webkit-keyframes spin {
+	0% {
+	  -webkit-transform: rotate(0deg);
+	}
+	100% {
+	  -webkit-transform: rotate(360deg);
+	}
+  }
+  @keyframes spin {
+	0% {
+	  transform: rotate(0deg);
+	}
+	100% {
+	  transform: rotate(360deg);
+	}
+  }
+  
+  @-webkit-keyframes spin-fill {
+	0% {
+	  -webkit-transform: rotate(0deg);
+	}
+	100% {
+	  -webkit-transform: rotate(720deg);
+	}
+  }
+  @keyframes spin-fill {
+	0% {
+	  transform: rotate(0deg);
+	}
+	100% {
+	  transform: rotate(720deg);
+	}
+  }
+  
+  @-webkit-keyframes fill {
+	0% {
+	  stroke-dashoffset: 285;
+	}
+	100% {
+	  stroke-dashoffset: 0;
+	}
+  }
+  @keyframes fill {
+	0% {
+	  stroke-dashoffset: 285;
+	}
+	100% {
+	  stroke-dashoffset: 0;
+	}
+  }
+  
+  .success {
+	  stroke: #009900;
+	  transition: stroke .6s;
+  }
+
+  .error {
+	stroke: #f22525;
+	transition: stroke .6s;
+}
+// draft checkmark end
+
+// fixes
+.react-bootstrap-table thead th {
+    font-weight: 500;
+    vertical-align: top;
+}
+
+.btn-group-toggle > label {
+	border: 1px solid #ced4da;
+}
+// yes!!!!!!!!
+.transaction-amount.input-group-prepend {
+	margin-right: 0px;
+}
+
+#cc_type_dropdown.dropdown-toggle::after {
+	vertical-align: middle;
+}
+
+// try and keep refunds query prepends the same width
+.transaction-amount.comparison,
+.div-ban-sq .input-group-prepend {
+	width: 18%;
+}
+
+.transaction-amount-append-container {
+	flex: 1;
+	display: block;
+}
+
+.transaction-amount-append-container > * {
+	display: inline-block;
+	position: relative;
+	box-sizing: content-box;
+    vertical-align: middle;
+}
+
+.div-ban-sq .input-group-prepend > span,
+.deposits-sq .input-group-prepend > span {
+	width: 100%;
+	justify-content: center;
+}
+// DELETE START SEBASTIAN? TODO
+.btn-group-toggle > *:first-child {
+	padding: .375rem .375rem;
+	letter-spacing: 0;
+}
+.btn-group-toggle > * {
+	padding: .375rem 0;
+	letter-spacing: -0.5px;
+}
+// DELETE END SEBASTIAN? TODO
+#cc_type_dropdown {
+	width: 100%;
+	padding: .375rem .375rem;
+	letter-spacing: -0.5px;
+}
+.deposits-sq .input-group-prepend {
+	width: 120px;
+}
+
+/*
+.InputFromTo-from::after,
+.InputFromTo-to::after {
+	content: url('data:image/svg+xml; utf8, <svg xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" viewBox="0 0 32 32" id="ki-calendar"><path stroke="%23d1d1d1" d="M20 20H24V24H20z"></path><path stroke="%23d1d1d1" d="M25,6V3H23V6H9V3H7V6H3V26a3.00328,3.00328,0,0,0,3,3H26a3.00328,3.00328,0,0,0,3-3V6Zm2,2v3H5V8ZM26,27H6a1.00067,1.00067,0,0,1-1-1V13H27V26A1.00067,1.00067,0,0,1,26,27Z"></path></svg>');
+    position: relative;
+    width: 1rem;
+    height: 1rem;
+    display: block;
+    flex: none;
+    box-sizing: border-box;
+	margin: 0 auto;
+    left: -66%;
+    top: 9px;
+}
+.chargebacks-drp .InputFromTo-from::after,
+.chargebacks-drp .InputFromTo-to::after {
+	left: -79%;
+}
+.returns-drp .InputFromTo-from::after,
+.returns-drp .InputFromTo-to::after {
+	left: -74%;
+}
+*/
+
+#transaction-amount-value {
+	z-index: 9;
+}
+
+#cc_type_dropdown.dropdown-toggle::after {
+	vertical-align: middle;
+}
+
+// try and keep refunds query prepends the same width
+.transaction-amount.comparison,
+.div-ban-sq .input-group-prepend {
+	width: 136px;
+}
+.div-ban-sq .input-group-prepend > span,
+.deposits-sq .input-group-prepend > span {
+	width: 100%;
+	justify-content: center;
+}
+#cc_type_dropdown,
+.btn-group-toggle > *:first-child {
+	width: 120px;
+	flex: none;
+	padding: .375rem .375rem;
+	letter-spacing: 0;
+}
+#cc_type_dropdown,
+.btn-group-toggle > * {
+	padding: .375rem 0;
+	letter-spacing: -0.5px;
+}
+.deposits-sq .input-group-prepend {
+	width: 120px;
+}
+
+// reversals start
+.reversal-modal-body {
+	pre.div-ban-alloc-select {
+		display: block;
+	}
+}
+
+.reversal-modal-body .modal-payment-method-info-cc-auth + .cc-auth-info div:last-child pre {
+	margin: 0;
+	width: 125px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+    white-space: -moz-pre-wrap;
+    white-space: -pre-wrap;
+    white-space: -o-pre-wrap;
+    word-wrap: break-word;
+}
+.reversal-modal-body strong {
+	font-weight: normal;
+    font-family: "Spectrum Bold", Verdana, sans-serif;
+}
+.reversal-modal-body ol, .reversal-modal-body ul {
+	margin-bottom: 0px;
+}
+
+.reversal-modal-body .reversal-modal-tab {
+	padding: 10px;
+}
+.reversal-modal-body input.reversal-amount {
+	width: 80px;
+    vertical-align: top;
+	height: 25px;
+	margin-right: 10px;
+	float: left;
+}
+.reversal-modal-body .input-reversal-amount-area.has_error input.reversal-amount {
+	box-shadow: 0 0 0 0.2rem rgba(255, 0, 0, 0.35);
+}
+
+.reversal-modal-body .input-reversal-amount-area .error-messages {
+	color: #bf1515;
+	overflow: hidden;
+	display: block;
+	margin-top: 10px;
+}
+
+.reversal-modal-body .input-reversal-amount-area .error-messages > small {
+	transition: font-size 0.5s linear;
+	font-size: 0em;
+}
+
+.reversal-modal-body .input-reversal-amount-area.invalid-format-error small.invalid-format-error {
+	font-size: 0.8em;
+}
+.reversal-modal-body .input-reversal-amount-area.reversal-amount-limit-error:not(.invalid-format-error) small.reversal-amount-limit-error {
+	font-size: 0.8em;
+}
+.reversal-modal-body .input-reversal-amount-area.negative-reversal-amount-error:not(.invalid-format-error):not(.reversal-amount-limit-error) small.negative-reversal-amount-error {
+	font-size: 0.8em;
+}
+.reversal-modal-body .input-reversal-amount-area pre {
+	line-height: 20px;
+}
+.reversal-modal-body .total-reversal-selected-amount .approval-alert {
+	max-height: 0px;
+	overflow: hidden;
+	transition: max-height 0.5s ease-in-out;
+}
+.reversal-modal-body .total-reversal-selected-amount.approval-required .approval-alert {
+	max-height: 100px;
+}
+
+.reversal-modal-body .total-reversal-selected-amount {
+	position: relative;
+	top: 10px;
+}
+.reversal-modal-body .reason-code-area .split {
+	display: inline-block;
+}
+.reversal-modal-body .reason-code-area .split.split-right {
+	margin-left: 20px;
+}
+.reversal-modal-body .well.side-by-side-with-bg {
+	height: 100%;
+}
+
+.reversal-modal-body .cc-auth-flex-container > div:first-child .cc-auth-info span:first-child {
+	width: 95px;
+}
+
+.reversal-modal-body .cc-auth-flex-container > div:last-child.cc-auth-info span:first-child {
+	width: 45px;
+}
+
+.reversal-modal-body .cc-auth-flex-container > div:last-child {
+	min-width: 100px;
+    height: 100%;
+}
+// reverals end

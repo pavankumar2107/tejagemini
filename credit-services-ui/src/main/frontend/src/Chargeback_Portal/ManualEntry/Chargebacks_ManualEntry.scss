@@ -1,0 +1,42 @@
+.chargebacks-manual-entry {
+    .input-group-prepend {
+        width: 240px;
+
+        span {
+            width: 100%;
+        }
+    }
+
+    .DayPickerInput {
+        flex: 1;
+        font-size: 110%;
+
+        input {
+            text-align: left;
+            padding-left: 15px;
+        }
+    }
+
+    .input-spinner {
+        position: absolute;
+        right: -1px;
+        z-index: 11;
+        top: -4px;
+        display: none;
+    }
+    .input-spinner.show {
+        display: block;
+    }
+
+    #chargeback-auth-transaction-id {
+        &.fail {
+            border: 2px solid red;
+        }
+        &.error {
+            border: 1px dotted red;
+        }
+        &.success {
+            border: 2px solid green;
+        }
+    }
+}

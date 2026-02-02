@@ -1,0 +1,18 @@
+{
+	"body": [
+		{
+			"id": 1123456,
+			"action_user_id": -1,
+			"action_user_combined_name": "Capital One",
+			"notes": "Received chargeback request for $500.",
+			"timestamp": "2020-01-16T10:21:01Z"
+		},
+		{
+			"id": 1123457,
+			"action_user_id": 99,
+			"action_user_combined_name": "Joe Testuser",
+			"notes": "Challenged chargeback.",
+			"timestamp": "2020-01-17T13:01:01Z"
+		}
+	]
+}

@@ -1,0 +1,1450 @@
+{
+	"body": [
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O558919",
+					"providerRefTransId": "O558919",
+					"timestamp": "2024-03-22T12:50:00.581472Z",
+					"amount": 1000.51,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "WADE"
+					},
+					"payment": {
+						"spmId": "29318916",
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "WADE",
+							"routingNumber": "041000124",
+							"maskedAccountNumber": "1111",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "Gateway"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "CHTR.8345",
+							"ban": "8345780018304323",
+							"amount": 1000.51,
+							"billerInstanceId": "4323",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 1000.51,
+				"refundRequestId": "PE90184",
+				"transactionId": "O558919",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": {
+					"name": {
+						"forename": "Terrell Donovan",
+						"surname": "Cornell",
+						"combined_name": "Cornell, Terrell Donovan"
+					},
+					"ID": "P3210336",
+					"email_address": "C-TerrellDonovan.Cornell@charter.com"
+				},
+				"assignedTo": {
+					"name": {
+						"forename": "Terrell Donovan",
+						"surname": "Cornell",
+						"combined_name": "Cornell, Terrell Donovan"
+					},
+					"ID": "P3210336",
+					"email_address": "C-TerrellDonovan.Cornell@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [
+					{
+						"submittedTimestamp": "2025-03-12T20:15:03.650346Z",
+						"refundMethod": "ORIGINAL",
+						"initiatedBy": {
+							"name": {
+								"forename": "Terrell Donovan",
+								"surname": "Cornell",
+								"combined_name": "Cornell, Terrell Donovan"
+							},
+							"ID": "P3210336",
+							"email_address": "C-TerrellDonovan.Cornell@charter.com"
+						},
+						"refundTransactionId": "R91361",
+						"preAuthTransactionId": null,
+						"refundRequestId": "PE90184",
+						"status": "COMPLETE",
+						"failureReasonMessage": null,
+						"failureReasonCode": null,
+						"failureSource": null,
+						"refundFailure": null,
+						"completedTimestamp": "2025-03-12T20:20:07.760212Z"
+					}
+				],
+				"exceptionId": null,
+				"originalTransId": "O558919",
+				"allocations": [
+					{
+						"originalAmount": 1000.51,
+						"scDivId": "CHTR.8345",
+						"ban": "8345780018304323",
+						"amount": 1000.51,
+						"billerInstanceId": "4323",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [
+							{
+								"notificationType": "REFUND_ADJ",
+								"billerNotificationStatus": "FAILED",
+								"createdTimestamp": "2025-03-12T20:08:26.600843Z",
+								"sentTimestamp": "2025-03-12T20:08:27.142551Z",
+								"acknowledgedTimestamp": null,
+								"correlationId": "972d855c-1516-4cf6-9590-2e34a10ced5b"
+							}
+						],
+						"reversals": [
+							{
+								"adjustmentAllocation": null,
+								"reversalId": "AR2694",
+								"amount": 1000.51,
+								"status": "PENDING_APPROVAL",
+								"submittedBy": {
+									"name": {
+										"forename": null,
+										"surname": null,
+										"combined_name": "Cornell, Terrell Donovan"
+									},
+									"ID": "P3210336",
+									"email_address": "C-TerrellDonovan.Cornell@charter.com"
+								},
+								"approvedBy": null,
+								"reason": "REJECTED_BY_PROCESSOR",
+								"notes": "Reversal",
+								"timestamp": "2025-03-12T21:39:42.826179Z"
+							}
+						]
+					}
+				],
+				"timestamp": "2025-03-04T22:25:22.633998Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "COMPLETE",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O566279",
+					"providerRefTransId": "O566279",
+					"timestamp": "2024-06-17T16:50:05.510670Z",
+					"amount": 1809,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "QA AuM TEST"
+					},
+					"payment": {
+						"spmId": "29320422",
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "QA AuM TEST",
+							"routingNumber": "122199983",
+							"maskedAccountNumber": "1235",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "EnterpriseIVR"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "LNK.8347",
+							"ban": "8347100213038303",
+							"amount": 1809,
+							"billerInstanceId": "8303",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 1809,
+				"refundRequestId": "PE87989",
+				"transactionId": "O566279",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O566279",
+				"allocations": [
+					{
+						"originalAmount": 1809,
+						"scDivId": "LNK.8347",
+						"ban": "8347100213038303",
+						"amount": 1809,
+						"billerInstanceId": "8303",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T21:53:33.196142Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O566280",
+					"providerRefTransId": "O566280",
+					"timestamp": "2024-06-17T16:50:05.717395Z",
+					"amount": 1862,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "QA AuM TEST"
+					},
+					"payment": {
+						"spmId": "29320422",
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "QA AuM TEST",
+							"routingNumber": "122199983",
+							"maskedAccountNumber": "1235",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "EnterpriseIVR"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "LNK.8347",
+							"ban": "8347100213038295",
+							"amount": 1862,
+							"billerInstanceId": "8295",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 1862,
+				"refundRequestId": "PE87987",
+				"transactionId": "O566280",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O566280",
+				"allocations": [
+					{
+						"originalAmount": 1862,
+						"scDivId": "LNK.8347",
+						"ban": "8347100213038295",
+						"amount": 1862,
+						"billerInstanceId": "8295",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T21:53:30.935601Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O566281",
+					"providerRefTransId": "O566281",
+					"timestamp": "2024-06-17T16:50:05.303952Z",
+					"amount": 1966,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "QA AuM TEST"
+					},
+					"payment": {
+						"spmId": "29320422",
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "QA AuM TEST",
+							"routingNumber": "122199983",
+							"maskedAccountNumber": "1235",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "EnterpriseIVR"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "LNK.8347",
+							"ban": "8347100213038261",
+							"amount": 1966,
+							"billerInstanceId": "8261",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 1966,
+				"refundRequestId": "PE87991",
+				"transactionId": "O566281",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O566281",
+				"allocations": [
+					{
+						"originalAmount": 1966,
+						"scDivId": "LNK.8347",
+						"ban": "8347100213038261",
+						"amount": 1966,
+						"billerInstanceId": "8261",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T21:53:35.462532Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O566311",
+					"providerRefTransId": "O566311",
+					"timestamp": "2024-06-17T16:50:04.472930Z",
+					"amount": 2352,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "QA AuM TEST"
+					},
+					"payment": {
+						"spmId": "29320422",
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "QA AuM TEST",
+							"routingNumber": "122199983",
+							"maskedAccountNumber": "1235",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "EnterpriseIVR"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "LNK.8347",
+							"ban": "8347100213038246",
+							"amount": 2352,
+							"billerInstanceId": "8246",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 2352,
+				"refundRequestId": "PE87999",
+				"transactionId": "O566311",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O566311",
+				"allocations": [
+					{
+						"originalAmount": 2352,
+						"scDivId": "LNK.8347",
+						"ban": "8347100213038246",
+						"amount": 2352,
+						"billerInstanceId": "8246",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T21:53:44.468224Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O566307",
+					"providerRefTransId": "O566307",
+					"timestamp": "2024-06-17T16:50:05.096521Z",
+					"amount": 2867,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "QA AuM TEST"
+					},
+					"payment": {
+						"spmId": "29320422",
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "QA AuM TEST",
+							"routingNumber": "122199983",
+							"maskedAccountNumber": "1235",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "EnterpriseIVR"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "LNK.8347",
+							"ban": "8347100213038329",
+							"amount": 2867,
+							"billerInstanceId": "8329",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 2867,
+				"refundRequestId": "PE87993",
+				"transactionId": "O566307",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O566307",
+				"allocations": [
+					{
+						"originalAmount": 2867,
+						"scDivId": "LNK.8347",
+						"ban": "8347100213038329",
+						"amount": 2867,
+						"billerInstanceId": "8329",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T21:53:37.717019Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O566312",
+					"providerRefTransId": "O566312",
+					"timestamp": "2024-06-17T16:50:04.251111Z",
+					"amount": 2949,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "QA AuM TEST"
+					},
+					"payment": {
+						"spmId": "29320422",
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "QA AuM TEST",
+							"routingNumber": "122199983",
+							"maskedAccountNumber": "1235",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "EnterpriseIVR"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "LNK.8347",
+							"ban": "8347100213038238",
+							"amount": 2949,
+							"billerInstanceId": "8238",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 2949,
+				"refundRequestId": "PE88001",
+				"transactionId": "O566312",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O566312",
+				"allocations": [
+					{
+						"originalAmount": 2949,
+						"scDivId": "LNK.8347",
+						"ban": "8347100213038238",
+						"amount": 2949,
+						"billerInstanceId": "8238",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T21:53:46.717459Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O566278",
+					"providerRefTransId": "O566278",
+					"timestamp": "2024-06-17T16:50:04.679373Z",
+					"amount": 2988,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "QA AuM TEST"
+					},
+					"payment": {
+						"spmId": "29320422",
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "QA AuM TEST",
+							"routingNumber": "122199983",
+							"maskedAccountNumber": "1235",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "EnterpriseIVR"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "LNK.8347",
+							"ban": "8347100213038311",
+							"amount": 2988,
+							"billerInstanceId": "8311",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 2988,
+				"refundRequestId": "PE87997",
+				"transactionId": "O566278",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O566278",
+				"allocations": [
+					{
+						"originalAmount": 2988,
+						"scDivId": "LNK.8347",
+						"ban": "8347100213038311",
+						"amount": 2988,
+						"billerInstanceId": "8311",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T21:53:42.219664Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O538412",
+					"providerRefTransId": "O538412",
+					"timestamp": "2024-01-02T07:42:17.644178Z",
+					"amount": 11100.22,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "test"
+					},
+					"payment": {
+						"spmId": null,
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "test",
+							"routingNumber": "041215537",
+							"maskedAccountNumber": "5566",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "Gateway"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "NBC.001",
+							"ban": "132412901",
+							"amount": 11100.22,
+							"billerInstanceId": "2901",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 11100.22,
+				"refundRequestId": "PE91327",
+				"transactionId": "O538412",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O538412",
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "NBC.001",
+						"ban": "132191401",
+						"amount": 0,
+						"billerInstanceId": null,
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					},
+					{
+						"originalAmount": 11100.22,
+						"scDivId": "NBC.001",
+						"ban": "132412901",
+						"amount": 11100.22,
+						"billerInstanceId": "2901",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T22:42:16.498106Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O559210",
+					"providerRefTransId": "O559210",
+					"timestamp": "2024-03-23T08:50:03.435667Z",
+					"amount": 13250,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "Test Chase EFT2"
+					},
+					"payment": {
+						"spmId": "29320440",
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "Test Chase EFT2",
+							"routingNumber": "041215537",
+							"maskedAccountNumber": "4545",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "CCMAPP"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "HWI.8109",
+							"ban": "8109101006413156",
+							"amount": 13250,
+							"billerInstanceId": "3156",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 13250,
+				"refundRequestId": "PE90097",
+				"transactionId": "O559210",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O559210",
+				"allocations": [
+					{
+						"originalAmount": 13250,
+						"scDivId": "HWI.8109",
+						"ban": "8109101006413156",
+						"amount": 13250,
+						"billerInstanceId": "3156",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T22:24:04.461371Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O559123",
+					"providerRefTransId": "O559123",
+					"timestamp": "2024-03-23T08:50:03.327670Z",
+					"amount": 13250,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "Test Chase EFT2"
+					},
+					"payment": {
+						"spmId": "29320436",
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "Test Chase EFT2",
+							"routingNumber": "041215537",
+							"maskedAccountNumber": "4222",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "CCMAPP"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "HWI.8109",
+							"ban": "8109101006413156",
+							"amount": 13250,
+							"billerInstanceId": "3156",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 13250,
+				"refundRequestId": "PE90107",
+				"transactionId": "O559123",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O559123",
+				"allocations": [
+					{
+						"originalAmount": 13250,
+						"scDivId": "HWI.8109",
+						"ban": "8109101006413156",
+						"amount": 13250,
+						"billerInstanceId": "3156",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T22:24:16.728150Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		},
+		{
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": "O569157",
+					"providerRefTransId": "O569157",
+					"timestamp": "2024-09-30T15:50:02.068971Z",
+					"amount": 44000,
+					"accountHolderName": {
+						"forename": "",
+						"surname": "",
+						"combined_name": "test"
+					},
+					"payment": {
+						"spmId": null,
+						"result": null,
+						"paymentMethodIdentifier": "EFT",
+						"paymentMethodInfo": {
+							"accountName": "test",
+							"routingNumber": "041000124",
+							"maskedAccountNumber": "7050",
+							"responseCode": "PASS",
+							"return": null
+						},
+						"paymentDepositType": "DEPOSIT",
+						"channel": "Gateway"
+					},
+					"status": "COMPLETE",
+					"originalStatus": null,
+					"refundable": true,
+					"priorReturn": false,
+					"allocations": [
+						{
+							"originalAmount": null,
+							"scDivId": "CHTR.8286",
+							"ban": "8286101005202001",
+							"amount": 44000,
+							"billerInstanceId": "2001",
+							"subAccountNumber": null,
+							"soloAccountNumber": null,
+							"adjustmentType": null,
+							"billerNotifications": [],
+							"reversals": null
+						}
+					]
+				},
+				"refunds": {},
+				"misappliedPayments": null,
+				"hasArchivedPaymentExceptions": null,
+				"paymentExceptions": {
+					"refunds": null,
+					"chargebacks": null,
+					"returns": null,
+					"misappliedPayments": null,
+					"totalPaymentExceptions": null,
+					"totalNonMisappliedPaymentExceptions": null
+				}
+			},
+			"refund": {
+				"amount": 44000,
+				"refundRequestId": "PE84616",
+				"transactionId": "O569157",
+				"createdBy": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"approver": null,
+				"assignedTo": {
+					"name": {
+						"forename": "Phani Ramakrishna Sravan",
+						"surname": "Kantimahanthi",
+						"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+					},
+					"ID": "P3167161",
+					"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+				},
+				"exceptions": null,
+				"refundAttempts": [],
+				"exceptionId": null,
+				"originalTransId": "O569157",
+				"allocations": [
+					{
+						"originalAmount": 44000,
+						"scDivId": "CHTR.8286",
+						"ban": "8286101005202001",
+						"amount": 44000,
+						"billerInstanceId": "2001",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": "REFUND",
+						"billerNotifications": [],
+						"reversals": []
+					}
+				],
+				"timestamp": "2025-03-04T21:14:20.893866Z",
+				"refundPayment": null,
+				"requestType": "AUTO_INGESTED_FROM_TMS",
+				"refundMethod": "ORIGINAL",
+				"reasonCode": "OVERPAYMENT",
+				"status": "PENDING_APPROVAL",
+				"submittedBy": null,
+				"notes": "****Payment Services –Refund initiated to customer’s bank account – allow 3-5 business days ****",
+				"rejections": [],
+				"originalLine": null,
+				"lineNumber": null,
+				"paymentType": null,
+				"targetBillingAccountNumber": null,
+				"targetDivisionId": null
+			}
+		}
+	],
+	"page": 0,
+	"pageSize": 0,
+	"totalResults": 0,
+	"hasPrevPage": false,
+	"hasNextPage": false,
+	"maxPage": 0
+}

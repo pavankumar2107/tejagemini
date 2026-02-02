@@ -1,0 +1,124 @@
+{
+	"body": [
+		{
+			"refund": {
+				"cpsTransId": 956719,
+				"timestamp": "2020-01-15T23:12:33Z",
+				"amount": 5.00,
+				"allocations" : [
+					{
+						"scDivId": "CHTR.8345",
+						"ban": 123456789012,
+						"amount": 450.00,
+						"billerInstanceId": "TWC-CSG1"
+					},
+					{
+						"scDivId": "CHTR.8345",
+						"ban": 234567890123,
+						"amount": 350.00,
+						"billerInstanceId": "TWC-CSG1"
+					}
+				],
+				"paymentType": "CC",
+				"requestType": "SERVICE_DISRUPTION",
+				"reasonCode": "SLA",
+				"status": "EXCEPTION",
+				"notes": "Refund issued via original payment method.",
+				"assignee": 1234567,
+				"approver": null,
+				"exceptions": [
+					{
+						"refundExceptionId": 1,
+						"refundExceptionCode": "EFT_ACCOUNT_CLOSED",
+						"refundExceptionMessage": "The funds could not be returned because the bank account was not in a depositable state.",
+						"refundExceptionTimestamp": "2020-01-30T16:14:12Z"
+					}
+				],
+				"assignedTo": {
+					"ID": 1,
+					"first_name": "Sebastian",
+					"last_name": "King",
+					"combined_name": "Sebastian King",
+					"email_address": "C-Sebastian.King@charter.com"
+				}
+			},
+			"transaction": {
+				"paymentTransaction": {
+					"cpsTransId": 2123456,
+					"timestamp": "2020-01-19T12:50:57Z",
+					"amount": 1000.00,
+					
+					"payment": {
+						"paymentMethodIdentifier": "EFT",
+						"paymentDepositType": "DEPOSIT",
+						"paymentMethodInfo": {
+							"routingNumber": 111000614,
+							"maskedAccountNumber": "XXXXXX2390",
+							"responseCode": "PASS",
+							"returns": []
+						}
+					},
+	
+					"status": "COMPLETE_ERROR",
+					"allocations": [
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 123456789012,
+							"amount": 550.00,
+							"billerInstanceId": "TWC-CSG1"
+						},
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 234567890123,
+							"amount": 450.00,
+							"billerInstanceId": "TWC-CSG1"
+						}
+					]
+				},
+				"refunds": {
+					"956719": {
+						"cpsTransId": 956719,
+						"timestamp": "2020-01-15T23:12:33Z",
+						"amount": 5.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 123456789012,
+								"amount": 450.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 234567890123,
+								"amount": 350.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "SERVICE_DISRUPTION",
+						"reasonCode": "SLA",
+						"status": "EXCEPTION",
+						"notes": "Refund issued via original payment method.",
+						"assignee": 1234567,
+						"approver": null,
+						"exceptions": [
+							{
+								"refundExceptionId": 1,
+								"refundExceptionCode": "EFT_ACCOUNT_CLOSED",
+								"refundExceptionMessage": "The funds could not be returned because the bank account was not in a depositable state.",
+								"refundExceptionTimestamp": "2020-01-30T16:14:12Z"
+							}
+						],
+						"assignedTo": {
+							"ID": 1,
+							"first_name": "Sebastian",
+							"last_name": "King",
+							"combined_name": "Sebastian King",
+							"email_address": "C-Sebastian.King@charter.com"
+						}
+					}
+				}
+			}
+		}
+	]
+}

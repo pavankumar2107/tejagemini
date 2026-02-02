@@ -1,0 +1,19 @@
+[id^=representment_status_button] {
+    & + div > a:first-child {
+        display: none;
+    }
+
+    > svg {
+        stroke: white;
+        height: 21px;
+        width: 60px;
+    }
+}
+
+[id=mass-adjust-chargebacks-button] {
+    > svg {
+        stroke: white;
+        height: 21px;
+        width: 60px;
+    }
+}

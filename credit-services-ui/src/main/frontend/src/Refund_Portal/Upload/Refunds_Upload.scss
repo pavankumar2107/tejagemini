@@ -1,0 +1,44 @@
+.progress .progress-bar {
+	transition: max-height 0.5s linear 0.5s, color 0.5s linear 0.5s, background-color 0.5s linear 0.9s;
+	max-height: 16px;
+}
+.uploading-progress.complete .progress .progress-bar/*[aria-valuenow="100"]*/ {
+	max-height: 2px;
+	color: transparent;
+	background-color: #19cc19;
+}
+
+h6.returns-upload-section {
+	display: inline-block;
+    position: relative;
+    z-index: 10;
+    top: -20px;
+    background-color: whitesmoke;
+    padding: 0px 10px;
+    margin: 0 auto;
+}
+
+.attachments.refunds {
+	border: 3px solid #5ac2ff;
+    border-radius: 15px;
+	text-align: center;
+	overflow: visible;
+	margin-bottom: 20px;
+	padding: 10px;
+}
+
+.attachments .refund-upload-buttons hr {
+	width: 10px;
+    display: inline-block;
+	vertical-align: middle;
+	border-top-color: rgba(0,0,0,0.5);
+}
+
+.template-button-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 50px;
+	padding-bottom: 40px;
+	padding-top: 0px;
+}

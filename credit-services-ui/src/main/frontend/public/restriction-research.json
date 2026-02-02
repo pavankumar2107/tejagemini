@@ -1,0 +1,1142 @@
+{
+	"body": [
+		{
+			"restrictionId": "8626",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780013797794",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 91816000,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2022-08-31",
+			"endDate": "2023-02-28",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2022-08-31T15:53:48.580Z",
+					"action": "CREATED",
+					"note": null,
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Palle, Jayasree"
+						},
+						"ID": "P2978133",
+						"email_address": "Jayasree.Palle@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-05-15T14:00:01.696800Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "8628",
+			"customerIdentity": {
+				"billingAccountNumber": "8347100018424567",
+				"spectrumCoreDivisionId": "LNK.8347",
+				"soloAccountNumber": 109989997,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2022-08-31",
+			"endDate": "2023-02-28",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2022-08-31T15:54:05.245Z",
+					"action": "CREATED",
+					"note": null,
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Palle, Jayasree"
+						},
+						"ID": "P2978133",
+						"email_address": "Jayasree.Palle@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-05-15T14:00:01.959669Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "8630",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780013797786",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 91816570,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2022-08-31",
+			"endDate": "2023-02-28",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2022-08-31T15:54:17.759Z",
+					"action": "CREATED",
+					"note": null,
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Palle, Jayasree"
+						},
+						"ID": "P2978133",
+						"email_address": "Jayasree.Palle@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-05-15T14:00:00.767202Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "8632",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780013797786",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 91816570,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2022-08-31",
+			"endDate": "2023-02-28",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2022-08-31T15:54:22.646Z",
+					"action": "CREATED",
+					"note": null,
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Palle, Jayasree"
+						},
+						"ID": "P2978133",
+						"email_address": "Jayasree.Palle@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-05-15T14:00:01.245125Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "8674",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780910253669",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 101323950,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-02-16",
+			"endDate": "2023-08-16",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2023-02-16T19:54:11.436Z",
+					"action": "CREATED",
+					"note": "helo",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Bathini, Prem Sagar"
+						},
+						"ID": "P2815302",
+						"email_address": "PremSagar.Bathini@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-09-11T21:30:02.646059Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "8634",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780013747401",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 88822026,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "CHARGEBACK_THIRD_IN_6_MONTHS",
+			"startDate": "2022-09-22",
+			"endDate": "2022-09-22",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2022-09-22T19:03:26.509Z",
+					"action": "CREATED",
+					"note": "chargeback",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Stroer, Douglas M"
+						},
+						"ID": "P2970015",
+						"email_address": "Douglas.Stroer@charter.com"
+					}
+				},
+				{
+					"timestamp": "2022-09-23T04:00:00.680Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "8714",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780121626422",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 120791806,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "AUTOMATED_SUSPECTED_FRAUD",
+			"startDate": "2023-05-15",
+			"endDate": "2023-05-15",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2023-05-15T13:51:15.108546Z",
+					"action": "CREATED",
+					"note": "Testing",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Garg, Sunchit"
+						},
+						"ID": "P2777297",
+						"email_address": "Sunchit.Garg@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-05-15T13:59:15.909333Z",
+					"action": "UPDATED",
+					"note": "End Date updated from 2023-11-15 to 2023-05-15. Supplied Note: Restriction Removed - Long Standing Customer/ Customer has prior good payment history",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Garg, Sunchit"
+						},
+						"ID": "P2777297",
+						"email_address": "Sunchit.Garg@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-05-15T14:00:07.152434Z",
+					"action": "UPDATED",
+					"note": "Removed",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Garg, Sunchit"
+						},
+						"ID": "P2777297",
+						"email_address": "Sunchit.Garg@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "8794",
+			"customerIdentity": {
+				"billingAccountNumber": "8351100023252402",
+				"spectrumCoreDivisionId": "CHTR.8351",
+				"soloAccountNumber": 60408,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-09-21",
+			"endDate": "2024-07-25",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2023-09-21T15:50:03.725423Z",
+					"action": "CREATED",
+					"note": null,
+					"user": null
+				},
+				{
+					"timestamp": "2023-11-14T20:33:23.309542Z",
+					"action": "UPDATED",
+					"note": "End Date updated from 2024-03-19 to 2024-03-14. Supplied Note: Restriction Removed - Long Standing Customer/ Customer has prior good payment history",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-11-14T20:34:13.480064Z",
+					"action": "UPDATED",
+					"note": "Restriction Removal Date Reduced to mm/dd/yy",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-11-14T20:38:03.177309Z",
+					"action": "UPDATED",
+					"note": "End Date updated from 2024-03-14 to 2024-04-25. Supplied Note: Restriction Removal Date Extended to 04/25/24",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-11-14T20:38:36.037439Z",
+					"action": "UPDATED",
+					"note": "Restriction Removal Date Reduced to mm/dd/yy",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-11-14T20:38:56.257213Z",
+					"action": "UPDATED",
+					"note": "End Date updated from 2024-04-25 to 2024-07-25. Supplied Note: Restriction Removal Date Reduced to 07/25/24",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "8874",
+			"customerIdentity": {
+				"billingAccountNumber": "8348100014131967",
+				"spectrumCoreDivisionId": "TWS.8348",
+				"soloAccountNumber": 102717155,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-09-27",
+			"endDate": "2024-03-27",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2023-09-27T16:07:53.911698Z",
+					"action": "CREATED",
+					"note": "Test",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Garg, Sunchit"
+						},
+						"ID": "P2777297",
+						"email_address": "Sunchit.Garg@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "8994",
+			"customerIdentity": {
+				"billingAccountNumber": "8313100011610097",
+				"spectrumCoreDivisionId": "CHTR.8313",
+				"soloAccountNumber": 102665751,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "CHARGEBACK_THIRD_IN_6_MONTHS",
+			"startDate": "2023-11-01",
+			"endDate": "2024-04-29",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2023-11-01T22:00:31.940132Z",
+					"action": "CREATED",
+					"note": "3 CHARGEBACKS IN 6 MONTHS. CC RESTRICTION PLACED ON ACCOUNT UNTIL 04/29/2024 - NO CREDIT CARD PYMT - DO NOT REMOVE RESTRICTION",
+					"user": {
+						"name": null,
+						"ID": "CC_CHARGEBACKS",
+						"email_address": null
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9074",
+			"customerIdentity": {
+				"billingAccountNumber": "8245116440133173",
+				"spectrumCoreDivisionId": "CHTR.8245",
+				"soloAccountNumber": 103415397,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-12-19",
+			"endDate": "2024-06-19",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2023-12-19T18:57:22.667752Z",
+					"action": "CREATED",
+					"note": "test memo",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9154",
+			"customerIdentity": {
+				"billingAccountNumber": "8347100010736158",
+				"spectrumCoreDivisionId": "LNK.8347",
+				"soloAccountNumber": 20304107,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2024-02-07",
+			"endDate": "2024-08-05",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2024-02-07T14:53:03.118302Z",
+					"action": "CREATED",
+					"note": null,
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "9156",
+			"customerIdentity": {
+				"billingAccountNumber": "8347100014775970",
+				"spectrumCoreDivisionId": "LNK.8347",
+				"soloAccountNumber": 20241867,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_THIRD_IN_6_MONTHS",
+			"startDate": "2024-02-07",
+			"endDate": "2024-08-05",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2024-02-07T14:53:03.925502Z",
+					"action": "CREATED",
+					"note": null,
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "8876",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780110575150",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 90593594,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "CHARGEBACK_THIRD_IN_6_MONTHS",
+			"startDate": "2023-09-28",
+			"endDate": "2024-03-26",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2023-09-28T19:55:59.868583Z",
+					"action": "CREATED",
+					"note": "3 CHARGEBACKS IN 6 MONTHS. CC RESTRICTION PLACED ON ACCOUNT UNTIL 03/26/2024 - NO CREDIT CARD PYMT - DO NOT REMOVE RESTRICTION",
+					"user": {
+						"name": null,
+						"ID": "CC_CHARGEBACKS",
+						"email_address": null
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "8954",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780910253669",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 101323950,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-11-01",
+			"endDate": "2024-04-29",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2023-11-01T19:35:44.982524Z",
+					"action": "CREATED",
+					"note": "PIA PAYMENT RETURNED. EFT RESTRICTION PLACED ON ACCOUNT UNTIL 04/29/2024 - NO EFT PYMT - DO NOT REMOVE RESTRICTION",
+					"user": {
+						"name": null,
+						"ID": "EFT_RETURNS",
+						"email_address": null
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9198",
+			"customerIdentity": {
+				"billingAccountNumber": "8347100015459699",
+				"spectrumCoreDivisionId": "LNK.8347",
+				"soloAccountNumber": 86338300,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2024-02-13",
+			"endDate": "2024-08-13",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2024-02-13T16:34:12.219833Z",
+					"action": "CREATED",
+					"note": "test",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Garg, Sunchit"
+						},
+						"ID": "P2777297",
+						"email_address": "Sunchit.Garg@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "8754",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780018655047",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 102146909,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_SECOND_IN_6_MONTHS",
+			"startDate": "2023-08-14",
+			"endDate": "2024-02-14",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2023-08-14T16:45:07.826238Z",
+					"action": "CREATED",
+					"note": "test",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "King, Sebastian"
+						},
+						"ID": "P2927174",
+						"email_address": "C-Sebastian.King@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "8834",
+			"customerIdentity": {
+				"billingAccountNumber": "8750160010129903",
+				"spectrumCoreDivisionId": "CHTR.8750",
+				"soloAccountNumber": 102473261,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_THIRD_IN_6_MONTHS",
+			"startDate": "2023-09-26",
+			"endDate": "2023-09-26",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2023-09-27T04:00:00.818145Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				},
+				{
+					"timestamp": "2023-09-26T18:12:25.384760Z",
+					"action": "UPDATED",
+					"note": "Adding an additional note",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-09-26T18:13:31.316145Z",
+					"action": "UPDATED",
+					"note": "test",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-09-26T18:14:02.390759Z",
+					"action": "UPDATED",
+					"note": "another note",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-09-26T18:16:30.861708Z",
+					"action": "UPDATED",
+					"note": "End Date updated from 2024-03-26 to 2023-09-27. Supplied Note: Restriction Removed - Long Standing Customer/ Customer has prior good payment history",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-09-26T18:17:57.291304Z",
+					"action": "UPDATED",
+					"note": "End Date updated from 2023-09-27 to 2023-09-26. Supplied Note: Restriction Removed - Long Standing Customer/ Customer has prior good payment history",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-09-26T18:10:33.875865Z",
+					"action": "CREATED",
+					"note": "Some reason why they were restricted",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "8914",
+			"customerIdentity": {
+				"billingAccountNumber": "1300030364",
+				"spectrumCoreDivisionId": "MSP.001",
+				"soloAccountNumber": 97793753,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "CHARGEBACK_THIRD_IN_6_MONTHS",
+			"startDate": "2023-09-28",
+			"endDate": "2024-03-26",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2023-09-28T13:42:45.563809Z",
+					"action": "CREATED",
+					"note": "3 CHARGEBACKS IN 6 MONTHS. CC RESTRICTION PLACED ON ACCOUNT UNTIL 03/26/2024 - NO CREDIT CARD PYMT - DO NOT REMOVE RESTRICTION",
+					"user": {
+						"name": null,
+						"ID": "CC_CHARGEBACKS",
+						"email_address": null
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9042",
+			"customerIdentity": {
+				"billingAccountNumber": "143127705",
+				"spectrumCoreDivisionId": "NER.202",
+				"soloAccountNumber": 31326958,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-10-01",
+			"endDate": "2024-06-01",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2023-12-01T16:43:41.101330Z",
+					"action": "CREATED",
+					"note": "Testing EFT & Card Restriction",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Lingavaram, Shreya"
+						},
+						"ID": "P3209283",
+						"email_address": "C-Shreya.Lingavaram@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9044",
+			"customerIdentity": {
+				"billingAccountNumber": "143127705",
+				"spectrumCoreDivisionId": "NER.202",
+				"soloAccountNumber": 31326958,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-10-01",
+			"endDate": "2024-06-01",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2023-12-01T16:44:05.367123Z",
+					"action": "CREATED",
+					"note": "Testing EFT & Card Restriction",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Lingavaram, Shreya"
+						},
+						"ID": "P3209283",
+						"email_address": "C-Shreya.Lingavaram@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9194",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780018431118",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 102016385,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2024-02-13",
+			"endDate": "2024-08-13",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2024-02-13T15:55:01.544425Z",
+					"action": "CREATED",
+					"note": "test",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Mathew, Elezabeth"
+						},
+						"ID": "P3026467",
+						"email_address": "Elezabeth.Mathew@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9196",
+			"customerIdentity": {
+				"billingAccountNumber": "1300030364",
+				"spectrumCoreDivisionId": "MSP.001",
+				"soloAccountNumber": 97793753,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2024-02-13",
+			"endDate": "2024-08-13",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2024-02-13T15:55:49.820119Z",
+					"action": "CREATED",
+					"note": "test",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Mathew, Elezabeth"
+						},
+						"ID": "P3026467",
+						"email_address": "Elezabeth.Mathew@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9234",
+			"customerIdentity": {
+				"billingAccountNumber": "8347100015459699",
+				"spectrumCoreDivisionId": "LNK.8347",
+				"soloAccountNumber": 86338300,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2024-02-13",
+			"endDate": "2024-08-13",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2024-02-13T16:31:57.703503Z",
+					"action": "CREATED",
+					"note": "test",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Garg, Sunchit"
+						},
+						"ID": "P2777297",
+						"email_address": "Sunchit.Garg@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9034",
+			"customerIdentity": {
+				"billingAccountNumber": "216691201",
+				"spectrumCoreDivisionId": "BHN.003",
+				"soloAccountNumber": 16641848,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-08-29",
+			"endDate": "2023-11-29",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2023-11-30T05:00:00.837793Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				},
+				{
+					"timestamp": "2023-11-29T21:20:03.647610Z",
+					"action": "CREATED",
+					"note": "Testing",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Lingavaram, Shreya"
+						},
+						"ID": "P3209283",
+						"email_address": "C-Shreya.Lingavaram@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-11-30T05:00:00.828561Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "9036",
+			"customerIdentity": {
+				"billingAccountNumber": "216691201",
+				"spectrumCoreDivisionId": "BHN.003",
+				"soloAccountNumber": 16641848,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-08-29",
+			"endDate": "2023-11-29",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2023-11-29T21:21:07.253208Z",
+					"action": "CREATED",
+					"note": "Testing EFT and CC restriction",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Lingavaram, Shreya"
+						},
+						"ID": "P3209283",
+						"email_address": "C-Shreya.Lingavaram@charter.com"
+					}
+				},
+				{
+					"timestamp": "2023-11-30T05:00:01.627923Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				},
+				{
+					"timestamp": "2023-11-30T05:00:01.559557Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "9038",
+			"customerIdentity": {
+				"billingAccountNumber": "146853402",
+				"spectrumCoreDivisionId": "NER.202",
+				"soloAccountNumber": 31329714,
+				"identity": null
+			},
+			"type": "CC",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-08-29",
+			"endDate": "2023-11-27",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2023-11-29T21:30:04.199766Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				},
+				{
+					"timestamp": "2023-11-29T21:30:03.981065Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				},
+				{
+					"timestamp": "2023-11-29T21:24:47.802947Z",
+					"action": "CREATED",
+					"note": "Testing EFT and CC restriction",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Lingavaram, Shreya"
+						},
+						"ID": "P3209283",
+						"email_address": "C-Shreya.Lingavaram@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9040",
+			"customerIdentity": {
+				"billingAccountNumber": "146853402",
+				"spectrumCoreDivisionId": "NER.202",
+				"soloAccountNumber": 31329714,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2023-08-29",
+			"endDate": "2023-11-27",
+			"active": false,
+			"events": [
+				{
+					"timestamp": "2023-11-29T21:30:04.875688Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				},
+				{
+					"timestamp": "2023-11-29T21:30:04.733790Z",
+					"action": "EXPIRED",
+					"note": "Restriction end date has passed and is now expired.",
+					"user": null
+				},
+				{
+					"timestamp": "2023-11-29T21:24:52.244695Z",
+					"action": "CREATED",
+					"note": "Testing EFT and CC restriction",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Lingavaram, Shreya"
+						},
+						"ID": "P3209283",
+						"email_address": "C-Shreya.Lingavaram@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9114",
+			"customerIdentity": {
+				"billingAccountNumber": "8345780110575150",
+				"spectrumCoreDivisionId": "CHTR.8345",
+				"soloAccountNumber": 90593594,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2024-01-16",
+			"endDate": "2024-07-16",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2024-01-16T16:32:11.060730Z",
+					"action": "CREATED",
+					"note": "Memo test",
+					"user": {
+						"name": {
+							"forename": null,
+							"surname": null,
+							"combined_name": "Papulis, George"
+						},
+						"ID": "P3209493",
+						"email_address": "C-George.Papulis@charter.com"
+					}
+				}
+			]
+		},
+		{
+			"restrictionId": "9158",
+			"customerIdentity": {
+				"billingAccountNumber": "8347100015087763",
+				"spectrumCoreDivisionId": "LNK.8347",
+				"soloAccountNumber": 35777967,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_FIRST",
+			"startDate": "2024-02-07",
+			"endDate": "2024-08-05",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2024-02-07T16:40:07.998639Z",
+					"action": "CREATED",
+					"note": null,
+					"user": null
+				}
+			]
+		},
+		{
+			"restrictionId": "9160",
+			"customerIdentity": {
+				"billingAccountNumber": "8347100016141643",
+				"spectrumCoreDivisionId": "LNK.8347",
+				"soloAccountNumber": 89848821,
+				"identity": null
+			},
+			"type": "EFT",
+			"reason": "RETURN_REJECT_THIRD_IN_6_MONTHS",
+			"startDate": "2024-02-07",
+			"endDate": "2024-08-05",
+			"active": true,
+			"events": [
+				{
+					"timestamp": "2024-02-07T16:40:10.577126Z",
+					"action": "CREATED",
+					"note": null,
+					"user": null
+				}
+			]
+		}
+	],
+	"page": 1,
+	"pageSize": 50,
+	"totalResults": 31,
+	"hasPrevPage": false,
+	"hasNextPage": false,
+	"maxPage": 1
+}

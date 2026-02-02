@@ -1,0 +1,67 @@
+.seq-reason-inq {
+	.badge:last-of-type {
+		margin-top: 2px;
+	}
+}
+
+.chargeback-allocation-modal {
+
+	.error-messages {
+		color: #bf1515;
+		overflow: hidden;
+		display: block;
+	}
+	.error-messages > small {
+		transition: font-size 0.5s linear;
+		font-size: 0em;
+	}
+	.error-messages > small.error-message {
+		font-size: 0.8em;
+	}
+}
+
+span.chargeback-won {
+	background-color: #20b261;
+}
+
+span.chargeback-lost {
+	background-color: #be3030;
+}
+
+.chargeback-allocations-info-container {
+	border: 1px solid silver;
+    border-radius: 5px;
+    background-color: #d2f7ff;
+    border-bottom-left-radius: 0px;
+	border-bottom-right-radius: 0px;
+	
+	svg {
+		font-size: 16pt;
+	}
+}
+.chargeback-allocations-title-container {
+	display: block;
+    border: 1px solid silver;
+	border-radius: 5px;
+	border-top: 0px;
+    border-top-left-radius: 0px;
+	border-top-right-radius: 0px;
+}
+.chargeback-transaction-allocated-amount {
+	font-size: 14pt;
+	font-weight: 800;
+	margin-right: 10px;
+
+	background-color: whitesmoke;
+    border: 1px solid #cacaca;
+    padding: 9px;
+	border-radius: 5px;
+	
+	span:first-child {
+		font-weight: 400;
+	}
+}
+.chargeback-allocated-amount {
+	display: inline-block;
+	width: 100px;
+}

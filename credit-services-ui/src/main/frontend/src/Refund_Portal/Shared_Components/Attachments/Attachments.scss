@@ -1,0 +1,190 @@
+.attachments {
+	overflow: hidden;
+	position: relative;
+	outline: none;
+}
+.attachments .drag-active-overlay {
+	display: none;
+}
+.attachments .drag-active-overlay > span {
+	font-size: 1.2rem;
+	font-weight: 400;
+}
+.attachments.drag-active .drag-active-overlay {
+	display: block;
+	position: absolute;
+	background-color: rgba(243, 243, 243, 0.9);
+    border: 2px dashed #8a8a8a;
+	width: 100%;
+	height: 100%;
+	z-index: 1;
+	text-align: center;
+	padding: 50px;
+}
+.attachments .add-attachment {
+	display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+	justify-content: center;
+	max-width: 450px;
+	margin: 0 auto;
+}
+.attachments .add-attachment:first-child,
+.attachments .add-attachment:last-child {
+	flex: 4;
+}
+.attachments .add-attachment > span {
+	text-align: center;
+	flex: 1;
+	font-size: 90%;
+}
+.attachments .add-attachment hr {
+	width: 10px;
+    display: inline-block;
+    vertical-align: middle;
+}
+.attachments button.not-a-button,
+.attachments button.not-a-button:hover,
+.attachments button.not-a-button:active,
+.attachments button.not-a-button:focus {
+	color: #212529;
+    background-color: #e2e6ea;
+	border-color: #dae0e5;
+	cursor: default;
+	box-shadow: none !important;
+}
+
+.attachments .upload-in-progress {
+	margin: 20px 0px;
+}
+.attachments .upload-in-progress .upload-file-progress .upload-file-progress-description > div {
+	display: inline-block;
+}
+.attachments .upload-in-progress .upload-file-progress .upload-file-progress-description > span {
+	float: right;
+}
+.attachments .upload-in-progress .upload-file-progress {
+	transition: max-height 1s ease-in-out 1s;
+	max-height: 100px;
+	overflow: hidden;
+}
+.attachments .upload-in-progress .upload-file-progress.completed {
+	max-height: 0px;
+}
+.attachments .attachment-listing {
+	border: 1px solid #d8d8d8;
+	padding: 10px;
+	margin-top: 5px;
+	box-shadow: inset 0 0 1px;
+}
+.attachments .attachment-listing .split {
+	display: inline-block;	
+	vertical-align: top;
+}
+.attachments .attachment-listing .split.split-right {
+	width: 40%;
+	text-align: right;
+}
+.attachments .attachment-listing .split.split-left {
+	width: 60%;
+}
+.uploaded-info {
+	display: inline-block;
+}
+.uploaded-by {
+	text-align: left;
+	margin-right: 25px;
+}
+.uploaded-date {
+	text-align: right;
+}
+/*
+.attachments .attachment-listing .uploaded-by > div:last-child,
+.attachments .attachment-listing .uploaded-date > div:last-child {
+	margin-top: 2px;
+}
+.attachments .attachment-listing .uploaded-by small,
+.attachments .attachment-listing .uploaded-date small {
+	border: 1px solid #212529;
+	border-radius: 5px;
+	padding: 3px;
+}
+.attachments .attachment-listing .uploaded-date {
+	margin-top: 5px;
+}
+*/
+.attachments .comment-actions {
+	font-weight: 100;
+    font-size: 12px;
+    color: #007bff;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid #007bff;
+    margin: 0 auto;
+    //display: inline-block;
+    padding: 2px 5px;
+	margin-right: 5px;
+	margin: 1px 5px 0px 1px;
+	vertical-align: middle;
+	background: none;
+
+	float: left;
+	outline: none;
+}
+
+.attachments .comment-actions:active {
+	margin: 1px 4px 0px 1px;
+}
+
+.attachments .comment-actions.add {
+    display: inline-block;
+	float: none;
+}
+
+.attachments .comments {
+	display: block;
+}
+
+.attachments .comment-actions .comments-expand {
+	max-width: 0px;
+	overflow: hidden;
+	display: inline-block;
+	vertical-align: middle;
+	transition: max-width 0.5s ease-in-out;
+}
+
+.attachments .comment-actions.add-stroke-edit.editing {
+	display: none;
+}
+.attachments .comment-actions.save.editing, .attachments .comment-actions.cancel.editing {
+	display: block;
+}
+.attachments .comment-actions.save, .attachments .comment-actions.cancel {
+	display: none;
+}
+
+.attachments .comment-actions.save .comments-expand, .attachments .comment-actions.cancel .comments-expand {
+	max-width: inherit;
+}
+
+.attachments .comment-actions:hover .comments-expand {
+	max-width: 82px;
+}
+
+.attachments .edit-comments {
+	overflow: auto;
+    resize: vertical;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #cccccc;
+    box-shadow: inset 0px 0px 2px #c1c1c1;
+    padding: 6px;
+}
+
+.processing-progress .progress-bar {
+    background-color: lightslategray !important;
+}
+
+.attachment-progress-failed .progress-bar {
+    background-color: red !important;
+}

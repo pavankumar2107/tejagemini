@@ -1,0 +1,71 @@
+node('ncw') {
+    def server = Artifactory.server "Prod Artifactory"
+    def rtMaven = Artifactory.newMavenBuild()
+    def buildInfo
+
+    try {
+        stage('Initialize') {
+            checkout scm
+
+            // Set JDK to Java 17
+            withFolderProperties {
+                jdk = tool name: "${env.JDK_JAVA_17}"
+                env.JAVA_HOME = "${jdk}"
+            }
+
+            withEnv(["JAVA_HOME=${jdk}", "PATH+MAVEN=${tool 'Maven 3.3.9'}/bin:${env.JAVA_HOME}/bin"]) {
+                pomArtifactId = sh script: 'mvn help:evaluate -Dexpression=project.artifactId -q -DforceStdout', returnStdout: true
+                pomVersion = sh script: 'mvn help:evaluate -Dexpression=project.version -q -DforceStdout', returnStdout: true
+            }
+
+            rtMaven.tool = "Maven 3.3.9"
+            rtMaven.resolver releaseRepo:'libs-release', snapshotRepo:'libs-snapshot', server: server
+        }
+        stage('Build') {
+            buildInfo = rtMaven.run pom: 'pom.xml', goals: '-DskipTests -DskipITs -U clean package', buildInfo: buildInfo
+        }
+        stage('Test') {
+            rtMaven.run pom: 'pom.xml', goals: '-DskipTests=false -DskipITs test'
+        }
+/*
+            stage('Verify') {
+                rtMaven.run pom: 'pom.xml', goals: '-DskipTests -DskipITs=false verify'
+            }
+*/
+        if (env.BRANCH_NAME == 'develop' || env.BRANCH_NAME.startsWith('release/')) {
+            stage('Publish') {
+                echo 'deploying artifacts and buildinfo to artifactory'
+                rtMaven.deployer releaseRepo:'libs-eps-spectrumpay-local-release', snapshotRepo:'libs-eps-spectrumpay-local-snapshot', server: server
+                rtMaven.run pom: 'pom.xml', goals: '-DskipTests -DskipITs install', buildInfo: buildInfo
+                server.publishBuildInfo buildInfo
+            }
+        }
+    } catch (err) {
+        echo "Caught: ${err}"
+        currentBuild.result = 'UNSTABLE'
+        throw err;
+    } finally {
+        echo "currentBuild.currentResult: $currentBuild.currentResult"
+        def currentBuildResult = currentBuild.currentResult
+        def previousBuildResult = currentBuild.getPreviousBuild()?.result ?: 'SUCCESS'
+        if (previousBuildResult == 'SUCCESS' && currentBuildResult != 'SUCCESS' 
+                && currentBuild.resultIsWorseOrEqualTo(previousBuildResult)) {
+            // BROKED
+            emailext(
+                subject: "JENKINS BUILD ${currentBuild.result}: ${currentBuild.fullDisplayName}",
+                body: "See ${env.BUILD_URL}",
+                attachLog: true,
+                compressLog: true,
+                recipientProviders: [[$class: 'RequesterRecipientProvider'], [$class: 'CulpritsRecipientProvider']]
+            )
+        } else if (previousBuildResult == 'FAILURE' && currentBuildResult != 'FAILURE' 
+                && currentBuild.resultIsBetterOrEqualTo(previousBuildResult)) {
+            // FIXED
+            emailext(
+                subject: "JENKINS BUILD FIXED: ${currentBuild.fullDisplayName}",
+                body: "See ${env.BUILD_URL}",
+                recipientProviders: [[$class: 'RequesterRecipientProvider'], [$class: 'CulpritsRecipientProvider']]
+            )
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+  "returnId": null,
+  "returnStatus": "NOT_RECOVERED",
+  "returnType": "Permanent failure to collect, doesn't try to re-collect",
+  "originalDepositTransactionId": "O223990",
+  "reasonCode": "R02",
+  "returnAmountDue": 10000,
+  "feeAmountDue": 25,
+  "returnAmountCollected": 0,
+  "feeAmountCollected": 0,
+  "sequenceNumber": 0,
+  "transactionDivisionId": "CHTR.8345",
+  "customerName": null,
+  "fundingLocation": null,
+  "providerRefId": null,
+  "approved": false,
+  "approvedBy": null,
+  "exception": true,
+  "notes": null,
+  "forteReturnDate": null,
+  "ecpReturnDate": null,
+  "originalTransactionDate": "2023-02-06",
+  "returnEvents": [
+    {
+      "returnSource": null,
+      "returnReason": "R02",
+      "returnStatus": "NOT_RECOVERED",
+      "returnFileName": null,
+      "feeAmountCollected": 0,
+      "returnAmountCollected": 0
+    },
+    {
+      "returnSource": null,
+      "returnReason": "R02",
+      "returnStatus": "COMPLETE",
+      "returnFileName": null,
+      "feeAmountCollected": 0,
+      "returnAmountCollected": 0
+    }
+  ]
+}

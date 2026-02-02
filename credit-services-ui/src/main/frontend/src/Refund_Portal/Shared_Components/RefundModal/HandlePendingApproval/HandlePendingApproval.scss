@@ -1,0 +1,38 @@
+.handle-approval .refund-handler {
+	padding: 20px;
+	border: 1px solid #dddddd;
+	border-radius: 5px;
+	background-color: #ebfaff;
+}
+
+.handle-approval input[type="radio"][value="1"]:checked + label > div:first-child {
+	background-color: #8eff8e;
+}
+
+.handle-approval input[type="radio"][value="2"]:checked + label > div:first-child {
+	background-color: #ff8e8e;
+}
+
+.refund-approval .refund-handler .option {
+	border: 1px solid #a8a8a8;
+}
+
+.refund-approval .refund-handler {
+	.split {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-between;
+		width: 100%;
+		position: relative;
+	}
+	.split > * {
+		display: inline-block;
+		vertical-align: middle;
+	}
+	.split-left {
+		background-color: #f5f5f5;
+		border-radius: 5px;
+		border: 1px solid #a8a8a8;
+		padding: 5px;
+	}
+}

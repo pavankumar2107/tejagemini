@@ -1,0 +1,156 @@
+{
+	"body": {
+		"transactions": [
+			{
+				"paymentTransaction": {
+					"cpsTransId": 2123478,
+					"timestamp": "2020-02-13T14:12:15Z",
+					"amount": 3000.00,
+					"accountHolderName": {
+						"forename": "Will",
+						"surname": "Hurst",
+						"combined_name": "Will Hurst"
+					},
+					
+					"payment": {
+						"paymentMethodIdentifier": "EFT",
+						"paymentDepositType": "CONDITIONAL_DEPOSIT",
+						"paymentMethodInfo": {
+							"accountName": "William Hurst",
+							"routingNumber": 111000614,
+							"maskedAccountNumber": "XXXXXX8881",
+							"responseCode": "PASS",
+							"returns": [
+	
+							]
+						}
+					},
+	
+					"status": "REFUND_IN_PROGRESS",
+					"refundable": true,
+					"allocations": [
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 123456789012,
+							"amount": 1000.00,
+							"billerInstanceId": "TWC-CSG1"
+						},
+						{
+							"scDivId": "CHTR.8345",
+							"ban": 234567890123,
+							"amount": 2000.00,
+							"billerInstanceId": "TWC-CSG1"
+						}
+					]
+				},
+				"refunds": {
+					"976789": {
+						"cpsTransId": 976789,
+						"timestamp": "2020-02-21T18:10:05Z",
+						"amount": 1001.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 123456789012,
+								"amount": 501.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.8345",
+								"ban": 234567890123,
+								"amount": 500.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "CUSTOMER_SATISFACTION",
+						"reasonCode": "DISCRETIONARY",
+						"status": "PENDING_APPROVAL",
+						"notes": "These are some more test notes.",
+						"approver": null
+					}
+				}
+			},
+			{
+				"paymentTransaction": {
+					"cpsTransId": 2123477,
+					"timestamp": "2020-02-12T16:10:57Z",
+					"amount": 30.00,
+					"accountHolderName": {
+						"forename": "David",
+						"surname": "Kernahan",
+						"combined_name": "David Kernahan"
+					},
+					
+					"payment": {
+						"paymentMethodIdentifier": "EFT",
+						"paymentDepositType": "DEPOSIT",
+						"paymentMethodInfo": {
+							"accountName": "David Kernahan",
+							"routingNumber": 111000614,
+							"maskedAccountNumber": "XXXXXX2390",
+							"responseCode": "PASS",
+							"returns": []
+						}
+					},
+	
+					"status": "PARTIALLY_REFUNDED",
+					"refundable": true,
+					"allocations": [
+						{
+							"scDivId": "CHTR.9999",
+							"ban": 123456789999,
+							"amount": 15.00,
+							"billerInstanceId": "TWC-CSG1"
+						},
+						{
+							"scDivId": "CHTR.9999",
+							"ban": 234567891111,
+							"amount": 15.00,
+							"billerInstanceId": "TWC-CSG1"
+						}
+					]
+				},
+				"refunds": {
+					"976790": {
+						"cpsTransId": 976790,
+						"timestamp": "2020-02-21T18:12:05Z",
+						"amount": 5.00,
+						"allocations" : [
+							{
+								"scDivId": "CHTR.9999",
+								"ban": 123456789999,
+								"amount": 5.00,
+								"billerInstanceId": "TWC-CSG1"
+							},
+							{
+								"scDivId": "CHTR.9999",
+								"ban": 234567891111,
+								"amount": 0.00,
+								"billerInstanceId": "TWC-CSG1"
+							}
+						],
+						"paymentType": "CC",
+						"requestType": "CUSTOMER_SATISFACTION",
+						"reasonCode": "DISCRETIONARY",
+						"status": "EXCEPTION",
+						"notes": "These are some test notes.",
+						"approver": null,
+						"exceptions": [
+							{
+								"refundExceptionId": 1,
+								"refundExceptionCode": "EFT_ACCOUNT_CLOSED",
+								"refundExceptionMessage": "The funds could not be returned because the bank account was not in a depositable state.",
+								"refundExceptionTimestamp": "2020-01-30T16:14:12Z"
+							}
+						]
+					}
+				}
+			}
+		],
+		"refundIds": [
+			976789,
+			976790
+		]
+	}
+}

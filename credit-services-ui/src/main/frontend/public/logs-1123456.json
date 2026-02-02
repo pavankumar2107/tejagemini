@@ -1,0 +1,46 @@
+{
+	"body": [
+		{
+			"id": 11234561,
+			"action_user_id": 0,
+			"action_user_combined_name": "Sebastian King",
+			"notes": "Refund request created with ID #456789 for $5 on payment transaction #1123456.\n$3 refunded on acct #CHTR.9456-234567890123-TWC-CSG1\n$2 refunded on acct #CHTR.8345-123456789012-TWC-CSG1.",
+			"timestamp": "2020-01-20T12:15:05Z"
+		},
+		{
+			"id": 11234562,
+			"action_user_id": 0,
+			"action_user_combined_name": "Sebastian King",
+			"notes": "Refund request #456789 completed successfully.\nNotes: Refund sent via check, issued due to price complaint.",
+			"timestamp": "2020-01-20T12:15:17Z"
+		},
+		{
+			"id": 11234563,
+			"action_user_id": 0,
+			"action_user_combined_name": "Sebastian King",
+			"notes": "Refund request created with ID #345678 for $5 on payment transaction #1123456.\n$3 refunded on acct #CHTR.9456-234567890123-TWC-CSG1\n$2 refunded on acct #CHTR.8345-123456789012-TWC-CSG1.",
+			"timestamp": "2020-01-21T17:08:05Z"
+		},
+		{
+			"id": 11234564,
+			"action_user_id": 0,
+			"action_user_combined_name": "Sebastian King",
+			"notes": "Refund request #345678 completed successfully.\nNotes: Refund sent via check, issued due to price complaint.",
+			"timestamp": "2020-01-21T17:08:17Z"
+		},
+		{
+			"id": 11234565,
+			"action_user_id": 0,
+			"action_user_combined_name": "Sebastian King",
+			"notes": "Refund request created with ID #234211 for $5 on payment transaction #1123456.\n$3 refunded on acct #CHTR.9456-234567890123-TWC-CSG1\n$2 refunded on acct #CHTR.8345-123456789012-TWC-CSG1",
+			"timestamp": "2020-01-21T18:10:05Z"
+		},
+		{
+			"id": 11234566,
+			"action_user_id": 0,
+			"action_user_combined_name": "Sebastian King",
+			"notes": "Refund request #234211 completed successfully.\nNotes: Refund sent via check, issued due to price complaint.",
+			"timestamp": "2020-01-21T18:10:17Z"
+		}
+	]
+}

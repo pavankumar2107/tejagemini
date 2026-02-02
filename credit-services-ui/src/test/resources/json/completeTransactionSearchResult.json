@@ -1,0 +1,122 @@
+{
+  "transactionType": "CreditCardDeposit",
+  "citmitmessageType": null,
+  "citrefId": null,
+  "transactionId": "0123",
+  "paymentType": "DPP",
+  "customerIdentity":
+  {
+    "billingAccountNumber": "123",
+    "spectrumCoreDivisionId": "MSP.001",
+    "soloAccountNumber": 987,
+    "identity": null
+  },
+  "agentId": "AgentId",
+  "orderNumber": "dup123",
+  "effectiveDate": null,
+  "channel": "Gateway",
+  "channelTransactionId": "channel-transaction-id",
+  "billerMemo": null,
+  "providerRefTransId": null,
+  "entryTimestamp": null,
+  "receiptTimestamp": "2023-04-26T16:46:53.312264Z",
+  "processedTimestamp": null,
+  "billerReceiptTimestamp": "2023-03-29T20:32:08.06Z",
+  "status": "COMPLETE",
+  "maskedAccountNumber": "XXXXXX0123",
+  "creditCardAuthTransaction":
+  {
+    "transactionType": "CreditCardAuthorization",
+    "citmitmessageType": null,
+    "citrefId": null,
+    "transactionId": "T1234",
+    "paymentType": "DPP",
+    "customerIdentity":
+    {
+      "billingAccountNumber": "123",
+      "spectrumCoreDivisionId": "MSP.001",
+      "soloAccountNumber": 987,
+      "identity": null
+    },
+    "agentId": "AgentId",
+    "orderNumber": "dup123",
+    "effectiveDate": null,
+    "channel": "Gateway",
+    "channelTransactionId": "channel-transaction-id",
+    "billerMemo": null,
+    "providerRefTransId": "T1234",
+    "entryTimestamp": null,
+    "receiptTimestamp": "2023-03-29T20:32:05.60647Z",
+    "processedTimestamp": "2023-03-29T20:32:06.204389Z",
+    "billerReceiptTimestamp": null,
+    "status": "COMPLETE",
+    "maskedAccountNumber": "XXXXXX0123",
+    "CITMITMessageType": null,
+    "CITRefId": null,
+    "paymentMethod":
+    {
+      "paymentMethodType": "SafetechEncCCPaymentMethod",
+      "paymentMethodId": null,
+      "cardType": "VISA",
+      "expDate": "2024-03",
+      "providerName": "CHASE_STRATUS_CC",
+      "cardholderName": "testDupCard1",
+      "billingZip": "12345"
+    },
+    "providerName": "CHASE_STRATUS_CC",
+    "reversed": false,
+    "amount": 100,
+    "expDate": null,
+    "fraudData": null,
+    "billingAddress": null,
+    "billingName": null,
+    "result":
+    {
+      "paymentResultType": "CreditCardAuthorizationResult",
+      "transactionId": "T1234",
+      "responseCode": "PASS",
+      "providerResponseCode": "100",
+      "providerMessage": "Approved",
+      "timestamp": "2023-03-29T20:32:06.204389Z",
+      "token": "000000ABCDEF0000",
+      "authDate": "2023-03-29",
+      "authCode": "tst203",
+      "cvvResponseCode": "PASS",
+      "avsResponseCode": "PASS",
+      "pinlessDebit": true,
+      "generatedCITRefId": null,
+      "providerAttributes":
+      {
+        "TRANSACTION_DIVISION": "360020",
+        "TRANSACTION_TYPE": "2",
+        "CARD_TYPE_INDICATOR_MOP": "VI"
+      },
+      "enhancedProcessing": "LEVEL2",
+      "failureReason": null
+    }
+  },
+  "authResponseDate": null,
+  "CITMITMessageType": null,
+  "amount": 100,
+  "paymentAllocations":
+  [
+    {
+      "billerInstance": "1842",
+      "billerTransactionId": null,
+      "billingAccountNumber": "123",
+      "spectrumCoreDivisionId": "MSP.001",
+      "soloAccountNumber": 987,
+      "subAccountNumber": "1",
+      "deviceId": null,
+      "lineId": null,
+      "amount": 100,
+      "billerNotifications": null
+    }
+  ],
+  "CITRefId": null,
+  "agentAssist": false,
+  "levelTwoData": null,
+  "levelThreeData": null,
+  "discLineItemData": null,
+  "result": null
+}

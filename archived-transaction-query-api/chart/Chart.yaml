@@ -1,0 +1,8 @@
+apiVersion: v2
+appVersion: 0.0.0
+metadata: 
+description: Archived Transaction Query API
+name: archived-transaction-query-api
+fullname: archived-transaction-query-api
+type: application
+version: 0.0.0

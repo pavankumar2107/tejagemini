@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.charter.payment</groupId>
+        <artifactId>payment-parent</artifactId>
+        <version>2.5.0</version>
+    </parent>
+
+    <properties>
+      	<dockerfile-maven-version>1.4.13</dockerfile-maven-version>
+        <dockerfile-maven-plugin>0.31.0</dockerfile-maven-plugin>
+        <payment-methods-blacklist-api-client.version>2.10.0-SNAPSHOT</payment-methods-blacklist-api-client.version>
+        <archived-transaction-persistence.version>2.2.0</archived-transaction-persistence.version>
+        <service-config-scanner-client.version>1.13.0</service-config-scanner-client.version>
+        <tomcat.version>10.1.45</tomcat.version>
+    </properties>
+
+    <name>Credit Services Backend</name>
+    <artifactId>credit-services-ui</artifactId>
+    <version>3.27.0-SNAPSHOT</version>
+
+    <dependencies>
+        <!-- CPS START -->
+        <dependency>
+            <groupId>com.charter.payment</groupId>
+            <artifactId>payment-bl-rest-starter</artifactId>
+            <version>2.4.0</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>com.charter.payment</groupId>
+                    <artifactId>alerting-domain</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>com.charter.payment</groupId>
+                    <artifactId>fallout-domain</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>com.charter.alerting</groupId>
+                    <artifactId>alerting-client</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>com.charter.fallout</groupId>
+                    <artifactId>fallout-client</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>com.charter.payment</groupId>
+			<artifactId>payment-methods-blacklist-api-client</artifactId>
+			<version>${payment-methods-blacklist-api-client.version}</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>com.charter.payment</groupId>
+                    <artifactId>alerting-domain</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>com.charter.payment</groupId>
+                    <artifactId>fallout-domain</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>com.charter.alerting</groupId>
+                    <artifactId>alerting-client</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>com.charter.fallout</groupId>
+                    <artifactId>fallout-client</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>org.javatuples</groupId>
+            <artifactId>javatuples</artifactId>
+            <version>1.2</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+        </dependency>
+        <!-- Used for jakarta.validation, and hibernate validators in otpayment-persistence, transaction-persistence, etc -->
+        <dependency>
+            <groupId>org.hibernate.validator</groupId>
+            <artifactId>hibernate-validator</artifactId>
+        </dependency>
+
+        <!-- OAUTH START -->
+        <dependency>
+            <groupId>org.springframework.security</groupId>
+            <artifactId>spring-security-web</artifactId>
+            <version>6.1.2</version> <!-- Xray violation found for 5.5.1 -->
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.security</groupId>
+            <artifactId>spring-security-oauth2-client</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.security</groupId>
+            <artifactId>spring-security-config</artifactId>
+            <version>6.1.5</version>
+        </dependency>
+        <!-- OAUTH END -->
+
+        <dependency>
+            <groupId>org.mapstruct</groupId>
+            <artifactId>mapstruct</artifactId>
+            <version>${org.mapstruct.version}</version>
+        </dependency>
+
+        <!-- Permissions -->
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-aspects</artifactId>
+            <version>3.2.18.RELEASE</version>
+        </dependency>
+        <dependency>
+            <groupId>org.aspectj</groupId>
+            <artifactId>aspectjrt</artifactId>
+            <version>1.9.22</version>
+            <scope>runtime</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.charter.payment</groupId>
+            <artifactId>archived-transaction-persistence</artifactId>
+            <version>${archived-transaction-persistence.version}</version>
+        </dependency>
+        <!-- Permissions -->
+
+
+
+        <!-- tests -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>commons-io</groupId>
+            <artifactId>commons-io</artifactId>
+            <version>2.8.0</version>
+        </dependency>
+
+        <!--To Fetch Config values from DB-->
+        <dependency>
+            <groupId>com.charter.payment</groupId>
+            <artifactId>service-config-scanner-client</artifactId>
+            <version>${service-config-scanner-client.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-jpa</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.oracle</groupId>
+            <artifactId>ojdbc8</artifactId>
+            <version>${ojdbc8.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.squareup.okhttp3</groupId>
+            <artifactId>mockwebserver</artifactId>
+            <version>3.14.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+			<plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>versions-maven-plugin</artifactId>
+                <version>2.5</version>
+            </plugin>
+            <!-- <plugin>
+                <groupId>com.github.eirslett</groupId>
+                <artifactId>frontend-maven-plugin</artifactId>
+                <version>1.9.1</version>
+                <executions>
+                    <execution>
+                        <id>install node and npm</id>
+                        <goals>
+                            <goal>install-node-and-npm</goal>
+                        </goals>
+
+                        <phase>generate-resources</phase>
+                    </execution>
+                    <execution>
+                        <id>npm ci</id>
+                        <goals>
+                            <goal>npm</goal>
+                        </goals>
+                        <configuration>
+                            <arguments>ci &#45;&#45;no-optional</arguments>
+                        </configuration>
+                    </execution>
+                    <execution>
+                        <id>npm run build</id>
+                        <goals>
+                            <goal>npm</goal>
+                        </goals>
+                        <configuration>
+                            <arguments>run build</arguments>
+                        </configuration>
+                    </execution>
+                </executions>
+                <configuration>
+                    <nodeVersion>v12.13.1</nodeVersion>
+                    <npmVersion>6.12.1</npmVersion>
+                    <workingDirectory>src/main/frontend</workingDirectory>
+                </configuration>
+            </plugin> -->
+            <plugin>
+               <groupId>org.springframework.boot</groupId>
+               <artifactId>spring-boot-maven-plugin</artifactId>
+               <executions>
+                   <execution>
+                       <id>repackage</id>
+                       <configuration>
+                           <classifier>exec</classifier>
+                       </configuration>
+                   </execution>
+               </executions>
+            </plugin>
+            <plugin>
+               <groupId>org.apache.maven.plugins</groupId>
+               <artifactId>maven-compiler-plugin</artifactId>
+               <configuration>
+                   <source>17</source>
+                   <target>17</target>
+                   <annotationProcessorPaths>
+                       <path>
+                           <groupId>org.projectlombok</groupId>
+                           <artifactId>lombok</artifactId>
+                           <version>${lombok.version}</version>
+                       </path>
+                       <path>
+                           <groupId>org.mapstruct</groupId>
+                           <artifactId>mapstruct-processor</artifactId>
+                           <version>${org.mapstruct.version}</version>
+                       </path>
+                   </annotationProcessorPaths>
+               </configuration>
+            </plugin>
+            <plugin>
+                <!-- Build an executable JAR -->
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <configuration>
+                    <archive>
+                        <manifest>
+                            <addClasspath>true</addClasspath>
+                            <mainClass>com.charter.payment.creditservices.ui.backend.CreditServicesUIBackendApplication</mainClass>
+                        </manifest>
+                    </archive>
+                </configuration>
+            </plugin>
+            <plugin> <!-- Copy configuration files to a location accessible by Helm. Use mvn resources:copy-resources for execution-->
+                <artifactId>maven-resources-plugin</artifactId>
+                <version>3.1.0</version>
+                <executions>
+                    <execution>
+                        <id>copy-resources</id>
+                        <!-- here the phase you need -->
+                        <phase>validate</phase>
+                        <goals>
+                            <goal>copy-resources</goal>
+                        </goals>
+                        <configuration>
+                            <outputDirectory>chart/files</outputDirectory>
+                            <resources>
+                                <resource>
+                                    <directory>config</directory>
+                                    <includes>
+                                        <include>**/*.properties</include>
+                                        <include>**/*.yaml</include>
+                                        <include>**/logback*.xml</include>
+                                    </includes>
+                                    <filtering>false</filtering>
+                                </resource>
+                            </resources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin> <!-- Helper to 1) change SNAPSHOT to RELEASE. 2) Frame Docker image name-->
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>build-helper-maven-plugin</artifactId>
+                <version>3.0.0</version>
+                <configuration>
+                    <name>newVersion</name>
+                    <value>${project.version}</value>
+                    <regex>-SNAPSHOT|-build\.(.*)|-build</regex>
+                    <replacement>-build.${BUILD_NUMBER}</replacement>
+                    <failIfNoMatch>false</failIfNoMatch>
+                    <source/>
+                    <fileSet/>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

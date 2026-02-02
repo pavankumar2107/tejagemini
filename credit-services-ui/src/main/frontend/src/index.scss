@@ -1,0 +1,445 @@
+@import "./Common_Components/Shared_Page_Parts/Assets/Kite_Icons_Cascade/kite-icons.scss";
+
+@font-face {
+	font-family: "Spectrum Regular";
+	font-style: normal;
+	font-weight: normal;
+	src: local("Spectrum Regular"), url("./Common_Components/Shared_Page_Parts/Assets/Fonts/SpectrumSans_Rg.ttf") format("truetype");
+}
+
+@font-face {
+	font-family: "Spectrum Medium";
+	font-style: normal;
+	font-weight: normal;
+	src: local("Spectrum Medium"), url("./Common_Components/Shared_Page_Parts/Assets/Fonts/SpectrumSans_Md.ttf") format("truetype");
+}
+
+@font-face {
+	font-family: "Spectrum Bold";
+	font-style: normal;
+	font-weight: normal;
+	src: local("Spectrum Bold"), url("./Common_Components/Shared_Page_Parts/Assets/Fonts/SpectrumSans_Bd.ttf") format("truetype");
+}
+
+@font-face {
+	font-family: 'Cascade-Icons';
+	src:  url('./Common_Components/Shared_Page_Parts/Assets/Fonts/cascade-icon-font.eot?c9r78d');
+	src:  url('./Common_Components/Shared_Page_Parts/Assets/Fonts/cascade-icon-font.eot?c9r78d#iefix') format('embedded-opentype'),
+	  url('./Common_Components/Shared_Page_Parts/Assets/Fonts/cascade-icon-font.ttf?c9r78d') format('truetype'),
+	  url('./Common_Components/Shared_Page_Parts/Assets/Fonts/cascade-icon-font.woff?c9r78d') format('woff'),
+	  url('./Common_Components/Shared_Page_Parts/Assets/Fonts/cascade-icon-font.svg?c9r78d#icomoon') format('svg');
+	font-weight: normal;
+	font-style: normal;
+	font-display: block;
+  }
+
+// @font-face {
+// 	font-family: "Gotham Medium";
+// 	font-style: normal;
+// 	font-weight: normal;
+// 	src: local("Gotham Medium"), url("./Common_Components/Shared_Page_Parts/Assets/Fonts/Gotham-Medium.otf") format("opentype");
+// }
+
+// @font-face {
+// 	font-family: "Gotham Bold";
+// 	font-style: normal;
+// 	font-weight: normal;
+// 	src: local("Gotham Bold"), url("./Common_Components/Shared_Page_Parts/Assets/Fonts/Gotham-Bold.otf") format("opentype");
+// }
+
+body.body {
+	font-family: "Spectrum Regular", Verdana, sans-serif;
+	font-size: 12pt;
+	margin: 0;
+}
+
+a {
+	text-decoration: none;
+}
+
+pre.pre-wrap {
+	white-space: pre-wrap;
+}
+pre.force-break {	
+    word-break: break-all;
+}
+pre.force-word-break, div.force-word-break {	
+    word-break: break-word;
+}
+
+button.full-width {
+	width: 100%;
+}
+
+.nowrap {
+	white-space: nowrap;
+}
+
+
+// Takes userbar out of flow to prevent navbar wrapping early
+div#userbar {
+	position: absolute;
+	right: 0;
+	top: 0;
+}
+
+.splash-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100vw;
+	height: 100vh;
+}
+
+#content_container {
+	flex-direction: column;
+	display: inline-flex;
+	flex: 1;
+}
+
+.wrapper {
+	display: flex;
+	min-height: calc(100vh - 100px);
+}
+
+.ki {
+	fill: white;
+}
+
+.well {
+	padding: 10px;
+    background-color: whitesmoke;
+    border-radius: 2px;
+}
+
+.text-white {
+	color: white;
+}
+
+/* fix for react-bootstrap-table2, because .caret is removed in bootstrap 4 */
+.dropup .caret {
+	content: "";
+    border-top: 0;
+    border-bottom: 4px dashed;
+}
+
+.caret {
+	display: inline-block;
+    width: 0;
+    height: 0;
+    margin-left: 2px;
+    vertical-align: middle;
+    border-top: 4px dashed;
+    border-top: 4px solid\9;
+    border-right: 4px solid transparent;
+    border-left: 4px solid transparent;
+}
+
+.toast-format > span {
+	vertical-align: middle;
+}
+
+.hide-overflow {
+	overflow: hidden;
+}
+
+.centred {
+	text-align: center;
+}
+
+.badge {
+	fill: #fff;
+
+	.badge-thin {
+		font-weight: 100;
+	}
+}
+.badge-warning {
+	fill: #000;
+}
+/* extra bages */
+.badge-light-danger {
+	background-color: #ff546b;
+	color: #fff;
+}
+.badge-dark-danger {
+	background-color: #aa0000;
+	color: white;
+}
+
+@media (min-width: 576px) {
+	.modal .modal-dialog {
+		max-width: 800px;
+	}
+}
+
+/* Forms */
+
+input.form-control.not-empty.valid {
+	border-color: rgb(40,167,69);
+}
+
+input.form-control.not-empty.valid:focus {
+	box-shadow: 0 0 0 0.2rem rgba(40,167,69,0.25);
+}
+
+input.form-control.not-empty.invalid {
+	border-color: rgb(220,53,69);
+
+	&.shake {
+      animation: shake 0.2s ease-in-out 0s 2;
+	}
+}
+
+input.form-control.not-empty.invalid:focus {
+	box-shadow: 0 0 0 0.2rem rgba(220,53,69,0.25);
+	color: red;
+}
+
+@keyframes shake {
+	0% { margin-left: 0rem; }
+	25% { margin-left: 0.5rem; }
+	75% { margin-left: -0.5rem; }
+	100% { margin-left: 0rem; }
+}
+
+/* loader */
+.loader,
+.loader:after {
+  border-radius: 50%;
+  width: 10em;
+  height: 10em;
+}
+.loader {
+  margin: 60px auto;
+  font-size: 10px;
+  position: relative;
+  text-indent: -9999em;
+  border-top: 1.1em solid rgba(0, 0, 0, 0.2);
+  border-right: 1.1em solid rgba(0, 0, 0, 0.2);
+  border-bottom: 1.1em solid rgba(0, 0, 0, 0.2);
+  border-left: 1.1em solid #009efb;
+  -webkit-transform: translateZ(0);
+  -ms-transform: translateZ(0);
+  transform: translateZ(0);
+  -webkit-animation: load8 1.1s infinite linear;
+  animation: load8 1.1s infinite linear;
+}
+.loader-small {
+	font-size: 4px;
+	margin: 10px auto;
+}
+@-webkit-keyframes load8 {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+@keyframes load8 {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinner {
+	to {transform: rotate(360deg);}
+}
+
+.btn {
+	&.btn-primary-dark {
+		color: #fff;
+		background-color: #0c3868;
+		border-color: #00356e;
+	}
+	&.btn-primary-dark:hover {
+		color: #fff;
+		background-color: #051f3a;
+		border-color: #223b56;
+	}
+}
+
+.btn.in-progress {
+	color: transparent !important;
+	pointer-events: none;
+	position: relative;
+}
+  
+.btn.in-progress:before {
+	content: "";
+	left: calc(50% - 10px);
+	top: calc(50% - 10px);
+	position: absolute;
+	display: block;
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	border: 2px solid #ccc;
+	border-top-color: #000;
+	-webkit-animation: spinner 0.6s linear infinite;
+	animation: spinner 0.6s linear infinite;
+}
+
+.alert-icon {
+	vertical-align: middle;
+	font-size: 18px;
+}
+.alert-icon + .alert-content {
+	vertical-align: middle;
+}
+
+.nowrap-input-group {
+	flex-wrap: nowrap !important;
+}
+
+small pre {
+	font-size: 100%;
+}
+
+.no-cursor {
+	cursor: default !important;
+}
+
+.required-field {
+	color: red;
+}
+
+.better-checkbox-with-label-g {
+	cursor: pointer;
+	display: inline-block;
+	background-color: #f0f0f0;
+	border-radius: 5px;
+	//padding: 5px 8px;
+	border: 1px solid #d1d1d1;
+
+	-webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+     -khtml-user-select: none; /* Konqueror HTML */
+       -moz-user-select: none; /* Old versions of Firefox */
+        -ms-user-select: none; /* Internet Explorer/Edge */
+            user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome, Opera and Firefox */
+}
+.better-checkbox-with-label-g * {
+	cursor: pointer;
+}
+
+.better-checkbox-with-label-g > label {
+	display: flex;
+}
+
+.better-checkbox-with-label-g .muxed-check {
+	display: flex;
+	align-items: center;
+	background-color: #c5c5c5;
+	font-size: 150%;
+	padding: 5px;
+}
+
+.better-checkbox-with-label-g .muxed-check + span {
+	padding: 5px;
+	font-weight: 600;
+}
+
+.better-checkbox-with-label-g input[type='checkbox']:checked + label span.muxed-check {
+	background-color: #5cb85c;
+}
+
+.better-checkbox-with-label-g input[type='checkbox']:checked + label span.icon svg {
+	visibility: visible;
+}
+
+.better-checkbox-with-label-g input[type='checkbox'] + label span.icon svg {
+	visibility: hidden;
+}
+
+.better-checkbox-with-label-g input[type='checkbox'] {
+	visibility: hidden;
+	position: absolute;
+}
+
+.better-checkbox-with-label-g > label > span {
+	flex: 0 1 auto;
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.copyable:hover{
+	text-decoration: underline;
+}
+
+/* Env color overrides - start (no adjustments for prod or stg) */
+.local-header{
+	background-color: lightgray;
+
+	li:not(.active) a{
+		color: #2c2c2c !important;
+	}
+}
+
+.dev-header{
+	background-color: lightblue;
+
+	li:not(.active) a{
+		color: #2c2c2c !important;
+	}
+}
+
+.sit-header{
+	background-color: lightgoldenrodyellow;
+
+	li:not(.active) a{
+		color: #2c2c2c !important;
+	}
+}
+
+.qa-header{
+	background-color: lightsalmon;
+
+	li:not(.active) a{
+		color: #2c2c2c !important;
+	}
+}
+
+.uat-header{
+	background-color: lightgreen;
+
+	li:not(.active) a{
+		color: #2c2c2c !important;
+	}
+}
+
+.local-sidebar li:not(.active) a{
+	color: lightgray !important;
+}
+
+.dev-sidebar li:not(.active) a{
+	color: lightblue !important;
+}
+
+.sit-sidebar li:not(.active) a{
+	color: lightgoldenrodyellow !important;
+}
+
+.qa-sidebar li:not(.active) a{
+	color: lightsalmon !important;
+}
+
+.uat-sidebar li:not(.active) a{
+	color: lightgreen !important;
+}
+/* Env color overrides - end */
+
+.react-bootstrap-table {
+	table{
+		table-layout: auto;
+	}
+}

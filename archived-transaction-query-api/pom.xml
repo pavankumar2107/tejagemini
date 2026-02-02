@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+		<groupId>com.charter.payment</groupId>
+		<artifactId>payment-parent</artifactId>
+        <version>2.5.0</version>
+		<relativePath /> <!-- lookup parent from repository -->
+	</parent>
+
+	<artifactId>archived-transaction-query-api</artifactId>
+    <version>2.4.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>Archived Transaction Query API</name>
+    <description>API for querying archived transactions in the SPS system</description>
+
+	<modules>
+		<module>archived-transaction-query-api-bl</module>
+		<module>archived-transaction-query-api-rest</module>
+	</modules>
+
+    <properties>
+        <tomcat.version>10.1.43</tomcat.version>
+    </properties>
+
+    <build>
+        <plugins>
+		<!-- Configuration for running Integration tests (*IT.java, IT*.java) -->
+                <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-failsafe-plugin</artifactId>
+                        <configuration>
+                                <!-- Skip integration tests during build by default. Use 'mvn install
+                                     -DskipITs=false' to run integration tests. - -->
+                                <skipTests>${skipITs}</skipTests>
+                                <!-- Integration tests usually needs more memory -->
+                                <argLine>-Xmx512m</argLine>
+                        </configuration>
+                </plugin>
+
+            <plugin> <!-- Copy configuration files to a location accessible by Helm. Use mvn resources:copy-resources for execution-->
+                <artifactId>maven-resources-plugin</artifactId>
+                <version>3.1.0</version>
+                <executions>
+                    <execution>
+                        <id>copy-resources</id>
+                        <!-- here the phase you need -->
+                        <phase>validate</phase>
+                        <goals>
+                            <goal>copy-resources</goal>
+                        </goals>
+                        <configuration>
+                            <outputDirectory>chart/files</outputDirectory>
+                            <resources>
+                                <resource>
+                                    <directory>config</directory>
+                                    <includes>
+                                        <include>**/*.properties</include>
+                                        <include>**/*.yaml</include>
+                                        <include>**/logback*.xml</include>
+                                    </includes>
+                                    <filtering>false</filtering>
+                                </resource>
+                            </resources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>
+

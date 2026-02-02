@@ -1,0 +1,1562 @@
+openapi: 3.0.0
+info:
+  title: CPS Credit Services API
+  description: REST API for storing, querying, and updating refund transactions in connections with the Charter Credit Services UI.
+  contact:
+    name: CPS Team
+    url: 'https://chalk.charter.com/display/CPS/Overview'
+    email: DL-SpectrumPay@charter.com
+  version: 1.0.0
+servers:
+  - url: 'https://dev-payments.charter.com/cps-spm/v1'
+  - url: 'https://qa-payments.charter.com/cps-spm/v1'
+  - url: 'https://payments.charter.com/cps-spm/v1'
+
+tags:
+  - name: transactions
+    description: 'Access all transactions in the CPS Transaction Store'
+  - name: refunds
+    description: 'Payment refunds, including exceptions, approvals, logs & attachments'
+  - name: chargebacks
+    description: 'Chargebacks research and manual allocation'
+  - name: returns
+    description: 'Just search & view a list of returns'
+  - name: agents
+    description: 'Retrieve information on Credit Services agents & supervisors'
+  - name: configuration
+    description: 'Get & update website configuration properties'
+
+paths:
+  '/api/transactions':
+    get:
+      tags:
+        - transactions
+      summary: 'Search for transactions.'
+      description: 'Search for transcations and retrieve all associated information. Search by: scDivId, BAN, amount (exact, comparison, or range), date range and/or last 4 digits of EFT or CC account.'
+      operationId: 'getRefunds'
+      parameters:
+        - name: div_id
+          in: query
+          description: 'scDivId'
+          required: false
+          schema:
+            type: number
+            format: int32
+        - name: ban
+          in: query
+          description: 'Billing Account Number'
+          required: false
+          schema:
+            type: number
+            format: int64
+        - name: date_range_to
+          in: query
+          description: 'The last date in the selected range'
+          required: false
+          schema:
+            type: string
+            format: full-date
+        - name: date_range_from
+          in: query
+          description: 'The first date in the selected range'
+          required: false
+          schema:
+            type: string
+            format: full-date
+        - name: amount
+          in: query
+          description: 'The refund amount in dollars (USD)'
+          required: false
+          schema:
+            type: number
+            format: float
+        - name: amount_to
+          in: query
+          description: 'When "between" is selected, the upper boundary amount in dollars (USD)'
+          required: false
+          schema:
+            type: number
+            format: float
+        - name: amount_comparison
+          in: query
+          description: 'Less than, greater than, or equal to'
+          required: false
+          schema:
+            type: string
+        - name: eft_last4
+          in: query
+          description: 'Last four (4) digits of the EFT account used for the associated payment transaction'
+          required: false
+          schema:
+            type: number
+            format: int32
+        - name: cc_last4
+          in: query
+          description: 'Last four (4) digits of the credit card used for the associated payment transaction'
+          required: false
+          schema:
+            type: number
+            format: int32
+        - name: payment_channel
+          in: query
+          description: 'The channel by which the payment was made (i.e. IVR, Kiosk)'
+          required: false
+          schema:
+            type: string
+        - name: sort_by
+          in: query
+          description: 'Specify a column by which the results should be sorted'
+          required: false
+          schema:
+            type: string
+            enum:
+              - AMOUNT
+              - STATUS
+              - DATE
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/APIResponseContainer'
+                  - type: object
+                    properties:
+                      body:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/Transaction'
+
+  '/api/transactions/{id}/refunds':
+    post:
+      tags:
+        - transactions
+      summary: 'Create a refund'
+      description: 'Add a RefundTransaction to the CPS Transaction Store.'
+      operationId: 'postRefund'
+      parameters:
+        - name: id
+          in: path
+          description: "Transaction's CPS Transaction ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Refund'
+      responses:
+        '201':
+          description: CREATED
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Refund'
+
+  '/api/refunds/{id}/attachments':
+    get:
+      tags:
+        - refunds
+      summary: 'Get a list of attachments on a refund.'
+      description: 'List of all attachments for a certain RefundTransaction.'
+      operationId: 'getRefundAttachments'
+      parameters:
+        - name: id
+          in: path
+          description: "RefundTransaction's CPS Transaction ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/APIResponseContainer'
+                  - type: object
+                    properties:
+                      body:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/Attachment'
+
+    post:
+      tags:
+        - refunds
+      summary: 'Add an attachment to a refund.'
+      description: 'Upload a new attachment and attach it to the corresponding RefundTransaction.'
+      operationId: 'addRefundAttachment'
+      parameters:
+        - name: id
+          in: path
+          description: "RefundTransaction's CPS Transaction ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+      requestBody:
+        # Sebastian-29th March, 2020: I am not 100% certain yet of how the binary upload should look. Should it be a stream upload that follows the FileReader()'s reads, or should it be a complete block of data?
+        # I'm assuming it's a complete block of data for now.
+        # The corresponding Attachment object that must be created on the backend must have user information associated with it, I am assuming we will establish that from the cookie.
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                fileName: # this contains both the filename and it's contents in a single "WebKitFormBoundary" part
+                  type: string
+                  format: binary
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+  '/api/refunds/{id}/attachments/{attachment id}/comments':
+    put:
+      tags:
+        - refunds
+      summary: 'Edit notes for an attachment'
+      description: "Add or edit comments for a RefundTransaction's attachment"
+      operationId: 'updateRefundAttachmentNotes'
+      parameters:
+        - name: id
+          in: path
+          description: "RefundTransaction's CPS Transaction ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+        - name: attachment id
+          in: path
+          description: "Attachment's ID, per the DB row ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+      requestBody:
+        content:
+          text/plain:
+            schema:
+              type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+  '/api/refunds/{id}/logs':
+    get:
+      tags:
+        - refunds
+      summary: 'Get a list of logs on a refund.'
+      description: 'List of all logs for a certain RefundTransaction.'
+      operationId: 'getRefundLogs'
+      parameters:
+        - name: id
+          in: path
+          description: "RefundTransaction's CPS Transaction ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/APIResponseContainer'
+                  - type: object
+                    properties:
+                      body:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/Log'
+
+    post:
+      tags:
+        - refunds
+      summary: 'Add a log entry to a refund.'
+      description: 'Add a log entry and attach it to the corresponding RefundTransaction.'
+      operationId: 'addRefundLog'
+      parameters:
+        - name: id
+          in: path
+          description: "RefundTransaction's CPS Transaction ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Log'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+  '/api/refunds/tasks':
+    get:
+      tags:
+        - refunds
+      summary: 'Get my tasks.'
+      description: 'Retrieve all transactions, approvals, exceptions and refund that are assigned to me or require my attention. 
+      The status query string parameter can be used to discriminate between completed, incomplete and all results, by default the endpoint returns all incomplete task.'
+      operationId: 'getMyTasks'
+      parameters:
+        - name: status
+          in: query
+          description: "Task status."
+          required: false
+          schema:
+            default: TODO
+            type: string
+            enum:
+              - TODO
+              - COMPLETED
+              - ALL
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/APIResponseContainer'
+                  - type: object
+                    properties:
+                      body:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/RefundTransaction'
+
+  '/api/refunds/exceptions':
+    get:
+      tags:
+        - refunds
+      summary: 'Get refunds exceptions.'
+      description: "Retrieve exceptions for refunds which failed to be issued. The status query string parameter can be used to discriminate between handled, unhandled and all results, by default the endpoint returns all unhandled exceptions."
+      operationId: 'getRefundExceptionsUnhandled'
+      parameters:
+        - name: status
+          in: query
+          description: "Exception handled status."
+          required: false
+          schema:
+            default: UNHANDLED
+            type: string
+            enum:
+              - UNHANDLED
+              - HANDLED
+              - ALL
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/APIResponseContainer'
+                  - type: object
+                    properties:
+                      body:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/RefundTransaction'
+
+  '/api/refunds/{id}/exceptions/{exception id}':
+    put:
+      tags:
+        - refunds
+      summary: 'Mark a refund exception as handled.'
+      description: "Mark a refund exception/error as handled, and add notes as to how it was handled."
+      operationId: 'handleRefundException'
+      parameters:
+        - name: id
+          in: path
+          description: "RefundTransaction's CPS Transaction ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+        - name: exception id
+          in: path
+          description: "Exception's ID, per the DB row ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                markAsHandled:
+                  type: boolean
+                notes:
+                  type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+  '/api/refunds/approvals':
+    get:
+      tags:
+        - refunds
+      summary: 'Get refunds which require(d) approvals.'
+      description: "Retrieve all refunds which require or required approvals. The status parameter allows discriminating between pending, completed, rejected, approved or all refunds. Completed approvals are those which have been either rejected or approved."
+      operationId: 'getAllApprovals'
+      parameters:
+        - name: status
+          in: query
+          description: "Approval status."
+          required: false
+          schema:
+            default: PENDING
+            type: string
+            enum:
+              - PENDING
+              - APPROVED
+              - REJECTED
+              - COMPLETED # both approved and rejected
+              - ALL
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/APIResponseContainer'
+                  - type: object
+                    properties:
+                      body:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/RefundTransaction'
+
+  '/api/refunds/{id}/approvals/{approval id}':
+    put:
+      tags:
+        - refunds
+      summary: 'Approve or deny a pending approval.'
+      description: "Approve or deny a pending approval, and add notes to justify the decision."
+      operationId: 'handlePendingApproval'
+      parameters:
+        - name: id
+          in: path
+          description: "RefundTransaction's CPS Transaction ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+        - name: approval id
+          in: path
+          description: "Approval Record's ID, per the DB row ID"
+          required: true
+          schema:
+            type: number
+            format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                approved:
+                  type: boolean
+                notes:
+                  type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+  '/api/chargebacks':
+    get:
+      tags:
+        - chargebacks
+      summary: 'Search/browse chargebacks.'
+      description: 'Get a (paginated) list of all chargebacks in the system, based on the specified search parameters.'
+      operationId: 'getChargebacks'
+      parameters:
+        - name: div_id
+          in: query
+          description: 'Spectrum-Charter Division ID #'
+          required: false
+          schema:
+            type: number
+            format: int32
+        - name: ban
+          in: query
+          description: 'Billing Account Number'
+          required: false
+          schema:
+            type: number
+            format: int
+        - name: date_range_from
+          in: query
+          description: 'The first date in the selected range'
+          required: false
+          schema:
+            type: string
+            format: full-date
+        - name: date_range_to
+          in: query
+          description: 'The last date in the selected range'
+          required: false
+          schema:
+            type: string
+            format: full-date
+        - name: cc_last4
+          in: query
+          description: 'The last 4 digits of a Credit Card number'
+          required: false
+          schema:
+            type: integer
+            format: int64
+        - name: sequence_number
+          in: query
+          description: 'A chargeback sequence number'
+          required: false
+          schema:
+            type: integer
+            format: int64
+        - name: allocation_status
+          in: query
+          description: 'A chargeback sequence number'
+          required: false
+          schema:
+            default: ALL
+            type: string
+            enum:
+              - ALL
+              - UNALLOCATED
+              - ALLOCATED
+        - name: sort_by
+          in: query
+          description: 'Specify a column by which the results should be sorted'
+          required: false
+          schema:
+            type: string
+            enum:
+              - AMOUNT
+              - STATUS
+              - DATE
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/APIResponseContainer'
+                  - type: object
+                    properties:
+                      body:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/ChargebackTransaction'
+
+  '/api/chargebacks/{id}/allocations':
+    put:
+      tags:
+        - chargebacks
+      summary: 'Set the payment allocations for a chargeback.'
+      description: "When a chargeback is unallocated, this endpoint can be called to set the payment allocations (i.e. determine how it reflects upon the original transaction). This can only be done once, and can only be done if the chargeback wasn't automatically allocated."
+      operationId: 'setChargebackAllocations'
+      parameters:
+        - name: id
+          in: path
+          description: Chargeback ID
+          required: true
+          schema:
+            type: integer
+            format: int64
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: array
+              items:
+                $ref: '#/components/schemas/Allocation'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+  '/api/chargebacks/ingest':
+    post:
+      tags:
+        - chargebacks
+      summary: ''
+      description: ""
+      operationId: 'addChargebacks'
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                fileName: # this contains both the filename and it's contents in a single "WebKitFormBoundary" part
+                  type: string
+                  format: binary
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+  '/api/agents/user_info':
+    put:
+      tags:
+        - agents
+      summary: 'Get my user information.'
+      description: 'Get the user information for the currently logged in user.'
+      operationId: 'getAgentUserinfo'
+      parameters:
+        - name: id
+          in: path
+          description: User ID
+          required: true
+          schema:
+            type: integer
+            format: int64
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/APIResponseContainer'
+                  - type: object
+                    properties:
+                      body:
+                        $ref: '#/components/schemas/User'
+
+  '/api/returns':
+    get:
+      tags:
+        - returns
+      summary: 'Search/browse for returns & auth withdrawals.'
+      description: 'Search or browse for transactions with an associated EFT Return, or CC Auth Withdrawal.'
+      operationId: 'getReturns'
+      parameters:
+        - name: div_id
+          in: query
+          description: 'scDivId'
+          required: false
+          schema:
+            type: number
+            format: int32
+        - name: ban
+          in: query
+          description: 'Billing Account Number'
+          required: false
+          schema:
+            type: number
+            format: int64
+        - name: date_range_to
+          in: query
+          description: 'The last date in the selected range'
+          required: false
+          schema:
+            type: string
+            format: full-date
+        - name: date_range_from
+          in: query
+          description: 'The first date in the selected range'
+          required: false
+          schema:
+            type: string
+            format: full-date
+
+        - name: amount
+          in: query
+          description: 'The refund amount in dollars (USD)'
+          required: false
+          schema:
+            type: number
+            format: float
+        - name: amount_to
+          in: query
+          description: 'When "between" is selected, the upper boundary amount in dollars (USD)'
+          required: false
+          schema:
+            type: number
+            format: float
+        - name: amount_comparison
+          in: query
+          description: 'Less than, greater than, or equal to'
+          required: false
+          schema:
+            type: string
+        - name: eft_last4
+          in: query
+          description: 'Last four (4) digits of the EFT account used for the associated payment transaction'
+          required: false
+          schema:
+            type: number
+            format: int32
+        - name: cc_last4
+          in: query
+          description: 'Last four (4) digits of the credit card used for the associated payment transaction'
+          required: false
+          schema:
+            type: number
+            format: int32
+        - name: sort_by
+          in: query
+          description: 'Specify a column by which the results should be sorted'
+          required: false
+          schema:
+            type: string
+            enum:
+              - RETURNED
+              - COLLECTED
+              - STATUS
+              - DATE
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/APIResponseContainer'
+                  - type: object
+                    properties:
+                      body:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/Transaction'
+
+  '/api/configuration/all':
+    get:
+      tags:
+        - configuration
+      summary: "Get all site configuration properties."
+      description: "Retrieve the global config and each site-specific config values all at once. "
+      operationId: 'getAllSiteConfiguration'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  value:
+                    type: string
+
+  '/api/configuration/refunds/approvalThreshold':
+    get:
+      tags:
+        - configuration
+      summary: "Get the Refund Portal's approval threshold value."
+      description: "Retrieve configuration values for the Refund Portal's approval threshold. "
+      operationId: 'getRefundConfigurationApprovalThreshold'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  value:
+                    type: integer
+                    format: int64
+
+    put:
+      tags:
+        - configuration
+      summary: "Set the Refund Portal's approval threshold value."
+      description: "Update configuration values for the Refund Portal's approval threshold. "
+      operationId: 'setRefundConfigurationApprovalThreshold'
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                value:
+                  type: integer
+                  format: int64
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+  '/api/configuration/refunds/refundTypes/{refund type id}/weight':
+    get:
+      tags:
+        - configuration
+      summary: "Get the weight for a Refund Type."
+      description: "Retrieve the weight associated with a Refund Type, in the Refund Portal. "
+      operationId: 'getRefundConfigurationRefundTypeWeight'
+      parameters:
+        - name: refund type id
+          in: path
+          description: Refund Type ID
+          required: true
+          schema:
+            type: integer
+            format: int64
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  value:
+                    type: number
+                    format: float # float or int?
+
+    put:
+      tags:
+        - configuration
+      summary: "Set the weight for a Refund Type."
+      description: "Update the weight associated with a Refund Type, in the Refund Portal. "
+      operationId: 'setRefundConfigurationRefundTypeWeight'
+      parameters:
+        - name: refund type id
+          in: path
+          description: Refund Type ID
+          required: true
+          schema:
+            type: integer
+            format: int64
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                value:
+                  type: number
+                  format: float
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+  '/api/configuration/refunds/refundTypes':
+    get:
+      tags:
+        - configuration
+      summary: "Get a list of all Refund Types, and weights."
+      description: "Retrieve a list of every Refund Type in the system, and it's associated weight. "
+      operationId: 'getAllRefundConfigurationRefundTypesWeights'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/RefundType'
+
+    post:
+      tags:
+        - configuration
+      summary: "Add a new Refund Type."
+      description: "Add a new Type of Refund to the Refunds Portal, an initial weight must be specified. "
+      operationId: 'addRefundConfigurationRefundType'
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                description:
+                  type: string
+                weight:
+                  type: number
+                  format: float
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+  '/api/configuration/refunds/refundTypes/{refund type id}':
+    delete:
+      tags:
+        - configuration
+      summary: "Delete a Refund Type."
+      description: "Delete a Type of Refund from the Refunds Portal "
+      operationId: 'delRefundConfigurationRefundType'
+      parameters:
+        - name: refund type id
+          in: path
+          description: Refund Type ID
+          required: true
+          schema:
+            type: integer
+            format: int64
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/APIResponseStatus'
+
+components:
+  schemas:
+
+    APIResponseContainer:
+      title: APIResponseContainer
+      type: object
+      required:
+        - body
+      properties:
+        body:
+          type: object
+        page:
+          type: integer
+          format: int64
+        page_size:
+          type: integer
+          format: int64
+        total_results:
+          type: integer
+          format: int64
+        has_prev_page:
+          type: boolean
+        has_next_page:
+          type: boolean
+
+    APIResponseStatus:
+      title: APIResponseStatus
+      type: object
+      required:
+        - success
+      properties:
+        success:
+          type: boolean
+        error_code:
+          type: integer
+          format: int64
+        error_message:
+          type: string
+
+    Attachment:
+      title: Attachment
+      type: object
+      required:
+        - id
+        - cpsTransId
+        - name
+        - download_URL
+        - size
+        - date_uploaded
+        - uploader_uid
+        - uploader_name
+        - comments
+      properties:
+        id:
+          type: integer
+          format: int64
+        cpsTransId:
+          type: integer
+          format: int64
+        name:
+          type: string
+        download_URL:
+          type: string
+        size:
+          type: integer
+          format: int64
+        date_uploaded:
+          type: string
+          format: date-time
+        uploader_uid:
+          type: integer
+          format: int64
+        uploader_name:
+          type: string
+        comments:
+          type: string
+
+    Log:
+      title: Log
+      type: object
+      required:
+        - id
+        - action_user_id
+        - action_user_combined_name
+        - notes
+        - timestamp
+      properties:
+        id:
+          type: integer
+          format: int64
+        action_user_id:
+          type: integer
+          format: int64
+        action_user_combined_name:
+          type: string
+        notes:
+          type: string
+        timestamp:
+          type: string
+          format: date-time
+
+    User:
+      title: User
+      type: object
+      required:
+        - ID
+        - first_name
+        - last_name
+        - combined_name
+        - email_address
+      properties:
+        ID:
+          type: number
+          format: int32
+        first_name:
+          type: string
+        last_name:
+          type: string
+        combined_name:
+          type: string
+        email_address:
+          type: string
+
+    PaymentInfo:
+      title: PaymentInfo
+      type: object
+      required:
+        - paymentMethodIdentifier
+        - paymentMethodInfo
+        - paymentDepositType
+      properties:
+        paymentMethodIdentifier:
+          type: string
+        paymentMethodInfo:
+          type: string # Three different types (at least). This is a union type. Can it be represented as such in the swagger?
+        paymentDepositType:
+          $ref: '#/components/schemas/PaymentDepositType'
+
+    PaymentMethodInfo:
+      title: PaymentMethodInfo
+      type: object
+      required:
+        - paymentMethodType
+      properties:
+        paymentMethodType:
+          type: string
+      discriminator:
+        propertyName: paymentMethodType
+        mapping:
+          CreditCard: '#/components/schemas/CreditCard'
+          ElectronicFundsTransfer: '#/components/schemas/ElectronicFundsTransfer'
+          # Cash: '#/components/schemas/Cash'
+
+    CreditCard:
+      title: ''
+      type: object
+      allOf:
+        - $ref: '#/components/schemas/PaymentMethodInfo'
+        - type: object
+          required:
+            - cardType
+            - cardLastFour
+            - cardExpDate
+            - cardAuth
+            - cardChargebacks
+          properties:
+            cardType:
+              type: string
+            cardLastFour:
+              type: number
+              format: int32
+            cardExpDate:
+              type: string
+            cardAuth:
+              $ref: '#/components/schemas/CreditCardAuth'
+            cardChargebacks:
+              type: array
+              items:
+                $ref: '#/components/schemas/CreditCardChargeback'
+
+    CreditCardAuth:
+      title: CreditCardAuth
+      type: object
+      required:
+        - authToken
+        - authCode
+        - responseCode
+        - avsResponseCode
+        - cvvResponseCode
+      properties:
+        authToken:
+          type: string
+        authCode:
+          type: string
+        responseCode:
+          $ref: '#/components/schemas/CC_ResponseCode'
+        avsResponseCode:
+          $ref: '#/components/schemas/CC_AVS_ResponseCode'
+        cvvResponseCode:
+          $ref: '#/components/schemas/CC_CVV_ResponseCode'
+
+    ElectronicFundsTransfer:
+      title: ''
+      type: object
+      allOf:
+        - $ref: '#/components/schemas/PaymentMethodInfo'
+        - type: object
+          required:
+            - routingNumber
+            - maskedAccountNumber
+            - responseCode
+            - returns
+          properties:
+            routingNumber:
+              type: string
+            maskedAccountNumber:
+              type: string
+            responseCode:
+              $ref: '#/components/schemas/EFT_ResponseCode'
+            returns:
+              type: array
+              items:
+                $ref: '#/components/schemas/ElectronicFundsTransferReturn'
+
+    # Cash
+
+    RefundException:
+      title: RefundException
+      type: object
+      required:
+        - refundExceptionId
+        - refundExceptionCode
+        - refundExceptionMessage
+        - refundExceptionTimestamp
+        - refundExceptionHandled
+      properties:
+        refundExceptionId:
+          type: integer
+          format: int64
+        refundExceptionCode:
+          $ref: '#/components/schemas/RefundExceptionCode'
+        refundExceptionMessage:
+          type: string
+        refundExceptionTimestamp:
+          type: string
+          format: date-time
+        refundExceptionHandled:
+          type: boolean
+
+    RefundTransaction:
+      title: RefundTransaction
+      type: object
+      properties:
+        chargeback:
+          $ref: '#/components/schemas/Refund'
+        transaction:
+          $ref: '#/components/schemas/Transaction'
+
+    ChargebackTransaction:
+      title: ChargebackTransaction
+      type: object
+      properties:
+        chargeback:
+          $ref: '#/components/schemas/CreditCardChargeback'
+        transaction:
+          $ref: '#/components/schemas/Transaction'
+
+    CreditCardChargebackEvent:
+      title: CreditCardChargebackEvent
+      type: object
+      required:
+        - chargebackEventType
+        - chargebackEventDate
+      properties:
+        chargebackEventType:
+          $ref: '#/components/schemas/ChargebackStatus'
+        chargebackEventTimestamp:
+          type: string
+          format: date-time
+
+    #  the flow of a chargeback:
+    #    • Created
+    #    - Charter decides whether to: Accept or Challenge
+    #    -- if accept, mooney is returned
+    #    -- if challenge, await mediation by bank
+    #
+    #    • Resolution
+    #    - amount (positive amount is money away from Charter, negative amount is money moving to Charter)
+    #
+    #    • Second Chargeback Created
+    #    - Auto accept
+
+    CreditCardChargeback:
+      title: CreditCardChargeback
+      type: object
+      required:
+        - cpsTransId
+        - sequenceNumber
+        - chargebackStatus
+        - chargebackInitiatedDate
+        - chargebackAmount
+        - responseDueDate
+        - reasonCode
+        - events
+      properties:
+        cpsTransId:
+          type: integer
+          format: int64
+        sequenceNumber:
+          type: integer
+          format: int64
+        allocations:
+          nullable: true
+          type: array
+          items:
+            $ref: '#/components/schemas/Allocation'
+        chargebackResult:
+          nullable: true
+          $ref: '#/components/schemas/ChargebackResult'
+        chargebackStatus:
+          $ref: '#/components/schemas/ChargebackStatus'
+        chargebackInitiatedDate:
+          type: string
+          format: date-time
+        chargebackAmount:
+          type: integer
+          format: int64
+        responseDueDate:
+          type: string
+          format: date-time
+        reasonCode:
+          $ref: '#/components/schemas/ChargebackReasonCode'
+        events:
+          type: array
+          items:
+            $ref: '#/components/schemas/CreditCardChargebackEvent'
+
+    ElectronicFundsTransferReturn:
+      title: ElectronicFundsTransferReturn
+      type: object
+      required:
+        - returnDate
+        - returnAmount
+        - returnReasonCode
+        - returnFee
+      properties:
+        returnTimestamp:
+          type: string
+          format: date-time
+        returnAmount:
+          type: number
+          format: float
+        returnReasonCode:
+          $ref: '#/components/schemas/EFTReturnReasonCode'
+        # something to do with Forte applying a fee
+        returnFee:
+          type: number
+          format: float
+
+    Allocation:
+      title: Allocation
+      type: object
+      required:
+        - scDivId
+        - ban
+        - amount
+      properties:
+        scDivId:
+          type: number
+          format: int32
+        ban:
+          type: number
+          format: int64
+        amount:
+          type: number
+          format: float
+
+    Refund:
+      title: Refund
+      type: object
+      required:
+        - cpsTransId
+        - date
+        - amount
+        - refundPayment
+        - allocations
+        - requestType
+        - reasonCode
+        - status
+        - notes
+        - approver
+      properties:
+        cpsTransId:
+          type: number
+          format: int32
+        timestamp:
+          type: string
+          format: date-time
+        amount:
+          type: number
+          format: float
+        refundPayment:
+          $ref: '#/components/schemas/PaymentInfo'
+        allocations:
+          type: array
+          items:
+            $ref: '#/components/schemas/Allocation'
+        requestType:
+          $ref: '#/components/schemas/RefundRequestType'
+        reasonCode:
+          $ref: '#/components/schemas/RefundReasonCode'
+        status:
+          $ref: '#/components/schemas/PaymentExceptionsStatus'
+        notes:
+          type: string
+        approver:
+          $ref: '#/components/schemas/User'
+
+    Payment:
+      title: Payment
+      type: object
+      required:
+        - cpsTransId
+        - date
+        - amount
+        - payment
+        - status
+        - allocations
+      properties:
+        cpsTransId:
+          type: number
+          format: int32
+        timestamp:
+          type: string
+          format: date-time
+        amount:
+          type: number
+          format: float
+        payment:
+          $ref: '#/components/schemas/PaymentInfo'
+        status:
+          $ref: '#/components/schemas/TransactionStatus'
+        allocations:
+          type: array
+          items:
+            $ref: '#/components/schemas/Allocation'
+
+    Transaction:
+      title: Transaction
+      type: object
+      required:
+        - scDivId
+        - ban
+        - token
+        - billerInstanceId
+        - paymentTransaction
+        - refunds
+      properties:
+        scDivId:
+          type: number
+          format: int32
+        ban:
+          type: number
+          format: int32
+        token:
+          type: string #???
+        billerInstanceId:
+          type: string #???
+        paymentTransaction:
+          $ref: '#/components/schemas/Payment'
+        refunds:
+          $ref: '#/components/schemas/Refunds'
+
+    # Sebastian, is this right?
+    Refunds:
+      type: object
+      description: A keyed map of Refund objects.
+      additionalProperties:
+        $ref: "#/components/schemas/Refund"
+
+    RefundType:
+      type: object
+      description: Type of Refund and it's weighting
+      required:
+        - name
+        - weight
+      properties:
+        name:
+          type: string
+        weight:
+          type: number
+          format: float
+
+    # Enums
+
+    TransactionStatus:
+      type: string
+      enum:
+        - COMPLETE
+        - FULLY_REFUNDED
+        - PARTIALLY_REFUNDED
+        - REFUND_IN_PROGRESS
+        - REFUND_REJECTED
+        - CHARGEBACK_IN_PROGRESS
+
+    PaymentExceptionsStatus:
+      type: string
+      enum:
+        - PENDING_APPROVAL
+        - APPROVED
+        - REJECTED
+        - COMPLETE
+        - EXCEPTION
+        #PENDING -- Not yet implemented: because these commented out states cannot be reached right now
+        #SUBMITTED
+        #REVIEWED
+
+    RefundExceptionCode:
+      type: string
+      enum:
+        - EFT_ACCOUNT_CLOSED
+
+    PaymentMethod:
+      type: string
+      enum:
+        - CC
+        - EFT
+        - CASH
+
+    PaymentDepositType:
+      type: string
+      enum:
+        - DEPOSIT
+        - CONDITIONAL_DEPOSIT
+
+    RefundRequestType:
+      type: string
+      enum:
+        - CUSTOMER_SATISFACTION
+        - DUPLICATE_PAYMENT
+        - OVERPAYMENT
+        - SERVICE_DISRUPTION
+
+    RefundReasonCode:
+      type: string
+      enum:
+        - DUPLICATE_PAYMENT
+        - OVERPAYMENT
+        - SLA
+        - DISCRETIONARY
+
+    CC_ResponseCode:
+      type: string
+      enum:
+        - PASS
+        - FAIL
+
+    CC_AVS_ResponseCode:
+      type: string
+      enum:
+        - PASS
+        - FAIL
+
+    CC_CVV_ResponseCode:
+      type: string
+      enum:
+        - PASS
+        - FAIL
+
+    EFT_ResponseCode:
+      type: string
+      enum:
+        - PASS
+        - FAIL
+
+    ChargebackResult:
+      type: string
+      enum:
+        - WON
+        - LOST
+
+    ChargebackStatus:
+      type: string
+      enum:
+        - INITIATED
+        - RESPONSE_NEEDED
+        - REPRESENTMENT
+        - IN_REVIEW
+        - FINALIZED
+
+    ChargebackReasonCode:
+      type: string
+      enum:
+        - FRAUD
+        - AUTHORIZATION
+        - CRIMINAL_FRAUD
+        - FRAUD
+        - FRIENDLY_FRAUD
+        - MERCHANT_ERROR
+        - PROCESSING_ERROR
+
+    EFTReturnReasonCode:
+      type: string
+      enum:
+        - INSUFFICIENT_FUNDS
+        - ACCOUNT_CLOSED
+        - NO_ACCOUNT
+        - INVALID_ACCOUNT_NUMBER
+        - AUTHORIZATION_REVOKED
+        - PAYMENT_STOPPED
+        - INVALID_ROUTING_NUMBER
+        - NON_TRANSACTION_ACCOUNT
+        # there are A LOT more reason codes that need to be added here

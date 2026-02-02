@@ -1,0 +1,9 @@
+stages:
+  - Build
+  - deploy
+include:
+  component: ${SPECFLOW_PATH_SPS}/ci-cd-components/maven/main@${MVN_CICD_RELEASE_VERSION}
+  inputs:
+    runner-tag: "shared-blue-cde"
+    maven_cli_opts: "-s settings.xml"
+    skip_tests: true # Set to false to run tests

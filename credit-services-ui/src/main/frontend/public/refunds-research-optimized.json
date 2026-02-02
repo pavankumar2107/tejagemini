@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "transId": "O343447",
+      "date": "2022-05-26T12:56:25.661Z",
+      "amount": 580.56,
+      "name": "test test",
+      "paymentType": "CARD",
+      "lastFour": "4448",
+      "frequency": "OTP",
+      "status": "COMPLETE",
+      "channel": "Gateway",
+      "allocations": [
+        {
+          "billingAccountNumber": "1300093001",
+          "spectrumCoreDivisionId": "MSP.001",
+          "soloAccountNumber": null,
+          "identity": null
+        },
+        {
+          "billingAccountNumber": "8345780013963271",
+          "spectrumCoreDivisionId": "CHTR.8345",
+          "soloAccountNumber": null,
+          "identity": null
+        }
+      ],
+      "reloadableCard": false,
+      "prepaid": true,
+      "refunds": true,
+      "returns": null,
+      "misapplied": null,
+      "chargebacks": null,
+      "exceptionStatus": null,
+      "purgeFlag": false,
+      "refundableFlag": true,
+      "priorReturnFlag": false,
+      "chargebackInProgress": true,
+      "hasActiveRefundException": true,
+      "hasRefundException": false
+    }
+  ],
+  "moreRecordsAreAvailable": false
+}

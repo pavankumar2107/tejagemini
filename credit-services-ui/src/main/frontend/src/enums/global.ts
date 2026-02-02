@@ -1,0 +1,7 @@
+export enum Role {
+	AGENT,
+	SPECIALIST,
+	SENIOR_SPECIALIST,
+	SUPERVISOR,
+	ADMIN
+}

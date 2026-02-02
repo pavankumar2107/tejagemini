@@ -1,0 +1,57 @@
+.log-item {
+	border-radius: 5px;
+	border: 1px solid #d8d8d8;
+	overflow: hidden
+}
+.log-hr {
+	margin-top: 0.5rem;
+}
+.log-item .split-container {
+	position: relative;
+	height: 24px;
+}
+.log-item .split.split-right {
+	display: inline-block;
+	//width: 50%;
+	text-align: right;
+
+	position: absolute;
+    background-color: #cecece;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    top: -11px;
+    right: -10px;
+    color: #191919;
+    width: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.log-item .split.split-left {
+	font-family: "Spectrum Bold", Verdana, sans-serif;
+	display: inline-block;
+	//width: 50%;
+	text-align: left;
+
+	position: absolute;
+    background-color: #4a4a4a;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    top: -11px;
+    left: -10px;
+    color: white;
+    width: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.log-item textarea {
+	width: 100%;
+    border-radius: 5px;
+}
+
+.log-item.hide {
+	display: none;
+}
+.log-item.show {
+	display: block;
+}

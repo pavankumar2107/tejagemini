@@ -1,0 +1,8 @@
+apiVersion: v2
+appVersion: 0.0.0
+metadata: 
+description: Credit Services UI
+name: credit-services-ui
+fullname: credit-services-ui
+type: application
+version: 0.0.0

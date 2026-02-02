@@ -1,0 +1,24 @@
+{
+	"body": [
+		{
+			"cpsTransId": 1123456,
+			"name": "Demo Attachment #1.jpg",
+			"download_URL": "/public/demo-downloads/demo-img.jpg",
+			"size": 80843,
+			"date_uploaded": "2020-01-07T19:49:17Z",
+			"uploader_uid": 0,
+			"uploader_name": "Sebastian King",
+			"comments": ""
+		},
+		{
+			"cpsTransId": 1123456,
+			"name": "Another Demo Attachment.jpg",
+			"download_URL": "/public/demo-downloads/demo-img.jpg",
+			"size": 80843,
+			"date_uploaded": "2020-01-06T19:49:17Z",
+			"uploader_uid": 0,
+			"uploader_name": "Sebastian King",
+			"comments": "This is an attachment with notes and comments added to it, etc."
+		}
+	]
+}

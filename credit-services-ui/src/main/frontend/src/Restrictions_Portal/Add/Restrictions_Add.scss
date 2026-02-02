@@ -1,0 +1,32 @@
+.account-check {
+    display: none;
+    position: absolute;
+    left: -30px;
+    top: -3px;
+}
+
+.account-check.success,
+.account-check.fail {
+    font-size: 30pt;
+}
+
+.division-id-selection {
+    > span:first-child {
+        width: 100%;
+    }
+
+    .no-accounts-found {
+        padding: 10px;
+    }
+    
+    .input-group {
+        > span:last-child {
+            flex: 1;
+            background-color: white;
+        }
+    }
+}
+
+.invalid-reason-message {
+    color: red
+}

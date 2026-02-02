@@ -1,0 +1,61 @@
+{
+	"body":	[
+		{
+			"events": [{
+				"timestamp": "",
+				"action": "",
+				"note": "",
+				"user": null
+			}],
+			"billingAccountNumber": "8612309122",
+			"scDivId": "CHTR.5611",
+			"soloAccountId": "123512",
+			"icomsSite": "test",
+			"icomsCompany": "test",
+			"icomsDivision": "test",
+			"icomsFranchise": "test",
+			"icomsDbName": "test",
+			"startDate": "2021-05-09T15:32:32Z",
+			"endDate": "2021-05-11T15:32:32Z",
+			"spsTransId": "R1002",
+			"type": "CC",
+			"reason": "CHARGEBACK"
+		},
+		{
+			"events": [{
+				"timestamp": "2021-05-09T13:32:32Z",
+				"action": "CREATED",
+				"note": "test note",
+				"user": {
+					"ID": 132,
+					"name": {
+						"forename": "Jason",
+						"surname": "Donovan",
+						"middle_name": null,
+						"combined_name": "Jason Donovan"
+					},
+					"email_address": "c-test@charter.com"
+				}
+			}],
+			"billingAccountNumber": "8612309122",
+			"scDivId": "CHTR.5611",
+			"soloAccountId": "123512",
+			"icomsSite": "test",
+			"icomsCompany": "test",
+			"icomsDivision": "test",
+			"icomsFranchise": "test",
+			"icomsDbName": "test",
+			"startDate": "2021-05-09T13:32:32Z",
+			"endDate": "2022-05-12T13:32:32Z",
+			"spsTransId": "R1000",
+			"type": "CC",
+			"reason": "FAILED_PAYMENT_X2"
+		}
+	],
+	"page": 1,
+	"pageSize": 10,
+	"totalResults": 2,
+	"hasPrevPage": false,
+	"hasNextPage": false,
+	"maxPage": 1
+}

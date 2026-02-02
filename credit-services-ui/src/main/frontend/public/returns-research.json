@@ -1,0 +1,1947 @@
+{
+	"body": [
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116770",
+				"providerRefTransId": "O116770",
+				"timestamp": "2023-10-31T21:38:28.377294Z",
+				"amount": 112,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "TEST"
+				},
+				"payment": {
+					"spmId": "1878868",
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "TEST",
+						"routingNumber": "121000358",
+						"maskedAccountNumber": "6789",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 112,
+							"exceptionId": null,
+							"originalTransId": "O116770",
+							"allocations": [
+								{
+									"originalAmount": 112,
+									"scDivId": "CHTR.8345",
+									"ban": "8345780910253669",
+									"amount": 112,
+									"billerInstanceId": "3669",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5449",
+							"cpsTransId": "O116770",
+							"originalTransactionDate": "2023-11-01",
+							"returnStatus": "PROCESSING",
+							"returnType": "NSF",
+							"returnTimestamp": "2023-11-01T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 112,
+							"returnAmountCollected": null,
+							"returnReasonCode": "R01",
+							"returnFee": 0,
+							"returnFeeCollected": null,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-11-01T19:40:46.347365Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "11-01-2023-ui-uploaded-1698867642403.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "CHTR.8345",
+						"ban": "8345780910253669",
+						"amount": 112,
+						"billerInstanceId": "3669",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116769",
+				"providerRefTransId": "O116769",
+				"timestamp": "2023-10-31T21:38:28.096829Z",
+				"amount": 111,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "TEST"
+				},
+				"payment": {
+					"spmId": "1878868",
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "TEST",
+						"routingNumber": "121000358",
+						"maskedAccountNumber": "6789",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 111,
+							"exceptionId": null,
+							"originalTransId": "O116769",
+							"allocations": [
+								{
+									"originalAmount": 111,
+									"scDivId": "CHTR.8345",
+									"ban": "8345780910253669",
+									"amount": 111,
+									"billerInstanceId": "3669",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "FAILED",
+											"createdTimestamp": "2023-11-01T19:35:44.274080Z",
+											"sentTimestamp": "2023-11-01T19:35:47.844747Z",
+											"acknowledgedTimestamp": null,
+											"correlationId": "8b74e9c4-1314-4011-bfa9-e7cb358e115b"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5447",
+							"cpsTransId": "O116769",
+							"originalTransactionDate": "2023-11-01",
+							"returnStatus": "COMPLETE",
+							"returnType": "NSF",
+							"returnTimestamp": "2023-11-01T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 111,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R01",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-11-01T19:35:44.319037Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "COMPLETE",
+									"returnFileName": "11-01-2023-ui-uploaded-1698867339449.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-11-01T19:35:43.221126Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "11-01-2023-ui-uploaded-1698867339449.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "CHTR.8345",
+						"ban": "8345780910253669",
+						"amount": 111,
+						"billerInstanceId": "3669",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116788",
+				"providerRefTransId": "O116788",
+				"timestamp": "2023-10-31T21:38:27.799621Z",
+				"amount": 110,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "TEST"
+				},
+				"payment": {
+					"spmId": "1878868",
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "TEST",
+						"routingNumber": "121000358",
+						"maskedAccountNumber": "6789",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 110,
+							"exceptionId": null,
+							"originalTransId": "O116788",
+							"allocations": [
+								{
+									"originalAmount": 110,
+									"scDivId": "CHTR.8345",
+									"ban": "8345780910253669",
+									"amount": 110,
+									"billerInstanceId": "3669",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "FAILED",
+											"createdTimestamp": "2023-11-01T19:29:32.875876Z",
+											"sentTimestamp": "2023-11-01T19:29:33.452806Z",
+											"acknowledgedTimestamp": null,
+											"correlationId": "1e7af36e-a910-4ccd-a258-ea0cbb52d9e7"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5433",
+							"cpsTransId": "O116788",
+							"originalTransactionDate": "2023-11-01",
+							"returnStatus": "COMPLETE",
+							"returnType": "ADMIN",
+							"returnTimestamp": "2023-11-01T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 110,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R18",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-11-01T19:29:32.915895Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R18",
+									"returnStatus": "COMPLETE",
+									"returnFileName": "11-01-2023-ui-uploaded-1698866968586.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-11-01T19:29:31.979615Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R18",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "11-01-2023-ui-uploaded-1698866968586.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "CHTR.8345",
+						"ban": "8345780910253669",
+						"amount": 110,
+						"billerInstanceId": "3669",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116787",
+				"providerRefTransId": "O116787",
+				"timestamp": "2023-10-31T21:38:28.937246Z",
+				"amount": 109,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "TEST"
+				},
+				"payment": {
+					"spmId": "1878868",
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "TEST",
+						"routingNumber": "121000358",
+						"maskedAccountNumber": "6789",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 109,
+							"exceptionId": null,
+							"originalTransId": "O116787",
+							"allocations": [
+								{
+									"originalAmount": 109,
+									"scDivId": "CHTR.8345",
+									"ban": "8345780910253669",
+									"amount": 109,
+									"billerInstanceId": "3669",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5431",
+							"cpsTransId": "O116787",
+							"originalTransactionDate": "2023-11-01",
+							"returnStatus": "PROCESSING",
+							"returnType": "NSF",
+							"returnTimestamp": "2023-11-01T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 109,
+							"returnAmountCollected": null,
+							"returnReasonCode": "R01",
+							"returnFee": 0,
+							"returnFeeCollected": null,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-11-01T19:28:32.399150Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "11-01-2023-ui-uploaded-1698866908964.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "CHTR.8345",
+						"ban": "8345780910253669",
+						"amount": 109,
+						"billerInstanceId": "3669",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116771",
+				"providerRefTransId": "O116771",
+				"timestamp": "2023-10-31T21:38:28.656208Z",
+				"amount": 1080,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "TEST"
+				},
+				"payment": {
+					"spmId": "1878868",
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "TEST",
+						"routingNumber": "121000358",
+						"maskedAccountNumber": "6789",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 1080,
+							"exceptionId": null,
+							"originalTransId": "O116771",
+							"allocations": [
+								{
+									"originalAmount": 1080,
+									"scDivId": "CHTR.8345",
+									"ban": "8345780910253669",
+									"amount": 1080,
+									"billerInstanceId": "3669",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "FAILED",
+											"createdTimestamp": "2023-11-01T19:24:56.407781Z",
+											"sentTimestamp": "2023-11-01T19:24:57.351766Z",
+											"acknowledgedTimestamp": null,
+											"correlationId": "8050e8de-c06e-4c0a-9759-b477e9d7d861"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5427",
+							"cpsTransId": "O116771",
+							"originalTransactionDate": "2023-11-01",
+							"returnStatus": "COMPLETE",
+							"returnType": "NSF",
+							"returnTimestamp": "2023-11-01T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 1080,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R01",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-11-01T19:24:56.451090Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "COMPLETE",
+									"returnFileName": "11-01-2023-ui-uploaded-1698866689620.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-11-01T19:24:54.689678Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "11-01-2023-ui-uploaded-1698866689620.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "CHTR.8345",
+						"ban": "8345780910253669",
+						"amount": 1080,
+						"billerInstanceId": "3669",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116549",
+				"providerRefTransId": "O116549",
+				"timestamp": "2023-09-26T16:50:03.119532Z",
+				"amount": 88,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "QA AuM TEST"
+				},
+				"payment": {
+					"spmId": null,
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "QA AuM TEST",
+						"routingNumber": "021000128",
+						"maskedAccountNumber": "8963",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 88,
+							"exceptionId": null,
+							"originalTransId": "O116549",
+							"allocations": [
+								{
+									"originalAmount": 88,
+									"scDivId": "TWS.8348",
+									"ban": "8348100014110078",
+									"amount": 88,
+									"billerInstanceId": "0078",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "NOTIFIED",
+											"createdTimestamp": "2023-10-30T14:05:57.223973Z",
+											"sentTimestamp": "2023-10-30T14:05:57.820380Z",
+											"acknowledgedTimestamp": "2023-10-30T14:05:58.276690Z",
+											"correlationId": "e4dd36af-f8b1-4541-aa1e-bfe7fad243be"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5372",
+							"cpsTransId": "O116549",
+							"originalTransactionDate": "2023-10-26",
+							"returnStatus": "COMPLETE",
+							"returnType": "ADMIN",
+							"returnTimestamp": "2023-10-26T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 88,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R15",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-10-30T14:05:57.263773Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R15",
+									"returnStatus": "COMPLETE",
+									"returnFileName": "10-30-2023-ui-uploaded-1698674754077.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-10-30T14:05:56.184442Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R15",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "10-30-2023-ui-uploaded-1698674754077.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100014110078",
+						"amount": 88,
+						"billerInstanceId": "0078",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116543",
+				"providerRefTransId": "O116543",
+				"timestamp": "2023-09-27T22:50:02.264545Z",
+				"amount": 10005,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "Tester"
+				},
+				"payment": {
+					"spmId": "1858820",
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "Tester",
+						"routingNumber": "041215537",
+						"maskedAccountNumber": "5312",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 10005,
+							"exceptionId": null,
+							"originalTransId": "O116543",
+							"allocations": [
+								{
+									"originalAmount": 10005,
+									"scDivId": "TWS.8348",
+									"ban": "8348100014102562",
+									"amount": 10005,
+									"billerInstanceId": "2562",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "WAITING",
+											"createdTimestamp": "2023-10-29T11:23:50.643229Z",
+											"sentTimestamp": "2023-10-29T11:23:51.092568Z",
+											"acknowledgedTimestamp": null,
+											"correlationId": "b544245d-6e42-420c-b505-633bc544698f"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5292",
+							"cpsTransId": "O116543",
+							"originalTransactionDate": "2023-09-27",
+							"returnStatus": "COMPLETE",
+							"returnType": "ADMIN",
+							"returnTimestamp": "2023-09-27T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 10005,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R05",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": {
+								"handled": true,
+								"handledBy": {
+									"name": {
+										"forename": "Phani Ramakrishna Sravan",
+										"surname": "Kantimahanthi",
+										"combined_name": "Kantimahanthi, Phani Ramakrishna Sravan"
+									},
+									"ID": "P3167161",
+									"email_address": "PhaniRamakrishnaSravan.Kantimahanthi@charter.com"
+								},
+								"handledNotes": "Testing in SIT for biller notifications"
+							},
+							"events": [
+								{
+									"returnEventTimestamp": "2023-10-29T11:23:50.544119Z",
+									"returnSource": "Signifies this return exception record was approved",
+									"returnReason": "R05",
+									"returnStatus": "COMPLETE",
+									"returnFileName": "09-28-2023-ui-uploaded-1695933396412.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-09-28T20:36:39.690310Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R05",
+									"returnStatus": "NOT_RECOVERED",
+									"returnFileName": "09-28-2023-ui-uploaded-1695933396412.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-09-28T20:36:39.023249Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R05",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "09-28-2023-ui-uploaded-1695933396412.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100014102562",
+						"amount": 10005,
+						"billerInstanceId": "2562",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116617",
+				"providerRefTransId": "O116617",
+				"timestamp": "2023-09-27T09:15:08.224712Z",
+				"amount": 76,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "QA AuM TEST"
+				},
+				"payment": {
+					"spmId": null,
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "QA AuM TEST",
+						"routingNumber": "021000128",
+						"maskedAccountNumber": "8963",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 76,
+							"exceptionId": null,
+							"originalTransId": "O116617",
+							"allocations": [
+								{
+									"originalAmount": 76,
+									"scDivId": "TWS.8348",
+									"ban": "8348100014111589",
+									"amount": 76,
+									"billerInstanceId": "1589",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "NOTIFIED",
+											"createdTimestamp": "2023-10-27T23:37:44.618539Z",
+											"sentTimestamp": "2023-10-27T23:37:45.477201Z",
+											"acknowledgedTimestamp": "2023-10-27T23:37:46.142588Z",
+											"correlationId": "5865503f-80ec-4dea-aec8-0f5ee38be995"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5370",
+							"cpsTransId": "O116617",
+							"originalTransactionDate": "2023-09-27",
+							"returnStatus": "COMPLETE",
+							"returnType": "ADMIN",
+							"returnTimestamp": "2023-09-27T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 76,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R04",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-10-27T23:37:44.659483Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R04",
+									"returnStatus": "COMPLETE",
+									"returnFileName": "10-27-2023-ui-uploaded-1698449860622.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-10-27T23:37:43.228046Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R04",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "10-27-2023-ui-uploaded-1698449860622.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100014111589",
+						"amount": 76,
+						"billerInstanceId": "1589",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116547",
+				"providerRefTransId": "O116547",
+				"timestamp": "2023-09-27T09:15:06.789813Z",
+				"amount": 35,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "QA AuM TEST"
+				},
+				"payment": {
+					"spmId": "1878876",
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "QA AuM TEST",
+						"routingNumber": "021000128",
+						"maskedAccountNumber": "8963",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 35,
+							"exceptionId": null,
+							"originalTransId": "O116547",
+							"allocations": [
+								{
+									"originalAmount": 35,
+									"scDivId": "TWS.8348",
+									"ban": "8348100014110078",
+									"amount": 35,
+									"billerInstanceId": "0078",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "NOTIFIED",
+											"createdTimestamp": "2023-10-27T17:02:22.975312Z",
+											"sentTimestamp": "2023-10-27T17:02:23.524857Z",
+											"acknowledgedTimestamp": "2023-10-27T17:02:23.978674Z",
+											"correlationId": "cb3d75f9-16f4-425a-9e07-180009c622dc"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5417",
+							"cpsTransId": "O116547",
+							"originalTransactionDate": "2023-09-27",
+							"returnStatus": "COMPLETE",
+							"returnType": "ADMIN",
+							"returnTimestamp": "2023-09-27T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 35,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R17",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-10-27T17:02:23.015683Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R17",
+									"returnStatus": "COMPLETE",
+									"returnFileName": "10-27-2023-ui-uploaded-1698426139782.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-10-27T17:02:22.048578Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R17",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "10-27-2023-ui-uploaded-1698426139782.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100014110078",
+						"amount": 35,
+						"billerInstanceId": "0078",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116545",
+				"providerRefTransId": "O116545",
+				"timestamp": "2023-09-27T22:50:02.043300Z",
+				"amount": 10007,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "Tester"
+				},
+				"payment": {
+					"spmId": "1858820",
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "Tester",
+						"routingNumber": "041215537",
+						"maskedAccountNumber": "5312",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 10007,
+							"exceptionId": null,
+							"originalTransId": "O116545",
+							"allocations": [
+								{
+									"originalAmount": 10007,
+									"scDivId": "TWS.8348",
+									"ban": "8348100014102562",
+									"amount": 10007,
+									"billerInstanceId": "2562",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5415",
+							"cpsTransId": "O116545",
+							"originalTransactionDate": "2023-09-27",
+							"returnStatus": "NOT_RECOVERED",
+							"returnType": "NSF",
+							"returnTimestamp": "2023-09-27T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 10007,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R01",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": {
+								"handled": false,
+								"handledBy": null,
+								"handledNotes": null
+							},
+							"events": [
+								{
+									"returnEventTimestamp": "2023-10-27T17:00:47.863152Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "NOT_RECOVERED",
+									"returnFileName": "10-27-2023-ui-uploaded-1698426044176.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-10-27T17:00:46.976883Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "10-27-2023-ui-uploaded-1698426044176.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100014102562",
+						"amount": 10007,
+						"billerInstanceId": "2562",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116590",
+				"providerRefTransId": "O116590",
+				"timestamp": "2023-09-27T09:15:06.379013Z",
+				"amount": 74,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "QA AuM TEST"
+				},
+				"payment": {
+					"spmId": null,
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "QA AuM TEST",
+						"routingNumber": "021000128",
+						"maskedAccountNumber": "8963",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 74,
+							"exceptionId": null,
+							"originalTransId": "O116590",
+							"allocations": [
+								{
+									"originalAmount": 74,
+									"scDivId": "TWS.8348",
+									"ban": "8348100040263008",
+									"amount": 74,
+									"billerInstanceId": "3008",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "NOTIFIED",
+											"createdTimestamp": "2023-10-27T16:59:16.050894Z",
+											"sentTimestamp": "2023-10-27T16:59:16.619564Z",
+											"acknowledgedTimestamp": "2023-10-27T16:59:17.127058Z",
+											"correlationId": "c6accef4-22d7-4979-ba73-9c7c2b09668d"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5413",
+							"cpsTransId": "O116590",
+							"originalTransactionDate": "2023-09-27",
+							"returnStatus": "COMPLETE",
+							"returnType": "ADMIN",
+							"returnTimestamp": "2023-09-27T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 74,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R03",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-10-27T16:59:16.090184Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R03",
+									"returnStatus": "COMPLETE",
+									"returnFileName": "10-27-2023-ui-uploaded-1698425953284.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-10-27T16:59:15.328751Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R03",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "10-27-2023-ui-uploaded-1698425953284.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100040263008",
+						"amount": 74,
+						"billerInstanceId": "3008",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116559",
+				"providerRefTransId": "O116559",
+				"timestamp": "2023-09-27T09:15:07.401748Z",
+				"amount": 62,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "QA AuM TEST"
+				},
+				"payment": {
+					"spmId": "1878876",
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "QA AuM TEST",
+						"routingNumber": "021000128",
+						"maskedAccountNumber": "8963",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 62,
+							"exceptionId": null,
+							"originalTransId": "O116559",
+							"allocations": [
+								{
+									"originalAmount": 62,
+									"scDivId": "TWS.8348",
+									"ban": "8348100014110078",
+									"amount": 62,
+									"billerInstanceId": "0078",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5411",
+							"cpsTransId": "O116559",
+							"originalTransactionDate": "2023-09-27",
+							"returnStatus": "PROCESSING",
+							"returnType": "NSF",
+							"returnTimestamp": "2023-09-27T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 62,
+							"returnAmountCollected": null,
+							"returnReasonCode": "R01",
+							"returnFee": 0,
+							"returnFeeCollected": null,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-10-27T16:54:10.007876Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "10-27-2023-ui-uploaded-1698425647398.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100014110078",
+						"amount": 62,
+						"billerInstanceId": "0078",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116582",
+				"providerRefTransId": "O116582",
+				"timestamp": "2023-09-27T09:15:09.421292Z",
+				"amount": 46,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "QA AuM TEST"
+				},
+				"payment": {
+					"spmId": null,
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "QA AuM TEST",
+						"routingNumber": "021000128",
+						"maskedAccountNumber": "8963",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 46,
+							"exceptionId": null,
+							"originalTransId": "O116582",
+							"allocations": [
+								{
+									"originalAmount": 46,
+									"scDivId": "TWS.8348",
+									"ban": "8348100014111589",
+									"amount": 46,
+									"billerInstanceId": "1589",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "NOTIFIED",
+											"createdTimestamp": "2023-10-27T16:45:03.360027Z",
+											"sentTimestamp": "2023-10-27T16:45:04.179344Z",
+											"acknowledgedTimestamp": "2023-10-27T16:45:04.543693Z",
+											"correlationId": "83f6974d-2ea5-4c15-b980-694b4283e0a4"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5409",
+							"cpsTransId": "O116582",
+							"originalTransactionDate": "2023-09-27",
+							"returnStatus": "NOT_RECOVERED",
+							"returnType": "NSF",
+							"returnTimestamp": "2023-09-27T00:00:00Z",
+							"forteReturnTimestamp": "2022-07-22T00:00:00Z",
+							"returnAmount": 46,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R01",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-10-27T16:45:03.276858Z",
+									"returnSource": "Signifies this return came from Forte failures",
+									"returnReason": "R01",
+									"returnStatus": "NOT_RECOVERED",
+									"returnFileName": "SPSEFTReturns10212023.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-10-27T14:53:09.356223Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "10-27-2023-ui-uploaded-1698418387688.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100014111589",
+						"amount": 46,
+						"billerInstanceId": "1589",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116570",
+				"providerRefTransId": "O116570",
+				"timestamp": "2023-09-27T09:15:09.621296Z",
+				"amount": 85,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "QA AuM TEST"
+				},
+				"payment": {
+					"spmId": null,
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "QA AuM TEST",
+						"routingNumber": "021000128",
+						"maskedAccountNumber": "8963",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 85,
+							"exceptionId": null,
+							"originalTransId": "O116570",
+							"allocations": [
+								{
+									"originalAmount": 85,
+									"scDivId": "TWS.8348",
+									"ban": "8348100014110078",
+									"amount": 85,
+									"billerInstanceId": "0078",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "NOTIFIED",
+											"createdTimestamp": "2023-10-27T14:38:27.284428Z",
+											"sentTimestamp": "2023-10-27T14:38:28.150166Z",
+											"acknowledgedTimestamp": "2023-10-27T14:38:28.612374Z",
+											"correlationId": "17f4f502-94b1-4877-85e1-04589b0ebd5a"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5407",
+							"cpsTransId": "O116570",
+							"originalTransactionDate": "2023-09-27",
+							"returnStatus": "COMPLETE",
+							"returnType": "ADMIN",
+							"returnTimestamp": "2023-09-27T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 85,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R03",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-10-27T14:38:27.332989Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R03",
+									"returnStatus": "COMPLETE",
+									"returnFileName": "10-27-2023-ui-uploaded-1698417503179.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-10-27T14:38:25.899467Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R03",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "10-27-2023-ui-uploaded-1698417503179.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100014110078",
+						"amount": 85,
+						"billerInstanceId": "0078",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116653",
+				"providerRefTransId": "O116653",
+				"timestamp": "2023-09-28T18:50:02.912886Z",
+				"amount": 100,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "QA M TEST"
+				},
+				"payment": {
+					"spmId": null,
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "QA M TEST",
+						"routingNumber": "053000219",
+						"maskedAccountNumber": "2256",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 100,
+							"exceptionId": null,
+							"originalTransId": "O116653",
+							"allocations": [
+								{
+									"originalAmount": 100,
+									"scDivId": "CHTR.8245",
+									"ban": "8245116815796315",
+									"amount": 100,
+									"billerInstanceId": "6315",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "NOTIFIED",
+											"createdTimestamp": "2023-10-19T19:30:02.962553Z",
+											"sentTimestamp": "2023-10-19T19:30:04.250850Z",
+											"acknowledgedTimestamp": "2023-10-19T19:30:05.459812Z",
+											"correlationId": "3e1c6027-ae46-4578-8b5a-5e1e035310af"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5327",
+							"cpsTransId": "O116653",
+							"originalTransactionDate": "2023-09-28",
+							"returnStatus": "NOT_RECOVERED",
+							"returnType": "NSF",
+							"returnTimestamp": "2023-09-28T00:00:00Z",
+							"forteReturnTimestamp": "2022-07-22T00:00:00Z",
+							"returnAmount": 100,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R01",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-10-19T19:30:02.871157Z",
+									"returnSource": "Signifies this return came from Forte failures",
+									"returnReason": "R01",
+									"returnStatus": "NOT_RECOVERED",
+									"returnFileName": "SPSEFTReturns10192023.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-10-19T18:26:05.425653Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "10-19-2023-ui-uploaded-1697739963330.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "CHTR.8245",
+						"ban": "8245116815796315",
+						"amount": 100,
+						"billerInstanceId": "6315",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116544",
+				"providerRefTransId": "O116544",
+				"timestamp": "2023-09-27T22:50:02.466122Z",
+				"amount": 10006,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "Tester"
+				},
+				"payment": {
+					"spmId": "1858820",
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "Tester",
+						"routingNumber": "041215537",
+						"maskedAccountNumber": "5312",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 10006,
+							"exceptionId": null,
+							"originalTransId": "O116544",
+							"allocations": [
+								{
+									"originalAmount": 10006,
+									"scDivId": "TWS.8348",
+									"ban": "8348100014102562",
+									"amount": 10006,
+									"billerInstanceId": "2562",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [
+										{
+											"notificationType": "RETURN_ADJ",
+											"billerNotificationStatus": "NOTIFIED",
+											"createdTimestamp": "2023-09-28T20:32:35.136554Z",
+											"sentTimestamp": "2023-09-28T20:36:40.247030Z",
+											"acknowledgedTimestamp": "2023-09-28T20:36:40.781107Z",
+											"correlationId": "f368fea6-ea31-4ad7-a8aa-896c3ef55442"
+										}
+									],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5290",
+							"cpsTransId": "O116544",
+							"originalTransactionDate": "2023-09-28",
+							"returnStatus": "COMPLETE",
+							"returnType": "NSF",
+							"returnTimestamp": "2023-09-28T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 10006,
+							"returnAmountCollected": 0,
+							"returnReasonCode": "R01",
+							"returnFee": 0,
+							"returnFeeCollected": 0,
+							"sequenceNumber": "MANUAL",
+							"exception": {
+								"handled": true,
+								"handledBy": {
+									"name": {
+										"forename": "George",
+										"surname": "Papulis",
+										"combined_name": "Papulis, George"
+									},
+									"ID": "P3209493",
+									"email_address": "C-George.Papulis@charter.com"
+								},
+								"handledNotes": "note"
+							},
+							"events": [
+								{
+									"returnEventTimestamp": "2023-09-28T20:32:35.054376Z",
+									"returnSource": "Signifies this return exception record was approved",
+									"returnReason": "R01",
+									"returnStatus": "COMPLETE",
+									"returnFileName": "09-28-2023-ui-uploaded-1695933020491.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-09-28T20:30:23.902076Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "NOT_RECOVERED",
+									"returnFileName": "09-28-2023-ui-uploaded-1695933020491.csv",
+									"feeAmountCollected": 0,
+									"returnAmountCollected": 0
+								},
+								{
+									"returnEventTimestamp": "2023-09-28T20:30:23.172609Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "09-28-2023-ui-uploaded-1695933020491.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100014102562",
+						"amount": 10006,
+						"billerInstanceId": "2562",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		},
+		{
+			"paymentTransaction": {
+				"cpsTransId": "O116506",
+				"providerRefTransId": "O116506",
+				"timestamp": "2023-09-26T16:50:04.414312Z",
+				"amount": 88,
+				"accountHolderName": {
+					"forename": "",
+					"surname": "",
+					"combined_name": "QA AuM TEST"
+				},
+				"payment": {
+					"spmId": null,
+					"result": null,
+					"paymentMethodIdentifier": "EFT",
+					"paymentMethodInfo": {
+						"accountName": "QA AuM TEST",
+						"routingNumber": "021000128",
+						"maskedAccountNumber": "8963",
+						"responseCode": "PASS",
+						"return": {
+							"amount": 88,
+							"exceptionId": null,
+							"originalTransId": "O116506",
+							"allocations": [
+								{
+									"originalAmount": 88,
+									"scDivId": "TWS.8348",
+									"ban": "8348100014102562",
+									"amount": 88,
+									"billerInstanceId": "2562",
+									"subAccountNumber": null,
+									"soloAccountNumber": null,
+									"adjustmentType": "RETURN",
+									"billerNotifications": [],
+									"reversals": []
+								}
+							],
+							"returnId": "PE5214",
+							"cpsTransId": "O116506",
+							"originalTransactionDate": "2023-09-27",
+							"returnStatus": "PROCESSING",
+							"returnType": "NSF",
+							"returnTimestamp": "2023-09-27T00:00:00Z",
+							"forteReturnTimestamp": null,
+							"returnAmount": 88,
+							"returnAmountCollected": null,
+							"returnReasonCode": "R01",
+							"returnFee": 0,
+							"returnFeeCollected": null,
+							"sequenceNumber": "MANUAL",
+							"exception": null,
+							"events": [
+								{
+									"returnEventTimestamp": "2023-09-26T17:06:24.673478Z",
+									"returnSource": "Signifies this return came from the parser",
+									"returnReason": "R01",
+									"returnStatus": "PROCESSING",
+									"returnFileName": "09-26-2023-ui-uploaded-1695747983001.csv",
+									"feeAmountCollected": null,
+									"returnAmountCollected": null
+								}
+							]
+						}
+					},
+					"paymentDepositType": "DEPOSIT",
+					"channel": "Gateway"
+				},
+				"status": "COMPLETE",
+				"originalStatus": null,
+				"refundable": true,
+				"allocations": [
+					{
+						"originalAmount": null,
+						"scDivId": "TWS.8348",
+						"ban": "8348100014102562",
+						"amount": 88,
+						"billerInstanceId": "2562",
+						"subAccountNumber": null,
+						"soloAccountNumber": null,
+						"adjustmentType": null,
+						"billerNotifications": [],
+						"reversals": null
+					}
+				]
+			},
+			"refunds": {},
+			"misappliedPayments": null,
+			"hasArchivedPaymentExceptions": null,
+			"paymentExceptions": {
+				"refunds": null,
+				"chargebacks": null,
+				"returns": null,
+				"misappliedPayments": null,
+				"totalPaymentExceptions": null,
+				"totalNonMisappliedPaymentExceptions": null
+			}
+		}
+	],
+	"page": 1,
+	"pageSize": 50,
+	"totalResults": 17,
+	"hasPrevPage": false,
+	"hasNextPage": false,
+	"maxPage": 1
+}

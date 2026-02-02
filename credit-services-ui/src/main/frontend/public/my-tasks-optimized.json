@@ -1,0 +1,21 @@
+ [
+    {
+      "originalDepositTransId": "O89979",
+      "providerRefTxnId": "T90098",
+      "createdAt": "2020-01-15T23:12:33Z",
+      "amount": 50,
+      "status": "EXCEPTION",
+      "reversalStatus": null,
+      "allocations": [
+        {
+          "scDivId": "MSP.001",
+          "ban": "9324987948"
+        }
+      ],
+      "assignedTo": "Elezabeth Matthew",
+      "depositAmount": 100,
+      "reversalAmount": 60,
+      "approver": "Elezabeth Matthew,",
+      "refundRequestId": "PE3940"
+    }
+ ]

@@ -1,0 +1,75 @@
+{
+	"body":	[
+		{
+			"return_file_upload_id": 3,
+			"total_records_count": 300,
+			"processed_records_count": 280,
+			"unprocessed_records_count": 20,
+			"filename": "6-2-2020.xls",
+			"upload_timestamp": "2020-06-14T14:42:04Z",
+			"uploader": {
+				"ID": "P011234",
+				"name": {
+					"forename": "Geoffrey",
+					"surname": "Boycott",
+					"combined_name": "Geoffrey Boycott"
+				},
+				"email_address": "C-Uploading-User@charter.com"
+			},
+			"status": "PROCESSING",
+			"parse_errors": []
+		},
+		{
+			"return_file_upload_id": 2,
+			"total_records_count": 300,
+			"processed_records_count": 280,
+			"unprocessed_records_count": 17,
+			"filename": "6-2-2020.xls",
+			"upload_timestamp": "2020-06-14T14:42:04Z",
+			"uploader": {
+				"ID": "P011234",
+				"name": {
+					"forename": "Michael",
+					"surname": "Atherton",
+					"combined_name": "Michael Atherton"
+				},
+				"email_address": "C-Uploading-User@charter.com"
+			},
+			"status": "SUCCESS",
+			"parse_errors": [
+				{
+					"line": 351,
+					"message": "Chargeback with event status of responded does not match existing chargeback (seq # 1552)."
+				},
+				{
+					"line": 523,
+					"message": "Unknown event status (something unmappable)."
+				},
+				{
+					"line": 611,
+					"message": "New inquiry entry for chargeback which is in progress."
+				}
+			]
+		},
+		{
+			"return_file_upload_id": 1,
+			"total_records_count": 12,
+			"processed_records_count": 0,
+			"unprocessed_records_count": 12,
+			"filename": "6-3-2020.xls",
+			"upload_timestamp": "2020-06-14T14:42:04Z",
+			"uploader": {
+				"ID": "P011234",
+				"name": {
+					"forename": "Jonathan",
+					"surname": "Agnew",
+					"combined_name": "Jonathan Agnew"
+				},
+				"email_address": "C-Uploading-User2@charter.com"
+			},
+			"status": "FAIL",
+			"error_details": "Some error details!",
+			"parse_errors": []
+		}
+	]
+}

@@ -1,0 +1,102 @@
+.multiselect-dropdown {
+    position: relative;
+    -ms-flex: 1 1 0%;
+    flex: 1 1 0%;
+
+    & > div:first-child {
+        display: flex;
+        border: 1px solid #ced4da;
+        height: 100%;
+        border-radius: .25rem;
+        line-height: 2.25rem;
+        text-align: left;
+        padding-left: 10px;
+        color: #6e6e6e;
+        justify-content: space-between;
+
+        cursor: pointer;
+
+        .icon {
+            padding: 10px;
+        }
+    }
+
+    & > div > div.selected {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        
+        .badge {
+            margin: 2px 5px;
+        }
+    }
+
+    .dropdown {
+        border: 1px solid #ced4da;
+        top: 0px;
+        position: absolute;
+        width: 100%;
+        background-color: white;
+        border-radius: .25rem;
+        text-align: left;
+        z-index: 10;
+
+        & > div {
+            padding: 5px;
+            padding-left: 20px;
+            cursor: pointer;
+            
+            -webkit-user-select: none; /* Chrome/Safari */        
+            -moz-user-select: none; /* Firefox */
+            -ms-user-select: none; /* IE10+ */
+
+            /* Rules below not implemented in browsers yet */
+            -o-user-select: none;
+            user-select: none;
+
+            span {
+                &.value {
+                    vertical-align: top;
+                }
+
+                &.checkbox {
+                    width: 20px;
+                    height: 20px;
+                    background-color: #dbdbdb;
+                    border: 1px solid #b7b7b7;
+                    display: inline-block;
+                    margin-right: 10px;
+                    vertical-align: middle;
+                    border-radius: 5px;
+                    .icon {
+                        position: relative;
+                        font-size: 184%;
+                        bottom: 8px;
+                        visibility: hidden;
+                    }
+                }
+                &.checkbox.selected {
+                    .icon {
+                        visibility: visible;
+                    }
+                }
+            }
+        }
+        & > div:not(:first-child) {
+            border-top: 1px solid #e6e6e6;
+        }
+        & > div:hover {
+            background-color: #a2d0ff;
+        }
+
+    }
+}
+
+.input-group > .multiselect-dropdown:not(:first-child),
+.input-group > .multiselect-dropdown:not(:first-child) .dropdown {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.input-group > .multiselect-dropdown:not(:first-child) .dropdown {
+    border-bottom-right-radius: 0;
+}

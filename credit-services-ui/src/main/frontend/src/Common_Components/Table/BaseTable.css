@@ -1,0 +1,36 @@
+.base-table th,
+td {
+	padding: 12px;
+}
+
+.base-table td {
+	vertical-align: top;
+}
+
+.base-table th {
+	background-color: #353131;
+	padding: 10px;
+	color: white;
+	text-align: center;
+	font-weight: 500;
+}
+
+.base-table tr.expandable {
+	cursor: pointer;
+}
+
+.base-table.table-bordered {
+	border: 1px solid #dee2e6;
+}
+
+.table-pagination > * {
+	margin-right: 10px;
+}
+
+.table-actions > * {
+	margin-right: 10px;
+}
+
+.modal-width-500 {
+	max-width: 500px;
+}

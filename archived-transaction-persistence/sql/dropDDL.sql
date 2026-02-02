@@ -1,0 +1,9 @@
+drop table t_chargeback_transactions cascade constraints;
+drop table t_fdp_otp_transactions cascade constraints;
+drop table t_misapplied_payments cascade constraints;
+drop table t_recurring_transactions cascade constraints;
+drop table t_refund_transactions cascade constraints;
+drop table t_returned_transactions cascade constraints;
+drop table v_csui_app_misapplied cascade constraints;
+drop table v_csui_app_misapplied_mytask cascade constraints;
+drop table v_csui_app_refund_txn cascade constraints;
